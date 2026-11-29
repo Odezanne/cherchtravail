@@ -1,10 +1,6 @@
-19:55:29   plus en ligne : Ingénieur-e biologiste en traitement de données (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-265/Default.aspx)
-20:00:12   plus en ligne : Ingénieur d'étude  en biologie (https://emploi.cnrs.fr/Offres/CDD/UMR5305-PATROU-012/Default.aspx)
-20:03:01   plus en ligne : Poste IT en contrat CDD (IR) [] sur la caractérisation phénotypique pa (https://emploi.cnrs.fr/Offres/CDD/UPR8001-MORDEL-023/Default.aspx)
-20:04:28   plus en ligne : Post-doc modélisation océan (https://emploi.cnrs.fr/Offres/CDD/UMR7159-MARLEV-016/Default.aspx)
-20:06:36 Recoupement : 297 pages revérifiées (4 plus en ligne), 0 recherches sur le web
-20:06:37   retirée : Ingénieur-e biologiste en traitement de données (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-265/Default.aspx)
-20:06:37   retirée : Ingénieur d'étude  en biologie (https://emploi.cnrs.fr/Offres/CDD/UMR5305-PATROU-012/Default.aspx)
-20:06:37   retirée : Poste IT en contrat CDD (IR) [] sur la caractérisation phénotypique pa (https://emploi.cnrs.fr/Offres/CDD/UPR8001-MORDEL-023/Default.aspx)
-20:06:37   retirée : Post-doc modélisation océan (https://emploi.cnrs.fr/Offres/CDD/UMR7159-MARLEV-016/Default.aspx)
-20:06:37 Revérification : 4 offres retirées du site, 293 restantes
+20:31:46   plus en ligne : Post doctorant  - Biologie médicale (https://emploi.cnrs.fr/Offres/CDD/UMR8253-LEADID-007/Default.aspx)
+20:33:57   plus en ligne : Chercheur en électrophysiologie et modélisation computationnelle (https://emploi.cnrs.fr/Offres/CDD/UMR9197-ODILEC2-198/Default.aspx)
+20:35:27 Recoupement : 293 pages revérifiées (2 plus en ligne), 0 recherches sur le web
+20:35:27   retirée : Post doctorant  - Biologie médicale (https://emploi.cnrs.fr/Offres/CDD/UMR8253-LEADID-007/Default.aspx)
+20:35:27   retirée : Chercheur en électrophysiologie et modélisation computationnelle (https://emploi.cnrs.fr/Offres/CDD/UMR9197-ODILEC2-198/Default.aspx)
+20:35:27 Revérification : 2 offres retirées du site, 291 restantes
