@@ -1,6 +1,14 @@
-20:31:46   plus en ligne : Post doctorant  - Biologie médicale (https://emploi.cnrs.fr/Offres/CDD/UMR8253-LEADID-007/Default.aspx)
-20:33:57   plus en ligne : Chercheur en électrophysiologie et modélisation computationnelle (https://emploi.cnrs.fr/Offres/CDD/UMR9197-ODILEC2-198/Default.aspx)
-20:35:27 Recoupement : 293 pages revérifiées (2 plus en ligne), 0 recherches sur le web
-20:35:27   retirée : Post doctorant  - Biologie médicale (https://emploi.cnrs.fr/Offres/CDD/UMR8253-LEADID-007/Default.aspx)
-20:35:27   retirée : Chercheur en électrophysiologie et modélisation computationnelle (https://emploi.cnrs.fr/Offres/CDD/UMR9197-ODILEC2-198/Default.aspx)
-20:35:27 Revérification : 2 offres retirées du site, 291 restantes
+01:54:50   plus en ligne : PhD Position in EU Doctoral Network "PANDORA" (https://www.abg.asso.fr/en/candidatOffres/show/id_offre/140512/job/phd-position-in-eu-doctoral-network-pandora)
+01:57:42   plus en ligne : Cellules Synthétiques: Microfluidique, Système Cell-Free et Métabolism (https://emploi.cnrs.fr/Offres/CDD/UMR5031-JEABAR-024/Default.aspx)
+01:58:13   plus en ligne : Thèse "Sonde micro-endoscopique pour l’histologie Raman stimulée" (https://emploi.cnrs.fr/Offres/Doctorant/UMR8523-ALEKUD-009/Default.aspx)
+02:00:17   plus en ligne : Ingénieur en neurosciences cellulaire et moléculaire (https://emploi.cnrs.fr/Offres/CDD/UMR9002-KRZROG-009/Default.aspx)
+02:00:23   plus en ligne : Post-Doc en neurosciences cognitives (https://emploi.cnrs.fr/Offres/CDD/UMR5549-BENZOE-010/Default.aspx)
+02:00:25   plus en ligne : Post-Doc en neurosciences de l’audition [] (https://emploi.cnrs.fr/Offres/CDD/UMR5549-BENZOE-011/Default.aspx)
+02:01:39 Recoupement : 291 pages revérifiées (6 plus en ligne), 0 recherches sur le web
+02:01:39   retirée : PhD Position in EU Doctoral Network "PANDORA" (https://www.abg.asso.fr/en/candidatOffres/show/id_offre/140512/job/phd-position-in-eu-doctoral-network-pandora)
+02:01:39   retirée : Cellules Synthétiques: Microfluidique, Système Cell-Free et Métabolism (https://emploi.cnrs.fr/Offres/CDD/UMR5031-JEABAR-024/Default.aspx)
+02:01:39   retirée : Thèse "Sonde micro-endoscopique pour l’histologie Raman stimulée" (https://emploi.cnrs.fr/Offres/Doctorant/UMR8523-ALEKUD-009/Default.aspx)
+02:01:39   retirée : Ingénieur en neurosciences cellulaire et moléculaire (https://emploi.cnrs.fr/Offres/CDD/UMR9002-KRZROG-009/Default.aspx)
+02:01:39   retirée : Post-Doc en neurosciences cognitives (https://emploi.cnrs.fr/Offres/CDD/UMR5549-BENZOE-010/Default.aspx)
+02:01:39   retirée : Post-Doc en neurosciences de l’audition [] (https://emploi.cnrs.fr/Offres/CDD/UMR5549-BENZOE-011/Default.aspx)
+02:01:39 Revérification : 6 offres retirées du site, 285 restantes
