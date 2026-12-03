@@ -1,10 +1,4 @@
-10:49:10   plus en ligne : Ingénieur d'étude en humanités numériques (https://emploi.cnrs.fr/Offres/CDD/UMR8094-THIPOI0-013/Default.aspx)
-10:50:16   plus en ligne : Chercheur en neurosciences (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-268/Default.aspx)
-10:50:58   plus en ligne : Ingénieur en caractérisation de composants microélectroniques (https://emploi.cnrs.fr/Offres/CDD/UMR8520-ETIOKA-001/Default.aspx)
-10:52:17   plus en ligne : Ingénieur de recherche en modélisation numérique et développement logi (https://emploi.cnrs.fr/Offres/CDD/UMR5588-SIMGRA-005/Default.aspx)
-10:54:30 Recoupement : 285 pages revérifiées (4 plus en ligne), 0 recherches sur le web
-10:54:31   retirée : Ingénieur d'étude en humanités numériques (https://emploi.cnrs.fr/Offres/CDD/UMR8094-THIPOI0-013/Default.aspx)
-10:54:31   retirée : Chercheur en neurosciences (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-268/Default.aspx)
-10:54:31   retirée : Ingénieur en caractérisation de composants microélectroniques (https://emploi.cnrs.fr/Offres/CDD/UMR8520-ETIOKA-001/Default.aspx)
-10:54:31   retirée : Ingénieur de recherche en modélisation numérique et développement logi (https://emploi.cnrs.fr/Offres/CDD/UMR5588-SIMGRA-005/Default.aspx)
-10:54:31 Revérification : 4 offres retirées du site, 281 restantes
+15:02:15   plus en ligne : Ingénieur de recherches  en analyses computationnelles appliquées à la (https://emploi.cnrs.fr/Offres/CDD/UMR5284-VALCAS-013/Default.aspx)
+15:13:00 Recoupement : 281 pages revérifiées (1 plus en ligne), 0 recherches sur le web
+15:13:00   retirée : Ingénieur de recherches  en analyses computationnelles appliquées à la (https://emploi.cnrs.fr/Offres/CDD/UMR5284-VALCAS-013/Default.aspx)
+15:13:01 Revérification : 1 offres retirées du site, 280 restantes
