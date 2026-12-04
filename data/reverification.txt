@@ -1,4 +1,6 @@
-15:02:15   plus en ligne : Ingénieur de recherches  en analyses computationnelles appliquées à la (https://emploi.cnrs.fr/Offres/CDD/UMR5284-VALCAS-013/Default.aspx)
-15:13:00 Recoupement : 281 pages revérifiées (1 plus en ligne), 0 recherches sur le web
-15:13:00   retirée : Ingénieur de recherches  en analyses computationnelles appliquées à la (https://emploi.cnrs.fr/Offres/CDD/UMR5284-VALCAS-013/Default.aspx)
-15:13:01 Revérification : 1 offres retirées du site, 280 restantes
+20:42:21   plus en ligne : Chercheur en modélisation des agrosystèmes (https://emploi.cnrs.fr/Offres/CDD/UMR8212-MARPER-006/Default.aspx)
+20:43:22   plus en ligne : Assistant Ingénieur en biologie (https://emploi.cnrs.fr/Offres/CDD/UMR8214-VERSAR-041/Default.aspx)
+20:46:48 Recoupement : 120 pages revérifiées (2 plus en ligne), 0 recherches sur le web
+20:46:48   retirée : Chercheur en modélisation des agrosystèmes (https://emploi.cnrs.fr/Offres/CDD/UMR8212-MARPER-006/Default.aspx)
+20:46:48   retirée : Assistant Ingénieur en biologie (https://emploi.cnrs.fr/Offres/CDD/UMR8214-VERSAR-041/Default.aspx)
+20:46:48 Revérification : 2 offres retirées du site, 260 restantes
