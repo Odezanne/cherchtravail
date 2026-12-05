@@ -1,6 +1,12 @@
-20:42:21   plus en ligne : Chercheur en modélisation des agrosystèmes (https://emploi.cnrs.fr/Offres/CDD/UMR8212-MARPER-006/Default.aspx)
-20:43:22   plus en ligne : Assistant Ingénieur en biologie (https://emploi.cnrs.fr/Offres/CDD/UMR8214-VERSAR-041/Default.aspx)
-20:46:48 Recoupement : 120 pages revérifiées (2 plus en ligne), 0 recherches sur le web
-20:46:48   retirée : Chercheur en modélisation des agrosystèmes (https://emploi.cnrs.fr/Offres/CDD/UMR8212-MARPER-006/Default.aspx)
-20:46:48   retirée : Assistant Ingénieur en biologie (https://emploi.cnrs.fr/Offres/CDD/UMR8214-VERSAR-041/Default.aspx)
-20:46:48 Revérification : 2 offres retirées du site, 260 restantes
+20:22:10   plus en ligne : Ingénieur en analyse de données microphysiques (https://emploi.cnrs.fr/Offres/CDD/UMR6016-OLIJOU-005/Default.aspx)
+20:22:47   plus en ligne : Ingénieur de recherche biologiste (https://emploi.cnrs.fr/Offres/CDD/UMR7645-CEDBOU-002/Default.aspx)
+20:22:49   plus en ligne : Ingénieur de recherche-Interactions plantes-bactéries-oomycètes (https://emploi.cnrs.fr/Offres/CDD/UMR9198-DENFAU1-004/Default.aspx)
+20:30:36   plus en ligne : Post doctorat en biogéochimie et écologie microbienne du pergélisol (https://emploi.cnrs.fr/Offres/CDD/UMR5300-LAUGAN-006/Default.aspx)
+20:30:42   plus en ligne : chercheur  en biologie du développement et cancérologie pédiatrique (https://emploi.cnrs.fr/Offres/CDD/UMR5284-VALCAS-012/Default.aspx)
+20:31:47 Recoupement : 260 pages revérifiées (5 plus en ligne), 0 recherches sur le web
+20:31:48   retirée : Ingénieur en analyse de données microphysiques (https://emploi.cnrs.fr/Offres/CDD/UMR6016-OLIJOU-005/Default.aspx)
+20:31:48   retirée : Ingénieur de recherche biologiste (https://emploi.cnrs.fr/Offres/CDD/UMR7645-CEDBOU-002/Default.aspx)
+20:31:48   retirée : Ingénieur de recherche-Interactions plantes-bactéries-oomycètes (https://emploi.cnrs.fr/Offres/CDD/UMR9198-DENFAU1-004/Default.aspx)
+20:31:48   retirée : Post doctorat en biogéochimie et écologie microbienne du pergélisol (https://emploi.cnrs.fr/Offres/CDD/UMR5300-LAUGAN-006/Default.aspx)
+20:31:48   retirée : chercheur  en biologie du développement et cancérologie pédiatrique (https://emploi.cnrs.fr/Offres/CDD/UMR5284-VALCAS-012/Default.aspx)
+20:31:48 Revérification : 5 offres retirées du site, 255 restantes
