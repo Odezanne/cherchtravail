@@ -1,42 +1,36 @@
-08:40:43 Données privées lues : 1 offres suivies ou écartées
-08:40:43 Profil personnalisé du site appliqué
-08:40:43 CV de référence lu : CV Eliott Mestrallet.pdf (4517 caractères)
-08:40:43 Secrets présents : OPENROUTER_API_KEY=oui, GEMINI_API_KEY=oui, GMAIL_ADRESSE=oui, GMAIL_MOT_DE_PASSE_APPLI=oui, NTFY_SUJET=oui, FT_CLIENT_ID=non
-08:40:46 CNRS : 430 offres dans le flux
-08:42:01 Choisir le service public : 334 offres (0 du MNHN)
-08:42:01 Enseignement (rectorats d'Île-de-France) : 6 offres de professeur contractuel
-08:43:06 Choisir le service public : 247 offres (28 du MNHN)
-08:44:05 INRAE : 178 offres récentes dans le plan du site, 40 nouvelles lues, 40 gardées
-08:44:39 ABG : 0 offres de thèse
-08:44:40 Jooble : 40 offres
-08:44:41 Lecture Gmail impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
-08:44:41 Alertes mail : 0 offres extraites
-08:44:41 Ménage des mails impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
-08:44:41 763 offres collectées, 329 nouvelles, 60 retenues pour l'analyse (dont 0 anciennes à réanalyser), 88 gardées sans IA
-08:45:03 Retirée chez l'employeur : Ingénieur d'étude en Biologie cellulaire (https://inserm.softy.pro/offre/202814?idt=164)
-08:45:26 Retirée chez l'employeur : Data manager recherche clinique (3 ans d'expérience minimum) (https://chu-angers.mstaff.co/offer/73483?referer=pep)
-08:45:44 2 offres déjà retirées par l'employeur, écartées : Ingénieur d'étude en Biologie cellulaire | Data manager recherche clinique (3 ans d'expérienc
-08:49:02 IA gemini-flash-latest : The read operation timed out
-08:49:27 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:49:42 IA gemini-flash-lite-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:49:42 IA nvidia/nemotron-3-super-120b-a12b:free : HTTP 404 {"error":{"message":"This model is unavailable for free. The paid version is available now - use this slug instead: nvidia/nemotron-3-super-120b-a12b","code":404},"user_id":"user_3KdF529cNcyHbztcpcu5r
-08:49:52 IA google/gemma-4-31b-it:free : HTTP 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use y
-08:50:03 IA google/gemma-4-26b-a4b-it:free : HTTP 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to u
-08:51:29 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:51:48 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:54:25 IA gemini-flash-latest : The read operation timed out
-08:54:39 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:57:24 IA gemini-flash-latest : The read operation timed out
-09:00:22 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-09:02:57 IA gemini-flash-latest : The read operation timed out
-09:04:23 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-09:04:43 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-09:04:57 IA gemini-flash-lite-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-09:05:08 IA google/gemma-4-31b-it:free : HTTP 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-31b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use y
-09:05:18 IA google/gemma-4-26b-a4b-it:free : HTTP 429 {"error":{"message":"Provider returned error","code":429,"metadata":{"raw":"google/gemma-4-26b-a4b-it:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to u
-09:08:33 IA nvidia/nemotron-3-ultra-550b-a55b:free : réponse illisible (Expecting ',' delimiter: line 1 column 2450 (char 2449))
-09:11:34 Appels IA : 42, offres analysées par IA : 33 / 58
-09:20:15 Recoupement : 220 pages revérifiées (0 plus en ligne), 1 recherches sur le web
-09:20:15 Site mis à jour : 262 offres (56 hors profil écartées)
-09:20:16 Envoi e-mail impossible : Connection unexpectedly closed
-09:20:16 Notification envoyée
+08:54:02 Données privées lues : 1 offres suivies ou écartées
+08:54:02 Profil personnalisé du site appliqué
+08:54:03 CV de référence lu : CV Eliott Mestrallet.pdf (4677 caractères)
+08:54:03 Secrets présents : OPENROUTER_API_KEY=oui, GEMINI_API_KEY=oui, GMAIL_ADRESSE=oui, GMAIL_MOT_DE_PASSE_APPLI=oui, NTFY_SUJET=oui, FT_CLIENT_ID=non
+08:54:07 CNRS : 425 offres dans le flux
+08:55:25 Choisir le service public : 334 offres (0 du MNHN)
+08:55:25 Enseignement (rectorats d'Île-de-France) : 5 offres de professeur contractuel
+08:56:31 Choisir le service public : 242 offres (26 du MNHN)
+08:56:51 INRAE : 170 offres récentes dans le plan du site, 15 nouvelles lues, 15 gardées
+08:57:22 ABG : 0 offres de thèse
+08:57:25 Jooble : 40 offres
+08:57:25 Lecture Gmail impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+08:57:25 Alertes mail : 0 offres extraites
+08:57:25 Ménage des mails impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+08:57:25 727 offres collectées, 232 nouvelles, 60 retenues pour l'analyse (dont 23 anciennes à réanalyser), 16 gardées sans IA
+08:57:44 Retirée chez l'employeur : Ingénieur d'étude en Biologie cellulaire (https://inserm.softy.pro/offre/202814?idt=164)
+08:58:06 Retirée chez l'employeur : Data manager recherche clinique (3 ans d'expérience minimum) (https://chu-angers.mstaff.co/offer/73483?referer=pep)
+08:58:45 2 offres déjà retirées par l'employeur, écartées : Ingénieur d'étude en Biologie cellulaire | Data manager recherche clinique (3 ans d'expérienc
+09:00:12 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:01:07 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:02:45 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:05:19 IA gemini-flash-latest : The read operation timed out
+09:05:37 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:08:27 IA gemini-flash-latest : The read operation timed out
+09:09:10 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:11:43 IA gemini-flash-latest : The read operation timed out
+09:11:58 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:12:19 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:12:38 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+09:15:50 IA gemini-flash-latest : The read operation timed out
+09:16:18 IA gemini-flash-latest : HTTP 429 [{   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d
+09:17:21 Appels IA : 44, offres analysées par IA : 55 / 58
+09:27:20 Recoupement : 220 pages revérifiées (0 plus en ligne), 3 recherches sur le web
+09:27:20 Site mis à jour : 260 offres (27 hors profil écartées)
+09:27:20 Envoi e-mail impossible : Connection unexpectedly closed
+09:27:21 Notification envoyée
