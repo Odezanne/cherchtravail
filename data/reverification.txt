@@ -1,14 +1,2 @@
-01:50:29   plus en ligne : Ingénieur·e d’études en expérimentation humaine et analyse de données  (https://emploi.cnrs.fr/Offres/CDD/UMR5229-SULBEN-025/Default.aspx)
-01:51:03   plus en ligne : Chargé d’études quantitatives sur l’éducation (https://emploi.cnrs.fr/Offres/CDD/UMR8240-KEVWON-002/Default.aspx)
-01:51:06   plus en ligne : Doctorat  : Modélisation mathématique et application en gestion fore (https://emploi.cnrs.fr/Offres/Doctorant/UMR8172-DOMVOL-013/Default.aspx)
-01:54:04   plus en ligne : Ingénieur d'étude en biologie des télomères (https://emploi.cnrs.fr/Offres/CDD/UMR8226-TERTEI-010/Default.aspx)
-01:57:56   plus en ligne : Offre de thèse : Sonder par ultrasons la microstructure des suspension (https://emploi.cnrs.fr/Offres/Doctorant/UMR7031-SANGUE-062/Default.aspx)
-02:00:51   plus en ligne : Ingénieur d'études en synthèse organique (https://emploi.cnrs.fr/Offres/CDD/UMR9187-CLABEA-007/Default.aspx)
-02:02:21 Recoupement : 260 pages revérifiées (6 plus en ligne), 0 recherches sur le web
-02:02:22   retirée : Ingénieur·e d’études en expérimentation humaine et analyse de données  (https://emploi.cnrs.fr/Offres/CDD/UMR5229-SULBEN-025/Default.aspx)
-02:02:22   retirée : Chargé d’études quantitatives sur l’éducation (https://emploi.cnrs.fr/Offres/CDD/UMR8240-KEVWON-002/Default.aspx)
-02:02:22   retirée : Doctorat  : Modélisation mathématique et application en gestion fore (https://emploi.cnrs.fr/Offres/Doctorant/UMR8172-DOMVOL-013/Default.aspx)
-02:02:22   retirée : Ingénieur d'étude en biologie des télomères (https://emploi.cnrs.fr/Offres/CDD/UMR8226-TERTEI-010/Default.aspx)
-02:02:22   retirée : Offre de thèse : Sonder par ultrasons la microstructure des suspension (https://emploi.cnrs.fr/Offres/Doctorant/UMR7031-SANGUE-062/Default.aspx)
-02:02:22   retirée : Ingénieur d'études en synthèse organique (https://emploi.cnrs.fr/Offres/CDD/UMR9187-CLABEA-007/Default.aspx)
-02:02:22 Revérification : 6 offres retirées du site, 254 restantes
+23:28:35 Recoupement : 0 pages revérifiées (0 plus en ligne), 0 recherches sur le web
+23:28:35 Revérification : 0 offres retirées du site, 251 restantes
