@@ -32,7 +32,7 @@
   "813d13fd8239",
   "8b9ef08c97b5"
  ],
- "dernier_condense": "2026-12-07",
+ "dernier_condense": "2026-12-08",
  "expirees": [
   "abg-140179",
   "abg-140300",
@@ -60,6 +60,7 @@
   "cnrs-UMR5203-EMMBOU-003",
   "cnrs-UMR5203-EMMBOU-004",
   "cnrs-UMR5208-MICROM-001",
+  "cnrs-UMR5229-SULBEN-025",
   "cnrs-UMR5237-ALBTSA-005",
   "cnrs-UMR5239-JULMAR-002",
   "cnrs-UMR5239-MARDEL-006",
@@ -80,6 +81,7 @@
   "cnrs-UMR5588-SIMGRA-005",
   "cnrs-UMR6016-OLIJOU-005",
   "cnrs-UMR7019-EMMBIG-007",
+  "cnrs-UMR7031-SANGUE-062",
   "cnrs-UMR7159-MARLEV-016",
   "cnrs-UMR7164-SANMER-042",
   "cnrs-UMR7198-MELDOG-046",
@@ -102,6 +104,7 @@
   "cnrs-UMR8097-ARLMOL-008",
   "cnrs-UMR8104-TARISS-004",
   "cnrs-UMR8113-CRICEL-010",
+  "cnrs-UMR8172-DOMVOL-013",
   "cnrs-UMR8175-KARBOU-001",
   "cnrs-UMR8180-ANNGAU-006",
   "cnrs-UMR8180-CLEGHI-002",
@@ -115,6 +118,8 @@
   "cnrs-UMR8214-VERSAR-041",
   "cnrs-UMR8215-CLENIC-001",
   "cnrs-UMR8215-FRABOS-005",
+  "cnrs-UMR8226-TERTEI-010",
+  "cnrs-UMR8240-KEVWON-002",
   "cnrs-UMR8243-LAUPIN-004",
   "cnrs-UMR8247-ANNBOU0-004",
   "cnrs-UMR8253-LEADID-007",
@@ -129,6 +134,7 @@
   "cnrs-UMR9001-SYLLAM0-094",
   "cnrs-UMR9002-KRZROG-009",
   "cnrs-UMR9022-VERDAS-012",
+  "cnrs-UMR9187-CLABEA-007",
   "cnrs-UMR9191-ARNLER-009",
   "cnrs-UMR9197-LAUDAS-001",
   "cnrs-UMR9197-LAUDAS-003",
@@ -154,13 +160,7 @@
   "csp-UMR7289-ANGSIR0-007",
   "inrae-ot-30661",
   "inrae-ot-30869",
-  "inrae-ot-30876",
-  "cnrs-UMR5229-SULBEN-025",
-  "cnrs-UMR7031-SANGUE-062",
-  "cnrs-UMR8172-DOMVOL-013",
-  "cnrs-UMR8226-TERTEI-010",
-  "cnrs-UMR8240-KEVWON-002",
-  "cnrs-UMR9187-CLABEA-007"
+  "inrae-ot-30876"
  ],
  "inrae_vus": [
   "https://jobs.inrae.fr/ot-30707",
@@ -662,7 +662,10 @@
   "https://jobs.inrae.fr/ot-31119",
   "https://jobs.inrae.fr/ot-31117",
   "https://jobs.inrae.fr/ot-31118",
-  "https://jobs.inrae.fr/ot-31115"
+  "https://jobs.inrae.fr/ot-31115",
+  "https://jobs.inrae.fr/ot-31181",
+  "https://jobs.inrae.fr/ot-31180",
+  "https://jobs.inrae.fr/ot-31179"
  ],
  "hors_profil": [
   "cnrs-UMR5001-SANASK0-007",
@@ -1381,6 +1384,27 @@
   "joo-734e370fd30c",
   "joo-7cea7ddf1dcb",
   "joo-0eb13a7da3c1",
-  "joo-f5bc736d4334"
+  "joo-f5bc736d4334",
+  "cnrs-UMR6074-ANNORG-011",
+  "cnrs-UPR8001-OLILLO-003",
+  "csp-AGRI_2026-17-A6D1500006-58159",
+  "cnrs-UMR5075-VALLAN-059",
+  "cnrs-UMR5588-GWECOU-001",
+  "csp-MENJ-04-2026-50940",
+  "cnrs-UMR7325-VALSEV-169",
+  "csp-DEF_27-00060625",
+  "inrae-ot-31179",
+  "joo-84feb53a1ff8",
+  "cnrs-UMR6174-AUSBAR-001",
+  "csp-UMR9198-ELEESP-001",
+  "cnrs-UMR8023-JULMAN-008",
+  "cnrs-UMR8263-ISAVIV-012",
+  "csp-MEF_2026-34219",
+  "csp-2026-2336376",
+  "csp-2026-2491333",
+  "joo-fc2bc9c2737c",
+  "joo-5ad34fac39e2",
+  "joo-e2ca78ae0446",
+  "joo-b52385377418"
  ]
 }

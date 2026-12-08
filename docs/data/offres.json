@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T03:02+01:00",
+ "maj": "2026-12-08T09:58+01:00",
  "offres": [
   {
    "id": "cnrs-UMR9191-ANTCOU-001",
@@ -135,41 +135,66 @@
    }
   },
   {
-   "id": "cnrs-UMR5242-ZAYCHA-009",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5242-ZAYCHA-009/Default.aspx",
-   "titre": "Assistant ingénieur modèles poissons (cichlidés et Zebrafish)",
-   "employeur": "CNRS",
-   "lieu": "Lyon 07",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
+   "id": "joo-aa6c8a328744",
+   "source": "smartrecruiters.com",
+   "url": "https://fr.jooble.org/desc/5531204952336815123?ckey=biostatisticien&rgn=12&pos=1&groupId=22976&elckey=2013434705987675092&p=1&aq=8854650605253798476&cid=853&jobAge=177&brelb=100&bscr=178.02115&scr=178.02115",
+   "titre": "Biostatisticien (H/F)",
+   "employeur": "Agence de la biomédecine",
+   "lieu": "Saint-Denis",
+   "region": "idf",
+   "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-27",
+   "salaire_texte": "",
    "analyse": {
     "score": 75,
     "niveau": "coeur",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
+    "mode": "ia",
+    "resume": "Pas une offre complète : simple intitulé de poste de biostatisticien à l'Agence de la biomédecine. Le profil statistique du candidat correspond bien aux attentes générales pour ce type de poste, mais l'absence de description détaillée ne permet pas de vérifier les critères spécifiques.",
+    "missions": [
+     "Traiter et analyser des données de santé",
+     "Développer des modèles statistiques",
+     "Rédiger des rapports d'analyse"
+    ],
     "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
+    "competences": [
+     {
+      "nom": "biostatistique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Compétences poussées en biostatistiques et modélisation sous R"
+    ],
+    "manques": [
+     "Description trop succincte pour valider les prérequis exacts"
+    ],
     "bloquants": [],
-    "conseil": "",
-    "salaire_min": 2302,
-    "salaire_max": 2302,
+    "conseil": "Rechercher la description complète de l'offre sur le site de l'Agence de la biomédecine pour vérifier l'expérience exigée.",
+    "salaire_min": null,
+    "salaire_max": null,
     "duree_mois": null,
-    "date_limite": "2026-12-18",
+    "date_limite": null,
     "contact": null,
     "lien_these": false
    },
    "vu_le": "2026-12-04",
-   "extrait": "Assistant ingénieur modèles poissons (cichlidés et Zebrafish) H/F\n\n Institut de génomique fonctionnelle de Lyon\r\n\nLYON 07 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut de génomique fonction",
+   "extrait": "...systèmes d’allocation des greffons. Le pôle est composé de quatre biostatisticien( ne)s et d’un(e) médecin épidémiologiste, responsable du pôle....",
    "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
+   "disponibilite": "non_verifiable",
    "recoupement": {
-    "statut": "employeur"
+    "sites": [
+     {
+      "nom": "hellowork.com",
+      "url": "https://www.hellowork.com/fr-fr/emploi/metier_biostatisticien.html"
+     },
+     {
+      "nom": "Choisir le service public",
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/2026-2183939"
+     }
+    ],
+    "cherche_le": "2026-12-08",
+    "statut": "plusieurs"
    }
   },
   {
@@ -243,6 +268,78 @@
     ],
     "cherche_le": "2026-11-26",
     "statut": "plusieurs"
+   }
+  },
+  {
+   "id": "csp-2026-2489861",
+   "source": "MNHN",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etudes-scientifiques-sur-les-pecheries-australes-fh-reference-2026-2489861/",
+   "titre": "Chargé d'études scientifiques sur les pêcheries australes",
+   "employeur": "MNHN",
+   "lieu": "Paris (75)",
+   "region": "idf",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1693&id_origin=0",
+   "employeur_verifie": "non_verifiable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 75,
+    "niveau": "coeur",
+    "mode": "ia",
+    "resume": "Chargé d'études scientifiques sur les pêcheries australes au MNHN, axé sur l'évaluation des stocks et la modélisation statistique. C'est un poste très intéressant en modélisation et analyse de données, bien que basé à Paris et exigeant un profil Bac+5.",
+    "missions": [
+     "Développer et contribuer aux évaluations de stock des pêcheries australes",
+     "Participer aux développements méthodologiques transversaux en analyse statistique",
+     "Élaborer de nouveaux protocoles scientifiques",
+     "Participer aux réunions scientifiques nationales et internationales"
+    ],
+    "prerequis": [
+     "Diplôme d'ingénieur ou Master de niveau Bac + 5 en écologie"
+    ],
+    "competences": [
+     {
+      "nom": "écologie",
+      "ok": true
+     },
+     {
+      "nom": "biostatistique",
+      "ok": true
+     },
+     {
+      "nom": "modélisation",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Master PRIAM en biologie intégrative et écologie",
+     "Solides compétences en biostatistique et modélisation sous R",
+     "Anglais courant"
+    ],
+    "manques": [],
+    "bloquants": [],
+    "conseil": "Mettre en avant la rigueur statistique sous R (modèles mixtes) et la capacité de publication scientifique (co-auteur Scientific Reports).",
+    "salaire_min": 2000,
+    "salaire_max": 2300,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé d'études scientifiques sur les pêcheries australes (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n2000€ - 2300€ net mensuel \n € brut/an \n Fourchette indic",
+   "recoupement": {
+    "sites": [
+     {
+      "nom": "borea.mnhn.fr",
+      "url": "https://borea.mnhn.fr/fr/actualit%C3%A9-borea/offre-demploi-charg%C3%A9-d%C3%A9tudes-scientifiques-p%C3%AAcheries-australes-hf"
+     }
+    ],
+    "url_employeur": "https://borea.mnhn.fr/fr/actualit%C3%A9-borea/offre-demploi-charg%C3%A9-d%C3%A9tudes-scientifiques-p%C3%AAcheries-australes-hf",
+    "cherche_le": "2026-12-04",
+    "statut": "employeur"
    }
   },
   {
@@ -367,50 +464,65 @@
    }
   },
   {
-   "id": "csp-2026-2489861",
-   "source": "MNHN",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etudes-scientifiques-sur-les-pecheries-australes-fh-reference-2026-2489861/",
-   "titre": "Chargé d'études scientifiques sur les pêcheries australes",
-   "employeur": "MNHN",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
+   "id": "cnrs-UMR7372-DELBON-022",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7372-DELBON-022/Default.aspx",
+   "titre": "TECHNICIEN.NE FAUNE SAUVAGE",
+   "employeur": "CNRS",
+   "lieu": "Villiers En Bois",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
    "type": "emploi",
-   "date_publication": "2026-12-04",
-   "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1693&id_origin=0",
-   "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
+   "date_publication": "2026-11-26",
    "analyse": {
-    "score": 70,
-    "niveau": "tres_proche",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": 2000,
-    "salaire_max": 2300,
-    "duree_mois": null,
-    "date_limite": "2027-01-02",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Chargé d'études scientifiques sur les pêcheries australes (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n2000€ - 2300€ net mensuel \n € brut/an \n Fourchette indic",
-   "recoupement": {
-    "sites": [
+    "score": 75,
+    "niveau": "coeur",
+    "mode": "ia",
+    "resume": "Poste de technicien·ne en faune sauvage au Centre d'études biologiques de Chizé (CNRS) pour participer aux protocoles de suivi de vertébrés forestiers. C'est un contrat CDD de 12 mois dans un laboratoire de recherche publique reconnu en écologie.",
+    "missions": [
+     "Participer à l'organisation et à la réalisation des protocoles de suivi de la population de vertébrés forestiers",
+     "Réaliser des relevés de terrain et saisir les données",
+     "Contribuer à la conception, au développement et à l'optimisation des protocoles d'étude",
+     "Participer à l'encadrement et à la coordination opérationnelle des équipes mobilisées"
+    ],
+    "prerequis": [
+     "BAC"
+    ],
+    "competences": [
      {
-      "nom": "borea.mnhn.fr",
-      "url": "https://borea.mnhn.fr/fr/actualit%C3%A9-borea/offre-demploi-charg%C3%A9-d%C3%A9tudes-scientifiques-p%C3%AAcheries-australes-hf"
+      "nom": "écologie",
+      "ok": true
+     },
+     {
+      "nom": "éthologie",
+      "ok": true
+     },
+     {
+      "nom": "conception de protocoles",
+      "ok": true
      }
     ],
-    "url_employeur": "https://borea.mnhn.fr/fr/actualit%C3%A9-borea/offre-demploi-charg%C3%A9-d%C3%A9tudes-scientifiques-p%C3%AAcheries-australes-hf",
-    "cherche_le": "2026-12-04",
+    "atouts": [
+     "Solide expérience en écologie comportementale et protocoles de terrain (stages Cambridge / INRAE)",
+     "Compétences en gestion de bases de données"
+    ],
+    "manques": [
+     "Permis de conduire (souvent implicite pour le terrain en zone rurale bien que non explicitement listé comme bloquant formel dans le court extrait)"
+    ],
+    "bloquants": [],
+    "conseil": "Mettez en avant votre solide expérience de terrain sur les primates (Cambridge) et vos compétences en conception de protocoles et gestion de données.",
+    "salaire_min": 2168,
+    "salaire_max": 2180,
+    "duree_mois": 12,
+    "date_limite": "2026-12-17",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "TECHNICIEN.NE FAUNE SAUVAGE H/F\n\n Centre d'études biologiques de Chizé\r\n\nVILLIERS EN BOIS • Deux-Sèvres\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nCentre d'études biologiques de Chizé\n\nType de Contrat\n\nIT en",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
     "statut": "employeur"
    }
   },
@@ -643,6 +755,137 @@
     ],
     "cherche_le": "2026-12-07",
     "statut": "plusieurs"
+   }
+  },
+  {
+   "id": "csp-2026-2297190",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-e-d-etudes-et-de-projets-statistiques-reference-2026-2297190/",
+   "titre": "Chargé-e d'études et de projets statistiques",
+   "employeur": "Direction Régionale de l'Environnement, de l'Aménagement et du Logement Occitanie (DREAL Occitanie)",
+   "lieu": "Hérault (34)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 65,
+    "niveau": "tres_proche",
+    "mode": "ia",
+    "resume": "Poste de chargé·e d'études et de projets statistiques au sein de la DREAL Occitanie, impliquant le traitement de données sous R et QGIS. Ce poste en analyse de données correspond bien aux compétences quantitatives du candidat, bien qu'il soit situé en région Occitanie.",
+    "missions": [
+     "Analyser les demandes d'informations en respectant le secret statistique",
+     "Mobiliser et valoriser les jeux de données sous différentes formes (tableaux, graphiques, cartes)",
+     "Rédiger des études en problématisant l'analyse avec la Direction métiers",
+     "Piloter des opérations de visualisation des données"
+    ],
+    "prerequis": [
+     "Maîtrise des logiciels statistiques (R-Studio, QGIS)",
+     "Connaissance des règles juridiques relatives à la diffusion et au traitement de la donnée"
+    ],
+    "competences": [
+     {
+      "nom": "R",
+      "ok": true
+     },
+     {
+      "nom": "QGIS",
+      "ok": true
+     },
+     {
+      "nom": "biostatistique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Maîtrise de R et de QGIS",
+     "Solides compétences en traitement et visualisation de données"
+    ],
+    "manques": [
+     "Connaissance de la législation spécifique sur la diffusion statistique publique",
+     "Compréhension des politiques de la Dreal"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Expérience souhaitée : Confirmé"
+     }
+    ],
+    "conseil": "Mettez en avant vos scripts sous R, votre maîtrise de ggplot2 et votre capacité à traiter et valoriser de grands jeux de données complexes (comme lors de vos stages). L'exigence 'Confirmé' peut être contournée si votre maîtrise technique est jugée excellente.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé-e d'études et de projets statistiques\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée ",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "sites": [],
+    "cherche_le": "2026-12-08",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "cnrs-UMR5558-NATARB-120",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx",
+   "titre": "Doctorant  Rôle des différents types de mutations dans la divergence des génomes de deux passereaux et dans l'évolution de la régulation des gènes au cours de la spéciation",
+   "employeur": "CNRS",
+   "lieu": "Villeurbanne",
+   "region": "france",
+   "contrat": "CDD Doctorant",
+   "type": "these",
+   "date_publication": "2026-12-07",
+   "analyse": {
+    "score": 65,
+    "niveau": "tres_proche",
+    "mode": "ia",
+    "resume": "Ce sujet de thèse au CNRS porte sur la génomique évolutive et la spéciation chez des passereaux. Il constitue une excellente opportunité de thèse en écologie évolutive, bien que le profil du candidat soit davantage orienté vers l'écologie comportementale et les biostatistiques.",
+    "missions": [
+     "Étudier le rôle des variations structurales et de la régulation des gènes dans la spéciation",
+     "Analyser des données de séquençage génomique chez les passereaux Ficedula",
+     "Rédiger des articles scientifiques et présenter les résultats"
+    ],
+    "prerequis": [
+     "BAC+5"
+    ],
+    "competences": [
+     {
+      "nom": "génétique des populations",
+      "ok": true
+     },
+     {
+      "nom": "biostatistique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Master en biologie intégrative",
+     "Formation en génétique des populations",
+     "Solides compétences en R et biostatistiques"
+    ],
+    "manques": [
+     "Expérience approfondie en génomique des populations"
+    ],
+    "bloquants": [],
+    "conseil": "Mettre en avant la formation en génétique des populations et la maîtrise des analyses statistiques sous R lors de la candidature.",
+    "salaire_min": 2300,
+    "salaire_max": 2300,
+    "duree_mois": 36,
+    "date_limite": "2026-12-28",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
    }
   },
   {
@@ -955,6 +1198,148 @@
    }
   },
   {
+   "id": "csp-O042261203001473",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-biodiversite---syndicat-mixte-gestion-parc-naturel-regional-du-pilat-reference-O042261203001473/",
+   "titre": "Chargé de mission Biodiversité - SYNDICAT MIXTE GESTION PARC NATUREL REGIONAL DU PILAT",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Loire (42)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 60,
+    "niveau": "tres_proche",
+    "mode": "ia",
+    "resume": "Poste de chargé de mission Biodiversité au sein du Parc naturel régional du Pilat. Très pertinent pour le domaine de l'écologie et de la gestion de la biodiversité, bien que le permis B soit exigé et que le poste soit situé dans la Loire (hors Île-de-France).",
+    "missions": [
+     "Animation de l'observatoire de la biodiversité du Pilat",
+     "Gestion et transmission des données naturalistes",
+     "Poursuite de l'étude sur les tourbières et projet de restauration",
+     "Participation à la vie institutionnelle du Parc"
+    ],
+    "prerequis": [
+     "Formation de niveau bac + 5 en écologie / gestion de milieux naturels / aménagement du territoire",
+     "Permis de conduire B"
+    ],
+    "competences": [
+     {
+      "nom": "Écologie",
+      "ok": true
+     },
+     {
+      "nom": "SIG",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Master Bac+5 en biologie/écologie (Master PRIAM)",
+     "Compétences en SIG (QGIS) et gestion de données"
+    ],
+    "manques": [
+     "Permis de conduire B",
+     "Expérience approfondie en gestion de projets partenariaux"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Permis de conduire B"
+     }
+    ],
+    "conseil": "Le permis de conduire est explicitement demandé et constitue un blocage réglementaire/pratique pour ce type de poste en PNR. À tenter uniquement si le permis est en cours d'obtention rapide.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé de mission Biodiversité - SYNDICAT MIXTE GESTION PARC NATUREL REGIONAL DU PILAT\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indi",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o042261203001473-charge-mission-biodiversite?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "sites": [
+     {
+      "nom": "Choisir le service public",
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-urbanisme-et-paysage---syndicat-mixte-gestion-parc-naturel-regional-du-pilat-reference-O042260428000154"
+     },
+     {
+      "nom": "emploi-territorial.fr",
+      "url": "https://emploi-territorial.fr/offre/o042260428000154-charge-e-mission-urbanisme-paysage"
+     }
+    ],
+    "cherche_le": "2026-12-08",
+    "statut": "plusieurs"
+   }
+  },
+  {
+   "id": "csp-MENJ-02-2026-46523",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/enseignante-en-sciences-de-vie-et-de-la-terre-svt-20262027---dpt-du-05-reference-MENJ-02-2026-46523/",
+   "titre": "ENSEIGNANT/E en SCIENCES DE VIE ET DE LA TERRE (SVT) 2026/2027 - DPT du 05",
+   "employeur": "Rectorat d'Aix Marseille",
+   "lieu": "Hautes Alpes (05)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-08",
+   "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DAQmX",
+   "employeur_verifie": "non_verifiable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 60,
+    "niveau": "tres_proche",
+    "mode": "ia",
+    "resume": "Poste d'enseignant contractuel en SVT dans les Hautes-Alpes pour l'année scolaire. Correspond au job alimentaire acceptable listé par le candidat, bien que l'emplacement géographique soit éloigné de l'Île-de-France.",
+    "missions": [
+     "Concevoir et mettre en œuvre des situations d'apprentissage en SVT",
+     "Transmettre des connaissances disciplinaires",
+     "Évaluer les acquis des élèves",
+     "Assurer un suivi personnalisé des élèves"
+    ],
+    "prerequis": [
+     "Master minimum en biologie, géologie ou classes prépas BCPST"
+    ],
+    "competences": [
+     {
+      "nom": "Master en biologie",
+      "ok": true
+     },
+     {
+      "nom": "médiation scientifique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Master PRIAM obtenu avec mention",
+     "Expérience en médiation scientifique (service civique)"
+    ],
+    "manques": [
+     "Expérience d'enseignement formel dans le secondaire"
+    ],
+    "bloquants": [],
+    "conseil": "Bon plan de secours en tant que job alimentaire si la recherche principale en Île-de-France prend du temps, mais attention à l'éloignement géographique par rapport à Paris 15e.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "ENSEIGNANT/E en SCIENCES DE VIE ET DE LA TERRE (SVT) 2026/2027 - DPT du 05\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Débutant \n- \n Rémunération\n Fourchette indicative pour les contractuels\nSur la base d'un te",
+   "recoupement": {
+    "sites": [],
+    "cherche_le": "2026-12-08",
+    "statut": "officiel"
+   }
+  },
+  {
    "id": "inrae-ot-31091",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31091",
@@ -1218,6 +1603,227 @@
    }
   },
   {
+   "id": "csp-2026-2477811",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/une-chargee-d-etudes-statistiques-reference-2026-2477811/",
+   "titre": "Un·e chargé·e d'études statistiques",
+   "employeur": "Université de Limoges",
+   "lieu": "Haute Vienne (87)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 60,
+    "niveau": "tres_proche",
+    "mode": "ia",
+    "resume": "Ce poste de chargé·e d'études statistiques à l'Université de Limoges implique de produire et analyser des indicateurs et enquêtes. Bien que pertinent pour les compétences en statistiques, il s'éloigne du domaine de l'écologie ou du comportement animal visé pour une future thèse.",
+    "missions": [
+     "Collecter, consolider et fiabiliser des données statistiques",
+     "Produire des indicateurs de pilotage et tableaux de bord",
+     "Concevoir et mettre en œuvre des enquêtes",
+     "Analyser les résultats et valoriser les données"
+    ],
+    "prerequis": [
+     "Maîtrise des méthodes statistiques",
+     "Maîtrise des outils de gestion et de traitement de données"
+    ],
+    "competences": [
+     {
+      "nom": "biostatistique",
+      "ok": true
+     },
+     {
+      "nom": "analyse de données",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Solides compétences en traitement de données",
+     "Rigueur méthodologique"
+    ],
+    "manques": [
+     "Maîtrise de Sphinx et PowerBI",
+     "Expérience en statistiques institutionnelles ou universitaires"
+    ],
+    "bloquants": [],
+    "conseil": "Mettez en avant vos compétences analytiques et votre maîtrise des modèles statistiques pour compenser l'absence de certains logiciels demandés.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Un·e chargé·e d'études statistiques\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nA voir selon profil\n € brut/an \n Fourchette indicativ",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "sites": [],
+    "cherche_le": "2026-12-08",
+    "statut": "officiel"
+   }
+  },
+  {
+   "id": "csp-O034261130002080",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-la-biodiversite-fh---cte-comm-vallee-de-l-herault-reference-O034261130002080/",
+   "titre": "Chargé de la biodiversité (F/H) - CTE COMM VALLEE DE L'HERAULT",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Hérault (34)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 55,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Poste de chargé(e) de mission biodiversité pour la Communauté de communes Vallée de l'Hérault. Intéressant pour le domaine de l'écologie et la biodiversité, mais l'offre mentionne une expérience confirmée exigée et le lieu est dans l'Hérault (hors Île-de-France).",
+    "missions": [
+     "Animer la stratégie Biodiversité et piloter le plan d'actions",
+     "Apporter une expertise technique et scientifique en tant que chef de file Biodiversité",
+     "Accompagner les porteurs de projet et sensibiliser les acteurs locaux",
+     "Participer aux réseaux de partenaires"
+    ],
+    "prerequis": [
+     "Formation supérieure en écologie, biodiversité ou environnement",
+     "Expérience en conduite de projets, coordination partenariale et suivi de programmes d'actions"
+    ],
+    "competences": [
+     {
+      "nom": "Écologie",
+      "ok": true
+     },
+     {
+      "nom": "Biodiversité",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Formation de niveau Bac+5 en biologie/écologie (Master PRIAM)",
+     "Solides bases en écologie"
+    ],
+    "manques": [
+     "Expérience professionnelle confirmée en conduite de projets institutionnels"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Expérience souhaitée : Confirmé"
+     }
+    ],
+    "conseil": "Mettez en avant vos stages de recherche impliquant la conception de protocoles et l'analyse de données naturalistes pour compenser le manque d'expérience confirmée.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé de la biodiversité (F/H) - CTE COMM VALLEE DE L'HERAULT\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaire",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o034261130002080-charge-biodiversite-h?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "sites": [
+     {
+      "nom": "Choisir le service public",
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/electromecanicien-fh---cte-comm-vallee-de-l-herault-reference-O034260717002261"
+     },
+     {
+      "nom": "hellowork.com",
+      "url": "https://www.hellowork.com/fr-fr/emplois/85218315.html"
+     }
+    ],
+    "cherche_le": "2026-12-08",
+    "statut": "plusieurs"
+   }
+  },
+  {
+   "id": "csp-2026-2488342",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chercheur-en-sciences-des-donnees-et-ecologie-computationnelle-fh-reference-2026-2488342/",
+   "titre": "Chercheur en sciences des données et écologie computationnelle F/H",
+   "employeur": "Institut de Recherche pour le Développement (IRD)",
+   "lieu": "Guyane (973)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 55,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Poste de chercheur en sciences des données et écologie computationnelle pour analyser des données omiques et environnementales. Le poste touche à la modélisation et à l'écologie, mais l'absence de détails sur l'expérience et le profil recherche plutôt un profil senior (ERC).",
+    "missions": [
+     "Intégrer et analyser des données hétérogènes (génomiques, phénotypiques, environnementales)",
+     "Mettre en œuvre des approches statistiques et computationnelles",
+     "Réaliser des analyses d'association (GWAS)",
+     "Développer des approches de modélisation prédictive"
+    ],
+    "prerequis": [
+     "Solides compétences en analyse quantitative de données -omiques",
+     "Bonne maîtrise de R et/ou Python",
+     "Connaissance de l'environnement Linux"
+    ],
+    "competences": [
+     {
+      "nom": "R",
+      "ok": true
+     },
+     {
+      "nom": "Python",
+      "ok": false
+     },
+     {
+      "nom": "Biostatistique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Solides bases en biostatistiques",
+     "Maîtrise de R"
+    ],
+    "manques": [
+     "Python",
+     "Données omiques / génomique avancée",
+     "Expérience post-doctorale ou doctorale implicite pour un poste de chercheur ERC"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Poste de chercheur (niveau cadre/catégorie A avec fort bagage en génomique)"
+     }
+    ],
+    "conseil": "Le poste demande des compétences poussées en génomique et un profil chercheur. Mettez en avant vos compétences en modélisation statistique et votre formation en génétique des populations si vous postulez.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chercheur en sciences des données et écologie computationnelle F/H\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchett",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "sites": [
+     {
+      "nom": "emploi-recrutement.ird.fr",
+      "url": "https://emploi-recrutement.ird.fr/offre-de-emploi/emploi-chercheur-en-sciences-des-donnees-et-ecologie-computationnelle-f-h-_865.aspx"
+     }
+    ],
+    "url_employeur": "https://emploi-recrutement.ird.fr/offre-de-emploi/emploi-chercheur-en-sciences-des-donnees-et-ecologie-computationnelle-f-h-_865.aspx",
+    "cherche_le": "2026-12-08",
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "csp-2026-2474754",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-connaissance-specialise-en-analyse-et-mise-a-disposition-de-la-donnee-biodiversite-hf-reference-2026-2474754/",
@@ -1426,41 +2032,6 @@
    }
   },
   {
-   "id": "csp-2026-2486409",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-biodiversite-et-compensations-environnementales-reference-2026-2486409/",
-   "titre": "Chargé(e) de mission Biodiversité et compensations environnementales",
-   "employeur": "Direction Départementale des Territoires et de la Mer de la Somme (DDTM 80)",
-   "lieu": "Somme (80)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 51,
-    "niveau": "proche",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Chargé(e) de mission Biodiversité et compensations environnementales\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fo"
-  },
-  {
    "id": "joo-26da1f91cfa2",
    "source": "lasecurecrute.fr",
    "url": "https://fr.jooble.org/desc/3668082019250808147?ckey=biostatisticien&rgn=12&pos=13&groupId=22976&elckey=5170822737477543289&p=1&aq=-4047633840961149357&cid=853&jobAge=7&brelb=100&bscr=20.713678&scr=20.713678",
@@ -1511,6 +2082,72 @@
    "extrait": "La CPAM des Yvelines recrute 1 Chargé d'études statistiques et Data Analyst - Mission Nationale Aller Vers Prévention(H/F) en CDI qui sera affecté(e...",
    "verifiee_le": "2026-12-08",
    "disponibilite": "non_verifiable"
+  },
+  {
+   "id": "cnrs-UMR7261-AICBEL-058",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7261-AICBEL-058/Default.aspx",
+   "titre": "Assistant.e ingénieur .e en biologie des insectes",
+   "employeur": "CNRS",
+   "lieu": "Tours",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-01",
+   "analyse": {
+    "score": 50,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "L'IRBI au CNRS de Tours recherche un·e assistant·e ingénieur·e en biologie des insectes pour un contrat de 30 mois axé sur l'élevage et le suivi d'expérimentations. L'utilisation de R Studio demandée correspond au profil, mais la localisation et le travail de laboratoire/élevage s'écartent des critères.",
+    "missions": [
+     "Prendre en charge un élevage expérimental de mouches soldats noires",
+     "Assurer le suivi des expérimentations et tenir le planning",
+     "Mener des expérimentations en lien avec une doctorante et les chercheurs",
+     "Saisir et analyser les données expérimentales"
+    ],
+    "prerequis": [
+     "BAC+3/4",
+     "Bonne connaissance de la biologie des larves et adultes d'insectes",
+     "Expérience en élevage et manipulation d'insectes"
+    ],
+    "competences": [
+     {
+      "nom": "R",
+      "ok": true
+     },
+     {
+      "nom": "biologie des insectes",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Maîtrise de R studio pour le suivi des expérimentations",
+     "Expérience en protocoles expérimentaux"
+    ],
+    "manques": [
+     "Expérience spécifique en élevage d'insectes"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Travail régulier en laboratoire / élevage (exclu par le candidat)"
+     }
+    ],
+    "conseil": "Bien que R soit demandé, le poste implique du travail de laboratoire/élevage d'insectes, ce qui ne correspond pas au projet de terrain ou de biostatistique pure du candidat.",
+    "salaire_min": 2280,
+    "salaire_max": 2409,
+    "duree_mois": 30,
+    "date_limite": "2026-12-22",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Assistant.e ingénieur .e en biologie des insectes (H/F)\n\n Institut de recherche sur la biologie de l'insecte\r\n\nTOURS • Indre-et-Loire\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 30 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut de recherche sur ",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "csp-2026-2459356",
@@ -1814,6 +2451,63 @@
    }
   },
   {
+   "id": "csp-2026-2430746",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-biodiversite-savoie-ehn214-reference-2026-2430746/",
+   "titre": "Chargé.e de mission Biodiversité (Savoie) EHN214",
+   "employeur": "Direction Régionale de l'Environnement, de l'Aménagement et du Logement Auvergne-Rhône-Alpes (DREAL Auvergne-Rhône-Alpes)",
+   "lieu": "Rhône (69)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-08",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 50,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "La DREAL Auvergne-Rhône-Alpes recherche un·e chargé·e de mission biodiversité pour le suivi des réserves naturelles et la protection des espèces. Ce poste touche à la conservation et à l'écologie, mais est géographiquement éloigné et exige une maîtrise des procédures réglementaires administratives françaises.",
+    "missions": [
+     "Assurer le suivi technique et budgétaire des réserves naturelles nationales de Savoie",
+     "Instruire les demandes de dérogations à la protection des espèces",
+     "Assurer la déclinaison régionale du plan national d'actions Gypaète barbu",
+     "Réaliser des contrôles administratifs dans le domaine de la police de la nature"
+    ],
+    "prerequis": [
+     "Expertise naturaliste en faune et flore",
+     "Maîtrise des procédures réglementaires et administratives"
+    ],
+    "competences": [
+     {
+      "nom": "écologie",
+      "ok": true
+     },
+     {
+      "nom": "suivi de faune",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Solide formation en biologie des organismes et écologie",
+     "Sensibilité forte pour la conservation de la faune"
+    ],
+    "manques": [
+     "Maîtrise des procédures réglementaires et administratives (dérogations espèces protégées)"
+    ],
+    "bloquants": [],
+    "conseil": "Soulignez vos connaissances naturalistes et votre rigueur scientifique, bien que le poste demande une forte appétence pour l'ingénierie administrative.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-05",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Chargé.e de mission Biodiversité (Savoie) EHN214\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non re"
+  },
+  {
    "id": "csp-2026-2392759",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/dupaddppspsaeupnab---inspecteur-sanitaire-pour-la-prevention-des-nuisances-animales-reference-2026-2392759/",
@@ -1990,6 +2684,69 @@
    }
   },
   {
+   "id": "csp-O974261201000063",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-en-ecologie-des-eaux-continentales-et-littorales---office-de-l-eau-de-la-reunion-reference-O974261201000063/",
+   "titre": "chargé(e) de projet en écologie des eaux continentales et littorales - OFFICE DE L'EAU DE LA REUNION",
+   "employeur": "Etablissements publics locaux",
+   "lieu": "Réunion (974)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 50,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Ce poste de chargé(e) de projet en écologie aquatique à La Réunion implique le pilotage d'études scientifiques et la valorisation de données. L'offre exige explicitement une expérience confirmée, ce qui constitue un blocage pour un premier emploi.",
+    "missions": [
+     "Élaborer et mettre en œuvre les programmes de suivi biologique des milieux aquatiques",
+     "Piloter et réaliser des études sur l'état écologique des milieux",
+     "Organiser la collecte, la validation et la diffusion des données biologiques",
+     "Développer et animer les collaborations avec les partenaires scientifiques"
+    ],
+    "prerequis": [
+     "Formation supérieure de niveau Bac+5 minimum en hydrobiologie, écologie aquatique ou domaine équivalent",
+     "Expérience confirmée"
+    ],
+    "competences": [
+     {
+      "nom": "écologie",
+      "ok": true
+     },
+     {
+      "nom": "analyse statistique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Master en biologie intégrative et écologie",
+     "Compétences en analyse statistique des données environnementales"
+    ],
+    "manques": [
+     "Expérience confirmée exigée",
+     "Spécialisation en hydrobiologie et milieux aquatiques"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Expérience souhaitée : Confirmé"
+     }
+    ],
+    "conseil": "Malgré l'exigence d'une expérience confirmée, vous pouvez tenter votre chance en valorisant la rigueur méthodologique de votre stage de recherche et vos publications.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "chargé(e) de projet en écologie des eaux continentales et littorales - OFFICE DE L'EAU DE LA REUNION\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourch",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
    "id": "csp-O095261102001190",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/105380--chargee-de-mission-strategie-departementale-biodiversite-reference-O095261102001190/",
@@ -2056,6 +2813,135 @@
    "recoupement": {
     "statut": "employeur",
     "url_employeur": "https://recrutement.valdoise.fr/5202/1/intitule-de-poste-charge-e-de-mission-strategie-departementale-biodiversite-f-h?backlink=search"
+   }
+  },
+  {
+   "id": "csp-MENJ-08-2026-50768",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/animateur--animatrice-dateliers-de-mediation-scientifique---gip-fipag-valence-reference-MENJ-08-2026-50768/",
+   "titre": "Animateur / animatrice d’ateliers de médiation scientifique - GIP FIPAG Valence",
+   "employeur": "Rectorat de Grenoble",
+   "lieu": "Drôme (26)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 45,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Ce poste d'animateur de médiation scientifique à Valence est intéressant pour la dimension de vulgarisation, mais il est géographiquement éloigné de l'Île-de-France et ne constitue pas un tremplin direct vers une thèse en recherche fondamentale. Le contrat d'un an en CDD correspond toutefois à la durée recherchée.",
+    "missions": [
+     "Conduire les séances d'animation scientifique à partir des supports fournis",
+     "Accueillir les publics et accompagner les manipulations",
+     "Animer les dispositifs Parallaxe 2050 et 2100 ainsi que les Cordées de la réussite",
+     "Préparer, installer et vérifier le matériel nécessaire aux animations"
+    ],
+    "prerequis": [
+     "Bac +2 minimum",
+     "Formation dans les domaines de l'animation, de la médiation scientifique, des sciences, du numérique, de l'électronique ou de l'éducation",
+     "Expérience d'animation auprès de jeunes ou de publics variés souhaitée"
+    ],
+    "competences": [
+     {
+      "nom": "médiation scientifique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Expérience réussie en médiation scientifique (service civique)",
+     "Aisance relationnelle et culture scientifique"
+    ],
+    "manques": [
+     "Compétences spécifiques en numérique ou électronique mentionnées dans l'offre"
+    ],
+    "bloquants": [],
+    "conseil": "Mettez en avant votre service civique de médiation scientifique au Jardin des Serres d'Auteuil pour compenser l'attente d'une expérience confirmée dans le domaine.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Animateur / animatrice d’ateliers de médiation scientifique - GIP FIPAG Valence\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\nSalaire selon profi",
+   "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DjDJN",
+   "employeur_verifie": "non_verifiable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
+   "id": "cnrs-UMR5169-LAUVER-002",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5169-LAUVER-002/Default.aspx",
+   "titre": "Assistant ingénieur en neurosciences expérimentales",
+   "employeur": "CNRS",
+   "lieu": "Toulouse",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 45,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Le CNRS recrute un·e assistant·e ingénieur·e en neurosciences expérimentales à Toulouse pour des tests comportementaux sur des rongeurs et des analyses histologiques. Le poste implique du travail en laboratoire et en animalerie, ce qui contredit les préférences du candidat, mais il offre une expérience en recherche publique.",
+    "missions": [
+     "Réaliser des tests comportementaux chez la souris selon les protocoles établis",
+     "Assurer le prélèvement et la préparation des tissus cérébraux",
+     "Réaliser des marquages immunohistochimiques et des analyses histologiques",
+     "Participer à la gestion de la lignée de souris modèle et au suivi sur Anibio"
+    ],
+    "prerequis": [
+     "BAC + 2",
+     "Bases en neurosciences et neurobiologie",
+     "Règlementation en expérimentation animale"
+    ],
+    "competences": [
+     {
+      "nom": "comportement animal",
+      "ok": true
+     },
+     {
+      "nom": "habilitation à l'expérimentation animale",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Solide formation en biologie et biologie intégrative",
+     "Expérience en suivi comportemental"
+    ],
+    "manques": [
+     "Habilitation à l'expérimentation animale",
+     "Techniques d'histologie et d'immunohistochimie"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Habilitation à l'expérimentation animale et travail en animalerie (exclu par le candidat)"
+     }
+    ],
+    "conseil": "Le candidat ayant exclu le travail de laboratoire, de paillasse et d'animalerie, ce poste n'est pas adapté malgré son ancrage académique.",
+    "salaire_min": 2280,
+    "salaire_max": 2409,
+    "duree_mois": 11,
+    "date_limite": "2026-12-17",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Assistant ingénieur en neurosciences expérimentales (H/F)\n\n Centre de Recherches sur la Cognition Animale\r\n\nTOULOUSE • Haute-Garonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 11 mois\r\n\n- \r\n BAC + 2\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nCentre de Recherches sur la",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur",
+    "sites": [
+     {
+      "nom": "Choisir le service public",
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/assistant-ingenieur-en-neurosciences-experimentales-hf-reference-UMR5169-LAUVER-002/"
+     }
+    ]
    }
   },
   {
@@ -2353,6 +3239,111 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Chargé(e) d'études et de projets statistiques (h/f)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non"
+  },
+  {
+   "id": "csp-2026-2486409",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-biodiversite-et-compensations-environnementales-reference-2026-2486409/",
+   "titre": "Chargé(e) de mission Biodiversité et compensations environnementales",
+   "employeur": "Direction Départementale des Territoires et de la Mer de la Somme (DDTM 80)",
+   "lieu": "Somme (80)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 45,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Chargé(e) de mission Biodiversité et compensations environnementales à la DDTM de la Somme. Le poste concerne l'instruction de dossiers réglementaires Natura 2000, ce qui correspond modérément aux ambitions de recherche et de modélisation du candidat, en plus d'être hors Île-de-France.",
+    "missions": [
+     "Instruction des évaluations d'incidences Natura 2000",
+     "Suivi et contrôle de la mise en oeuvre des documents d'objectifs",
+     "Instruction et contrôle des demandes de dérogation espèces protégées",
+     "Instruction et expertise des volets biodiversité et compensation environnementale"
+    ],
+    "prerequis": [
+     "Connaissance des politiques publiques 'Nature'",
+     "Connaissance dans le domaine de l'écologie"
+    ],
+    "competences": [
+     {
+      "nom": "écologie",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Formation en biologie des organismes et écologie (Master/Licence)"
+    ],
+    "manques": [
+     "Connaissance des politiques publiques et de la réglementation française"
+    ],
+    "bloquants": [],
+    "conseil": "Ce poste administratif et réglementaire s'éloigne de l'objectif de thèse en recherche comportementale ou modélisation.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": "pierre.benoit@somme.gouv.fr",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé(e) de mission Biodiversité et compensations environnementales\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fo"
+  },
+  {
+   "id": "csp-2026-2430859",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-e-de-mission-biodiversite-reference-2026-2430859/",
+   "titre": "Chargé-e de mission biodiversité",
+   "employeur": "Direction Départementale des Territoires de la Marne (DDT 51)",
+   "lieu": "Marne (51)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 45,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Poste de chargé·e de mission biodiversité au sein d'une DDT, axé sur les politiques publiques et la gestion administrative des espaces naturels. C'est un poste éloigné de la recherche académique et du comportement animal, mais qui touche à la biodiversité.",
+    "missions": [
+     "Animer et suivre les actions du PAOT Nature et biodiversité",
+     "Suivre la mise en œuvre des engagements Natura 2000",
+     "Émettre des avis techniques relatifs aux enjeux environnementaux",
+     "Réaliser des contrôles au titre de la Police de la nature"
+    ],
+    "prerequis": [
+     "Formation générale dans le domaine de l'environnement",
+     "Connaissances de la politique publique et des acteurs en matière de biodiversité"
+    ],
+    "competences": [
+     {
+      "nom": "QGIS",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Formation en biologie/écologie",
+     "Compétences en cartographie (QGIS)"
+    ],
+    "manques": [
+     "Connaissance approfondie des politiques publiques et de la réglementation française (Police de la nature)"
+    ],
+    "bloquants": [],
+    "conseil": "Mettre en avant votre formation en écologie et votre maîtrise de QGIS, ainsi que votre capacité d'analyse scientifique pour aborder les dossiers techniques.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé-e de mission biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée \n- \n Ca",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
   },
   {
    "id": "csp-2026-2484859",
@@ -3114,6 +4105,81 @@
    "disponibilite": "disponible"
   },
   {
+   "id": "csp-O076261201000286",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/technicien-biodiversite-hf---le-havre-reference-O076261201000286/",
+   "titre": "Technicien biodiversité (H/F) - LE HAVRE",
+   "employeur": "Communes",
+   "lieu": "Seine Maritime (76)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 45,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Ce poste de technicien biodiversité au Havre consiste à réaliser des suivis naturalistes et gérer des bases de données écologiques. Il est peu adapté au profil car il est axé sur le travail technique de terrain de type technicien (catégorie B) et exige le permis de conduire.",
+    "missions": [
+     "Mettre en oeuvre des suivis naturalistes de l'Atlas de la Biodiversité Communale",
+     "Alimenter et gérer la base de données Géonature",
+     "Réaliser des diagnostics de présence d'espèces protégées",
+     "Élaborer et coordonner des plans de gestion écologique",
+     "Vulgariser les connaissances scientifiques pour différents publics"
+    ],
+    "prerequis": [
+     "BTS, Bachelor ou Licence professionnelle gestion et protection de la nature",
+     "Détention du permis B"
+    ],
+    "competences": [
+     {
+      "nom": "écologie appliquée",
+      "ok": true
+     },
+     {
+      "nom": "SIG",
+      "ok": true
+     },
+     {
+      "nom": "médiation scientifique",
+      "ok": true
+     },
+     {
+      "nom": "permis de conduire",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Formation en biologie et écologie",
+     "Compétences en SIG et vulgarisation scientifique"
+    ],
+    "manques": [
+     "Permis de conduire",
+     "Compétences naturalistes avérées en entomologie/ornithologie",
+     "Expérience en marchés publics"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Capacité à se déplacer en autonomie sur le territoire, détention du permis B."
+     }
+    ],
+    "conseil": "Mettez en avant vos compétences en écologie et en analyse de données, mais l'absence de permis de conduire et le niveau technicien en font une piste secondaire.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Technicien biodiversité (H/F) - LE HAVRE\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée",
+   "lien_employeur": "https://www.sweeeft.app/offers/ville-du-havre/45543/apply?platformId=emploi-territorial",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
    "id": "inrae-ot-31041",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31041",
@@ -3364,6 +4430,279 @@
    "recoupement": {
     "statut": "employeur"
    }
+  },
+  {
+   "id": "cnrs-UMR5070-ELZBAS-019",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5070-ELZBAS-019/Default.aspx",
+   "titre": "Ingénieur·e de recherche en imagerie computationnelle et modélisation optique",
+   "employeur": "CNRS",
+   "lieu": "Toulouse",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-25",
+   "analyse": {
+    "score": 42,
+    "niveau": "eloigne",
+    "mode": "mots-cles",
+    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
+    "missions": [],
+    "prerequis": [],
+    "competences": [],
+    "atouts": [],
+    "manques": [],
+    "bloquants": [],
+    "conseil": "",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2026-12-16",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Ingénieur·e de recherche en imagerie computationnelle et modélisation optique (H/F)\n\n RESTORE, a geroscience and rejuvenation research center\r\n\nTOULOUSE • Haute-Garonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'u",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-O035261126000897",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-biodiversit-mtropolitaine-plan-canope---rennes-metropole-reference-O035261126000897/",
+   "titre": "CHARGÉ·E DE MISSION BIODIVERSITÉ MÉTROPOLITAINE (PLAN CANOPÉE) - Rennes Métropole",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Ille et Vilaine (35)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste de chargé de mission biodiversité métropolitaine à Rennes porte sur la gestion et la préservation de la nature en milieu urbain. Bien qu'intéressant pour la thématique écologique, il est situé à Rennes et s'éloigne de l'objectif principal de recherche académique et de biostatistique.",
+    "missions": [
+     "Co-construire et piloter le plan Canopée métropolitain",
+     "Animer les partenariats et les réseaux d'acteurs",
+     "Valoriser les actions en faveur de la biodiversité",
+     "Apporter une expertise et un accompagnement écologique aux communes"
+    ],
+    "prerequis": [
+     "Connaissances en agro-écologie",
+     "Expérience ou compétences en animation de réseaux et pilotage de projets"
+    ],
+    "competences": [],
+    "atouts": [
+     "Solide bagage en biologie des organismes et écologie",
+     "Capacités d'analyse et de synthèse"
+    ],
+    "manques": [
+     "Expérience confirmée en pilotage de projets institutionnels",
+     "Connaissances spécifiques en arboriculture urbaine"
+    ],
+    "bloquants": [],
+    "conseil": "Mettez en avant vos compétences en écologie et votre sens du relationnel, mais gardez à l'esprit que ce type de poste est orienté gestion territoriale plutôt que recherche.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "CHARGÉ·E DE MISSION BIODIVERSITÉ MÉTROPOLITAINE (PLAN CANOPÉE) - Rennes Métropole\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicativ",
+   "lien_employeur": "https://recrutement.rennesmetropole.fr/5074/61/charge-e-de-mission-biodiversite-metropolitaine-plan-canopee",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-08",
+   "recoupement": {
+    "url_employeur": "https://recrutement.rennesmetropole.fr/5074/61/charge-e-de-mission-biodiversite-metropolitaine-plan-canopee",
+    "statut": "employeur"
+   },
+   "disponibilite": "disponible"
+  },
+  {
+   "id": "csp-O012261123001915",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-atlas-de-la-biodiversite-communale---petr-du-haut-rouergue-reference-O012261123001915/",
+   "titre": "Chargé(e) de mission Atlas de la Biodiversité Communale - PETR du Haut Rouergue",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Aveyron (12)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste de chargé(e) de mission Atlas de la Biodiversité Communale comporte un volet d'animation et de suivi d'inventaires naturalistes intéressant pour la médiation et la biodiversité. Cependant, il est basé dans l'Aveyron, loin de l'Île-de-France, et l'offre mentionne une expérience confirmée souhaitée.",
+    "missions": [
+     "Assurer le suivi technique des études et inventaires réalisés par les partenaires naturalistes",
+     "Être l'interface entre les communes, le PETR et les structures partenaires",
+     "Mettre en place des animations de sensibilisation grand public et scolaires",
+     "Valoriser et diffuser les connaissances acquises"
+    ],
+    "prerequis": [
+     "Diplôme d'enseignement supérieur Bac+ 4/5 en environnement, écologie, biodiversité",
+     "Expérience sur des missions comparables appréciée"
+    ],
+    "competences": [
+     {
+      "nom": "médiation scientifique",
+      "ok": true
+     },
+     {
+      "nom": "QGIS",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Master en biologie/écologie",
+     "Expérience en médiation scientifique (service civique)"
+    ],
+    "manques": [
+     "Expérience professionnelle confirmée",
+     "Maîtrise de QField"
+    ],
+    "bloquants": [],
+    "conseil": "Mettre en avant le Master en écologie et l'expérience réussie en médiation scientifique pour compenser le manque d'expérience professionnelle, malgré l'éloignement géographique avec Paris.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 36,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé(e) de mission Atlas de la Biodiversité Communale - PETR du Haut Rouergue\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour ",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o012261123001915-charge-e-mission-atlas-biodiversite-communale?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
+   "id": "csp-O971261203001772",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-territoire-engage--pour-la-nature-et-biodiversite---commune-de-baie-mahault-reference-O971261203001772/",
+   "titre": "Chargé(e) de mission territoire engagé pour la nature et biodiversité - Commune de Baie-Mahault",
+   "employeur": "Communes",
+   "lieu": "Guadeloupe (971)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-08",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o971261203001772-charge-e-mission-territoire-engage-pour-nature-biodiversite?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "La Ville de Baie-Mahault recrute un·e chargé·e de mission biodiversité pour piloter son plan d'action 'Territoire Engagé pour la Nature'. Le domaine correspond aux intérêts du candidat, mais le poste est situé en Guadeloupe, ce qui ne correspond pas à la zone prioritaire en Île-de-France.",
+    "missions": [
+     "Piloter et mettre en œuvre le plan d'action de l'Atlas de la Biodiversité Communale",
+     "Animer les partenariats et accompagner les services municipaux",
+     "Contribuer à l'intégration de la biodiversité dans l'action publique",
+     "Organiser le suivi des résultats des actions de reconquête de la biodiversité"
+    ],
+    "prerequis": [
+     "Formation supérieure en biodiversité, écologie, environnement ou gestion des milieux naturels (niveau Bac +5 souhaité)",
+     "Maîtrise de la conduite de projets et de l'animation partenariale"
+    ],
+    "competences": [
+     {
+      "nom": "écologie",
+      "ok": true
+     },
+     {
+      "nom": "médiation scientifique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Diplôme de Master en biologie/écologie",
+     "Expérience en animation et communication scientifique (service civique)"
+    ],
+    "manques": [
+     "Expérience en gestion de projets territoriaux institutionnels"
+    ],
+    "bloquants": [],
+    "conseil": "Postulez en valorisant votre formation en écologie et votre aisance relationnelle, tout en gardant en tête l'éloignement géographique par rapport à l'Île-de-France.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-07",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Chargé(e) de mission territoire engagé pour la nature et biodiversité - Commune de Baie-Mahault\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourch"
+  },
+  {
+   "id": "csp-O044261124001304",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projets-citoyennete-inclusion-ecologie--parentalite---mairie-de-pont-saint-martin-reference-O044261124001304/",
+   "titre": "Chargé(e) de projets Citoyenneté, Inclusion, Ecologie & Parentalité - MAIRIE DE PONT SAINT MARTIN",
+   "employeur": "Communes",
+   "lieu": "Loire Atlantique (44)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de chargé(e) de projets Citoyenneté, Inclusion, Écologie & Parentalité pour une mairie, incluant des missions d'animation et de sensibilisation à l'environnement. Bien que l'écologie soit mentionnée, le profil relève davantage de l'animation socioculturelle et de la gestion de projets éducatifs.",
+    "missions": [
+     "Animer et coordonner le Conseil Municipal des Enfants",
+     "Développer des projets de sensibilisation à l'environnement et au développement durable",
+     "Mettre en place des actions de soutien à la parentalité et promouvoir l'inclusion",
+     "Assurer le rôle de référent du secteur adolescents et de la pause méridienne"
+    ],
+    "prerequis": [
+     "Formation dans les domaines de l'animation, de l'éducation populaire, du développement local ou de l'action sociale",
+     "Expérience en conduite de projets éducatifs"
+    ],
+    "competences": [
+     {
+      "nom": "médiation scientifique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Expérience en médiation scientifique (service civique)",
+     "Bonnes qualités relationnelles"
+    ],
+    "manques": [
+     "Diplôme ou formation spécifique en animation / éducation populaire (BPJEPS, DEJEPS, etc.)",
+     "Expérience confirmée en conduite de projets éducatifs territoriaux"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Expérience confirmée exigée en conduite de projets éducatifs"
+     }
+    ],
+    "conseil": "Valorisez votre expérience de service civique en médiation scientifique et vos ateliers auprès des scolaires. Attention toutefois, l'offre demande une expérience confirmée et s'éloigne de la recherche scientifique visée.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Chargé(e) de projets Citoyenneté, Inclusion, Ecologie & Parentalité - MAIRIE DE PONT SAINT MARTIN\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchett",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o044261124001304-charge-e-projets-citoyennete-inclusion-ecologie-parentalite?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
   },
   {
    "id": "csp-O038261119001699",
@@ -4078,6 +5417,71 @@
    }
   },
   {
+   "id": "csp-O049261120001370",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-gestionnaire-despaces-paysagers-et-referent-biodiversite-fh-reference-O049261120001370/",
+   "titre": "Responsable gestionnaire d’espaces paysagers et référent biodiversité",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Maine et Loire (49)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de responsable gestionnaire d'espaces paysagers et référent biodiversité en Maine-et-Loire. Le poste requiert une expérience avérée en management et gestion d'équipes techniques.",
+    "missions": [
+     "Manager et animer une équipe d'environ 30 agents",
+     "Piloter la gestion et l'entretien d'un patrimoine paysager",
+     "Coordonner les moyens humains, techniques et financiers",
+     "Animer et coordonner les actions liées à la biodiversité"
+    ],
+    "prerequis": [
+     "Formation supérieure bac + 5 dans les domaines du paysage, de l'écologie, de l'environnement",
+     "Expérience avérée dans la gestion d'équipes techniques",
+     "Permis B requis"
+    ],
+    "competences": [
+     {
+      "nom": "écologie",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Master en écologie / biologie"
+    ],
+    "manques": [
+     "Expérience avérée en management",
+     "Permis de conduire"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Expérience avérée dans la gestion d'équipes techniques exigée"
+     },
+     {
+      "type": "autre",
+      "texte": "Permis B requis"
+     }
+    ],
+    "conseil": "Mettez en avant vos responsabilités associatives ou vos expériences d'encadrement informelles si vous en avez, mais l'absence d'expérience salariée managériale et de permis constitue un double blocage.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Responsable gestionnaire d’espaces paysagers et référent biodiversité (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o049261120001370-responsable-gestionnaire-espaces-paysagers-referent-biodiversite-h?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
    "id": "csp-UPR3212-IPEYAL-012",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/hf-ingenieure-d-etudes-en-biologie--neurosciences-reference-UPR3212-IPEYAL-012/",
@@ -4358,6 +5762,66 @@
    }
   },
   {
+   "id": "inrae-ot-31180",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31180",
+   "titre": "Assistant-e ingénieur-e en expérimentation végétale",
+   "employeur": "INRAE",
+   "lieu": "Gruissan",
+   "region": "france",
+   "contrat": "Mission temporaire 1 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-07",
+   "analyse": {
+    "score": 35,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'assistant-e ingénieur-e en expérimentation végétale axé sur le phénotypage de la vigne et la préparation de bois. Le contrat est très court (1 mois) et le domaine est axé sur les plantes plutôt que sur le comportement animal.",
+    "missions": [
+     "Contribuer au phénotypage de caractères d'architecture sur la vigne",
+     "Saisir les mesures sur l'outil informatique Adonis",
+     "Superviser et participer à la préparation des fagots de bois à expédier",
+     "Assurer la traçabilité des échantillons"
+    ],
+    "prerequis": [
+     "Formation en agronomie ou biologie végétale (implicite)",
+     "Rigueur et aptitude au travail de terrain/champ"
+    ],
+    "competences": [
+     {
+      "nom": "Expérimentation végétale",
+      "ok": false
+     },
+     {
+      "nom": "Saisie de données",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Expérience de terrain et rigueur dans les protocoles"
+    ],
+    "manques": [
+     "Spécialisation en biologie végétale / agronomie",
+     "Expérience en viticulture"
+    ],
+    "bloquants": [],
+    "conseil": "Contrat extrêmement court (1 mois) et éloigné de votre objectif en comportement animal, mais accessible si besoin d'un contrat rapide.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 1,
+    "date_limite": "2026-12-10",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Assistant-e ingénieur-e en expérimentation végétale\n\n 11430 Gruissan \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 c",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "csp-DEF_04-00064610",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-environnement-charge-de-la-preparation-operationnelle-et-biodiversite-3b23-reference-DEF_04-00064610/",
@@ -4474,6 +5938,55 @@
    "extrait": "CHARGE(E) D'ETUDES STATISTIQUES H/F\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\nA partir de 27 764 e"
   },
   {
+   "id": "csp-2026-2486198",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-plan-biodiversit-reference-2026-2486198/",
+   "titre": "CHARGÉ.E DE MISSION PLAN BIODIVERSITÉ",
+   "employeur": "Direction Départementale des Territoires du Loiret (DDT 45)",
+   "lieu": "Loiret (45)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 35,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste de chargé de mission plan biodiversité à la DDT du Loiret permet de travailler sur les politiques publiques de protection de la nature, mais il est excentré par rapport à l'Île-de-France. De plus, il s'adresse plutôt à des profils administratifs ou juridiques en environnement qu'à un profil de recherche en éthologie.",
+    "missions": [
+     "Décliner la stratégie nationale pour la biodiversité et son volet aires protégées",
+     "Accompagner les projets pour intégrer les enjeux de biodiversité et la démarche ERC",
+     "Mettre en place une coordination nature sur le régime de protection des espèces",
+     "Contribuer à la déclinaison de la loi sur l'engrillagement"
+    ],
+    "prerequis": [
+     "Envoyer un CV et une lettre de motivation",
+     "Connaissance de l'environnement institutionnel de l'administration"
+    ],
+    "competences": [],
+    "atouts": [
+     "Solide formation en biologie et écologie (Master PRIAM)",
+     "Rigueur et capacités rédactionnelles"
+    ],
+    "manques": [
+     "Connaissance technique des politiques publiques et de l'administration",
+     "Expérience en gestion réglementaire de l'environnement"
+    ],
+    "bloquants": [],
+    "conseil": "Appuyez-vous sur votre formation pluridisciplinaire en écologie pour montrer votre compréhension des enjeux de conservation, tout en ciblant en priorité des postes plus axés sur la recherche.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": "emile.huguet@loiret.gouv.fr",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "CHARGÉ.E DE MISSION PLAN BIODIVERSITÉ\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée \n-",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
    "id": "csp-O093261020000350",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etudes-statistiques-et-pilotage---conseiller-technique--hf-reference-O093261020000350/",
@@ -4526,6 +6039,77 @@
    "extrait": "Chargé d'études, statistiques et pilotage - conseiller technique (h/f)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les "
   },
   {
+   "id": "cnrs-UMR8520-NORBEN-023",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR8520-NORBEN-023/Default.aspx",
+   "titre": "Chargé de communication et médiation scientifique",
+   "employeur": "CNRS",
+   "lieu": "Villeneuve D Ascq",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-25",
+   "analyse": {
+    "score": 35,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de chargé de communication et médiation scientifique au CNRS à Villeneuve-d'Ascq en CDD de 13 mois. Bien que le candidat possède une expérience en médiation scientifique, le poste est centré sur la communication technique en microélectronique, loin de l'écologie ou du comportement animal visé.",
+    "missions": [
+     "Concevoir et déployer les stratégies de communication et de médiation scientifique",
+     "Élaborer et mettre en œuvre les politiques éditoriales",
+     "Concevoir des supports de communication et de vulgarisation scientifique",
+     "Organiser et conduire des projets de communication et médiation scientifique"
+    ],
+    "prerequis": [
+     "Diplôme de niveau Bac +5 en communication",
+     "Niveau d'anglais B2"
+    ],
+    "competences": [
+     {
+      "nom": "Médiation scientifique",
+      "ok": true
+     },
+     {
+      "nom": "Anglais",
+      "ok": true
+     },
+     {
+      "nom": "Communication",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Master Bac+5 obtenu",
+     "Expérience en médiation scientifique",
+     "Anglais courant"
+    ],
+    "manques": [
+     "Diplôme en communication",
+     "Compétences en communication institutionnelle et gestion de projets de communication"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Titulaire d'un diplôme de niveau Bac +5 en communication"
+     }
+    ],
+    "conseil": "Le diplôme requis étant strictement en communication et le domaine (microélectronique) très éloigné de la biologie, ce poste n'est pas prioritaire.",
+    "salaire_min": 2521,
+    "salaire_max": null,
+    "duree_mois": 13,
+    "date_limite": "2026-12-16",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Chargé de communication et médiation scientifique (H/F)\n\n Institut d'Electronique de Microélectronique et de Nanotechnologie\r\n\nVILLENEUVE D ASCQ • Nord\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 13 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut d",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "csp-2026-2387656",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission--economie-circulaire-biodiversite-et-approches-econometriques-reference-2026-2387656/",
@@ -4570,6 +6154,108 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Chargé de mission \" Economie circulaire, biodiversité et approches économétriques\"\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicati"
+  },
+  {
+   "id": "csp-2026-2430853",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-d-etudes-peche-natura-2000-et-biodiversite-reference-2026-2430853/",
+   "titre": "Chargé(e) d'études Pêche, Natura 2000 et Biodiversité",
+   "employeur": "Direction Départementale des Territoires et de la Mer de Charente-Maritime (DDTM 17)",
+   "lieu": "Charente Maritime (17)",
+   "region": "france",
+   "contrat": "CDD / Fonction publique",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 35,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste de chargé(e) d'études Natura 2000 et biodiversité au sein d'une DDTM implique des missions administratives et réglementaires éloignées de la recherche en éthologie. Il n'offre pas de perspective directe de thèse académique et est situé en Charente-Maritime.",
+    "missions": [
+     "Instruire les évaluations des incidences Natura 2000 et rédiger les avis",
+     "Accompagner les acteurs territoriaux de la biodiversité et suivre les DOCOB",
+     "Assurer l'expertise biodiversité terrestre pour les dossiers d'autorisation et PLU",
+     "Mettre en œuvre la réglementation relative à la pêche en eau douce"
+    ],
+    "prerequis": [
+     "Emploi ouvert aux titulaires et aux contractuels",
+     "Catégorie B"
+    ],
+    "competences": [
+     {
+      "nom": "QGIS",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Solide formation en écologie et biologie des organismes"
+    ],
+    "manques": [
+     "Expérience en instruction réglementaire",
+     "Connaissance approfondie du droit de l'environnement"
+    ],
+    "bloquants": [],
+    "conseil": "Le poste étant très axé sur l'administration et la police de l'environnement, cela correspond peu au projet de recherche et de thèse du candidat, mais le profil Master est recevable pour un contrat public de catégorie B.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé(e) d'études Pêche, Natura 2000 et Biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n N",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
+   "id": "csp-2026-2396109",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-coordination-et-accompagnement---eau-et-biodiversite-reference-2026-2396109/",
+   "titre": "Chargé(e) de mission coordination et accompagnement - eau et biodiversité",
+   "employeur": "Direction Départementale des Territoires de l'Eure-et-Loir (DDT 28)",
+   "lieu": "Eure et Loir (28)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 35,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de chargé(e) de mission coordination et accompagnement - eau et biodiversité au sein d'une Direction Départementale des Territoires. L'offre est peu pertinente car elle s'oriente fortement vers le droit administratif et la gestion réglementaire plutôt que vers l'écologie scientifique ou la biostatistique.",
+    "missions": [
+     "Assurer l'accompagnement réglementaire et juridique sur l'eau et la biodiversité",
+     "Copiloter le guichet unique des avis",
+     "Animer et suivre les instances consultatives",
+     "Piloter certains dossiers complexes et élaborer des doctrines ou synthèses"
+    ],
+    "prerequis": [
+     "Compétences solides en droit administratif",
+     "Maîtrise de la réglementation portant sur l'eau et la biodiversité",
+     "CV et lettre de motivation obligatoires"
+    ],
+    "competences": [],
+    "atouts": [
+     "Intérêt pour la préservation de l'environnement"
+    ],
+    "manques": [
+     "Compétences en droit administratif",
+     "Maîtrise de la réglementation eau et biodiversité"
+    ],
+    "bloquants": [],
+    "conseil": "Le poste demande une expertise en droit public et réglementation que vous n'avez pas dans votre formation en biologie. Si vous souhaitez postuler, mettez en avant vos connaissances en écologie générale et votre rigueur scientifique, mais la sélection risque d'être difficile face à des juristes.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": "sgc-mobilite@eure-et-loir.gouv.fr",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé(e) de mission coordination et accompagnement - eau et biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nselon profil\n € brut/an \n Fourchette indicativ",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
   },
   {
    "id": "joo-62115b865a2e",
@@ -5636,6 +7322,72 @@
    }
   },
   {
+   "id": "cnrs-UMR5242-ZAYCHA-009",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5242-ZAYCHA-009/Default.aspx",
+   "titre": "Assistant ingénieur modèles poissons (cichlidés et Zebrafish)",
+   "employeur": "CNRS",
+   "lieu": "Lyon 07",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-27",
+   "analyse": {
+    "score": 30,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Assistant ingénieur pour le maintien d'élevages et études comportementales sur les poissons à Lyon. Le poste implique du travail en animalerie et de la biologie moléculaire, ce qui ne correspond pas aux souhaits du candidat.",
+    "missions": [
+     "Assurer l’entretien quotidien de l’élevage de cichlidés",
+     "Participer à l’étude du comportement parental chez les cichlidés",
+     "Participer à la gestion des lignées poisson-zèbres",
+     "Réaliser des coupes de cerveaux et des immunomarquages"
+    ],
+    "prerequis": [
+     "BAC+3/4",
+     "Habilitation à l'expérimentation animale niveau concepteur ou réalisateur"
+    ],
+    "competences": [
+     {
+      "nom": "biologie moléculaire",
+      "ok": false
+     },
+     {
+      "nom": "aquariologie",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Expérience de recherche sur les zebrafish (stage M1 INRAE)"
+    ],
+    "manques": [
+     "Habilitation à l'expérimentation animale",
+     "Biologie moléculaire de paillasse",
+     "Expérience en aquariologie"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Habilitation à l'expérimentation animale nécessaire"
+     }
+    ],
+    "conseil": "Le candidat souhaite éviter le travail de laboratoire (paillasse, animalerie). De plus, l'habilitation expérimentation animale manque.",
+    "salaire_min": 2302,
+    "salaire_max": 2302,
+    "duree_mois": 12,
+    "date_limite": "2026-12-18",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Assistant ingénieur modèles poissons (cichlidés et Zebrafish) H/F\n\n Institut de génomique fonctionnelle de Lyon\r\n\nLYON 07 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut de génomique fonction",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "inrae-ot-31125",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31125",
@@ -5782,76 +7534,6 @@
    }
   },
   {
-   "id": "csp-O035261106001438",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charg-de-mission-atlas-de-biodiversit-intercommunale-hf---vallons-de-haute-bretagne-communaute-reference-O035261106001438/",
-   "titre": "CHARGÉ DE MISSION ATLAS DE BIODIVERSITÉ INTERCOMMUNALE (H/F) - Vallons de Haute Bretagne Communauté",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Ille et Vilaine (35)",
-   "region": "france",
-   "contrat": "CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-07",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o035261106001438-chargE-mission-atlas-biodiversitE-intercommunale?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 30,
-    "niveau": "eloigne",
-    "mode": "ia",
-    "resume": "Pilotage d'un Atlas de Biodiversité Intercommunale combinant terrain, SIG et animation locale près de Rennes. L'offre exige un permis de conduire indispensable et s'éloigne de la recherche académique en biostatistique.",
-    "missions": [
-     "Piloter et animer la réalisation de l'Atlas de Biodiversité Intercommunale (ABI)",
-     "Réaliser des inventaires naturalistes et analyser les données",
-     "Mobiliser et animer les acteurs locaux et les réunions",
-     "Mettre en œuvre les outils SIG"
-    ],
-    "prerequis": [
-     "Formation supérieure en écologie, environnement ou gestion des milieux naturels",
-     "Permis B indispensable"
-    ],
-    "competences": [
-     {
-      "nom": "QGIS",
-      "ok": true
-     },
-     {
-      "nom": "Analyse de données",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Maîtrise de QGIS",
-     "Bonnes compétences en inventaires et écologie"
-    ],
-    "manques": [
-     "Permis de conduire",
-     "Expérience en animation de territoire"
-    ],
-    "bloquants": [
-     {
-      "type": "autre",
-      "texte": "Permis B indispensable"
-     }
-    ],
-    "conseil": "Le manque de permis de conduire et l'éloignement géographique de la recherche en laboratoire en font un choix peu stratégique.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-07",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-07",
-   "extrait": "CHARGÉ DE MISSION ATLAS DE BIODIVERSITÉ INTERCOMMUNALE (H/F) - Vallons de Haute Bretagne Communauté\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fo",
-   "recoupement": {
-    "sites": [],
-    "cherche_le": "2026-11-07",
-    "statut": "officiel"
-   }
-  },
-  {
    "id": "csp-2026-2488327",
    "source": "MNHN",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission--cites--faune-fh-reference-2026-2488327/",
@@ -5969,6 +7651,68 @@
    "extrait": "Chargé de mission « CITES » faune (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée "
   },
   {
+   "id": "csp-O089261201000622",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-biodiversite---communaute-de-communes-de-puisaye-forterre-reference-O089261201000622/",
+   "titre": "Chargé(e) de mission biodiversité - COMMUNAUTE DE COMMUNES DE PUISAYE-FORTERRE",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Yonne (89)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 30,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste de chargé(e) de mission biodiversité en collectivité demande explicitement un permis B indispensable et une expérience dans la protection des espaces naturels. De plus, il est situé dans l'Yonne et ne correspond pas au cœur de cible académique et statistique du candidat.",
+    "missions": [
+     "Suivre et piloter la mise en œuvre des actions du Plan paysage",
+     "Accompagner la prise en compte de la biodiversité dans les politiques publiques",
+     "Mobiliser les acteurs du territoire autour de projets partenariats",
+     "Communiquer et sensibiliser les élus et habitants"
+    ],
+    "prerequis": [
+     "Diplôme de niveau Bac+5 spécialisé en écologie appliquée ou gestion des espaces naturels",
+     "Permis B indispensable",
+     "Expérience dans la protection ou la gestion des espaces naturels appréciée"
+    ],
+    "competences": [
+     {
+      "nom": "QGIS",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Diplôme Bac+5 en écologie / biologie"
+    ],
+    "manques": [
+     "Permis de conduire",
+     "Expérience professionnelle",
+     "Maîtrise de QGIS"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Permis B indispensable"
+     }
+    ],
+    "conseil": "Le permis B étant explicitement exigé et non possédé par le candidat, la candidature a très peu de chances d'aboutir.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chargé(e) de mission biodiversité - COMMUNAUTE DE COMMUNES DE PUISAYE-FORTERRE\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non rense",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o089261201000622-charge-e-mission-biodiversite?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
    "id": "csp-MINT_BA067ATA-128116",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-du-suivi-des-politiques-publiques-environnement-energies-biodiversite-agriculture-reference-MINT_BA067ATA-128116/",
@@ -6035,6 +7779,68 @@
    },
    "vu_le": "2026-10-28",
    "extrait": "Chargé(e) du suivi des politiques publiques environnement, énergies, biodiversité, agriculture\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Débutant \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette i"
+  },
+  {
+   "id": "cnrs-UMR7330-CELPIN-023",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7330-CELPIN-023/Default.aspx",
+   "titre": "Chercheur en reconstitutions glaciaires en Antarctique de l’Est à l’aide de la datation par le 14C in situ et de la modélisation glaciaire",
+   "employeur": "CNRS",
+   "lieu": "Aix En Provence",
+   "region": "france",
+   "contrat": "Chercheur CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-27",
+   "analyse": {
+    "score": 30,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Contrat de chercheur pour des analyses géochronologiques et des reconstitutions glaciaires en Antarctique. Le poste exige un doctorat, ce qui constitue un frein éliminatoire pour le candidat.",
+    "missions": [
+     "Réaliser des analyses 14C in situ au laboratoire ANSTO à Melbourne",
+     "Séparation de quartz et préparation géochimique",
+     "Modélisation de l'histoire glaciaire"
+    ],
+    "prerequis": [
+     "Doctorat",
+     "Niveau d'anglais C2",
+     "Compétence en analyse des isotopes cosmogéniques et modélisation numérique"
+    ],
+    "competences": [
+     {
+      "nom": "Anglais courant",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Excellent niveau d'anglais (IELTS 8.5)",
+     "Solides compétences en modélisation et analyse de données"
+    ],
+    "manques": [
+     "Doctorat",
+     "Compétences en géochronologie et isotopes cosmogéniques"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé"
+     }
+    ],
+    "conseil": "Le poste s'adressant explicitement à des chercheurs titulaires d'un doctorat, la candidature n'est pas recevable en l'état.",
+    "salaire_min": 3131,
+    "salaire_max": 4342,
+    "duree_mois": 4,
+    "date_limite": "2026-12-18",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chercheur en reconstitutions glaciaires en Antarctique de l’Est à l’aide de la datation par le 14C in situ et de la modélisation glaciaire\n\n Centre de Recherche et d'Enseignement des Géosciences de l'Environnement\r\n\nAIX EN PROVENCE • Bouches-du-Rhône\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 4 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes d",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "csp-APHP_2026-20464",
@@ -7082,6 +8888,84 @@
    }
   },
   {
+   "id": "inrae-ot-31181",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31181",
+   "titre": "Ingénieur (e) de recherche (IR) en chimie des produits naturels",
+   "employeur": "INRAE",
+   "lieu": "Castanet-Tolosan",
+   "region": "france",
+   "contrat": "Mission temporaire 16 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-07",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur de recherche en chimie des produits naturels impliquant des analyses métabolomiques et RMN. Cette offre ne correspond pas au profil quantitatif et comportemental du candidat et exige un doctorat.",
+    "missions": [
+     "Identifier et caractériser des molécules actives issues de microorganismes",
+     "Mettre en œuvre des techniques d'extraction, isolement et spectrométrie",
+     "Effectuer des tests d'activité antifongique en chambre de culture et en serre",
+     "Collaborer entre le LIPME et le MNHN à Paris"
+    ],
+    "prerequis": [
+     "Doctorat en chimie des produits naturels ou discipline apparentée",
+     "Expérience en extraction et caractérisation par spectrométrie de masse et RMN",
+     "Maîtrise des outils de chémoinformatique et métabolomique"
+    ],
+    "competences": [
+     {
+      "nom": "Chimie des produits naturels",
+      "ok": false
+     },
+     {
+      "nom": "Spectrométrie",
+      "ok": true
+     },
+     {
+      "nom": "Anglais",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Anglais courant",
+     "Expérience de terrain ou en expérimentation biologique"
+    ],
+    "manques": [
+     "Doctorat",
+     "Chimie des produits naturels",
+     "RMN",
+     "Chémoinformatique",
+     "Métabolomique"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé"
+     },
+     {
+      "type": "experience",
+      "texte": "Solide expérience en extraction, RMN et chémoinformatique exigée"
+     }
+    ],
+    "conseil": "Le poste exige un doctorat et des compétences poussées en chimie analytique que vous ne possédez pas. Candidature non recommandée.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 16,
+    "date_limite": "2027-01-08",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Ingénieur (e) de recherche (IR) en chimie des produits naturels\n\n 31320 - CASTANET TOLOSAN \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "csp-2026-2437742",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-d-etudes-en-biologie-cellulaire-et-immunologie-reference-2026-2437742/",
@@ -7461,6 +9345,112 @@
    }
   },
   {
+   "id": "csp-AGRI_2026-17-A6D8500077-58147",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-sante-et-protection-animales---pole-volailles-reference-AGRI_2026-17-A6D8500077-58147/",
+   "titre": "Inspecteur Santé et Protection Animales - Pôle volailles",
+   "employeur": "Direction départementale de la protection des populations de Vendée (DDPP 85)",
+   "lieu": "Vendée (85)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste d'inspecteur en santé et protection animales en Vendée implique des contrôles en élevage et des enquêtes sanitaires. Bien que lié au monde animal, il s'agit d'un travail administratif et d'inspection éloigné de la recherche en éthologie ou biostatistique.",
+    "missions": [
+     "Suivi technique, administratif et financier des dossiers Influenza Aviaire et Salmonelles",
+     "Préparer et réaliser des contrôles en élevage",
+     "Réaliser et transmettre des prélèvements",
+     "Rédiger des rapports d'inspection et des procès-verbaux"
+    ],
+    "prerequis": [
+     "Niveau 5 Diplômes de niveau bac +2"
+    ],
+    "competences": [],
+    "atouts": [
+     "Connaissances en biologie animale et réglementations"
+    ],
+    "manques": [
+     "Expérience en inspection ou contrôle sanitaire",
+     "Permis de conduire"
+    ],
+    "bloquants": [],
+    "conseil": "Ce poste est très éloigné de l'objectif de thèse en comportement animal et se situe hors de l'Île-de-France. Mettez plutôt en avant vos compétences en analyse de données pour viser des postes d'ingénieur d'études.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": "Jennifer DELIZY (jennifer.delizy@vendee.gouv.fr), Guillaume VENET (guillaume.venet@vendee.gouv.fr)",
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Inspecteur Santé et Protection Animales - Pôle volailles\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Débutant \n- \n Rémunération\n Fourchette indicative pour les contractuels\nIndice majoré 455 à 470 selon expérience\n € brut/an \n Fourchette ind",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500077-58147",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-08",
+   "recoupement": {
+    "url_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500077-58147",
+    "statut": "employeur"
+   },
+   "disponibilite": "disponible"
+  },
+  {
+   "id": "csp-AGRI_2026-17-A6D8500131-58146",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-en-sante-et-protection-animales---vaccins-iahp-reference-AGRI_2026-17-A6D8500131-58146/",
+   "titre": "Inspecteur en santé et protection animales - Vaccins IAHP",
+   "employeur": "Direction départementale de la protection des populations de Vendée (DDPP 85)",
+   "lieu": "Vendée (85)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste d'inspecteur en santé et protection animales est centré sur la gestion de la vaccination et les contrôles en élevage avicole en Vendée. C'est un poste d'inspection réglementaire qui ne correspond pas au profil de chercheur en écologie comportementale ou biostatisticien visé.",
+    "missions": [
+     "Gestion et suivi de la vaccination IAHP",
+     "Suivi technique, administratif et financier des dossiers santé animale",
+     "Préparer et réaliser des contrôles et prélèvements",
+     "Rédiger des rapports d'inspection et des procès-verbaux"
+    ],
+    "prerequis": [
+     "Niveau 5 Diplômes de niveau bac +2"
+    ],
+    "competences": [],
+    "atouts": [
+     "Formation en biologie"
+    ],
+    "manques": [
+     "Connaissances réglementaires des contrôles",
+     "Permis de conduire"
+    ],
+    "bloquants": [],
+    "conseil": "Poste éloigné des intérêts scientifiques du candidat (comportement animal, biostatistiques) et situé en région. Candidature non prioritaire.",
+    "salaire_min": 2200,
+    "salaire_max": 2200,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": "Guillaume VENET (Guillaume.venet@vendee.gouv.fr)",
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Inspecteur en santé et protection animales - Vaccins IAHP\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nIndice majoré 450\n2200€ bruts\n € brut/an \n Fourchette indicati",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500131-58146",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-08",
+   "recoupement": {
+    "url_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500131-58146",
+    "statut": "employeur"
+   },
+   "disponibilite": "disponible"
+  },
+  {
    "id": "csp-APHP_2026-20379",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/lead-clinical-data-manager-fh--reference-APHP_2026-20379/",
@@ -7628,896 +9618,6 @@
    "recoupement": {
     "statut": "employeur"
    }
-  },
-  {
-   "id": "csp-MENJ-08-2026-50768",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/animateur--animatrice-dateliers-de-mediation-scientifique---gip-fipag-valence-reference-MENJ-08-2026-50768/",
-   "titre": "Animateur / animatrice d’ateliers de médiation scientifique - GIP FIPAG Valence",
-   "employeur": "Rectorat de Grenoble",
-   "lieu": "Drôme (26)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DjDJN",
-   "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2486198",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-plan-biodiversit-reference-2026-2486198/",
-   "titre": "CHARGÉ.E DE MISSION PLAN BIODIVERSITÉ",
-   "employeur": "Direction Départementale des Territoires du Loiret (DDT 45)",
-   "lieu": "Loiret (45)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-O035261126000897",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-biodiversit-mtropolitaine-plan-canope---rennes-metropole-reference-O035261126000897/",
-   "titre": "CHARGÉ·E DE MISSION BIODIVERSITÉ MÉTROPOLITAINE (PLAN CANOPÉE) - Rennes Métropole",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Ille et Vilaine (35)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-11",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "https://recrutement.rennesmetropole.fr/5074/61/charge-e-de-mission-biodiversite-metropolitaine-plan-canopee",
-   "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-08",
-   "recoupement": {
-    "url_employeur": "https://recrutement.rennesmetropole.fr/5074/61/charge-e-de-mission-biodiversite-metropolitaine-plan-canopee",
-    "statut": "employeur"
-   },
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR8520-NORBEN-023",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR8520-NORBEN-023/Default.aspx",
-   "titre": "Chargé de communication et médiation scientifique",
-   "employeur": "CNRS",
-   "lieu": "Villeneuve D Ascq",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-25",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-16",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-O034261130002080",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-la-biodiversite-fh---cte-comm-vallee-de-l-herault-reference-O034261130002080/",
-   "titre": "Chargé de la biodiversité (F/H) - CTE COMM VALLEE DE L'HERAULT",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Hérault (34)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o034261130002080-charge-biodiversite-h?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-O042261203001473",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-biodiversite---syndicat-mixte-gestion-parc-naturel-regional-du-pilat-reference-O042261203001473/",
-   "titre": "Chargé de mission Biodiversité - SYNDICAT MIXTE GESTION PARC NATUREL REGIONAL DU PILAT",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Loire (42)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-02",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o042261203001473-charge-mission-biodiversite?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2430853",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-d-etudes-peche-natura-2000-et-biodiversite-reference-2026-2430853/",
-   "titre": "Chargé(e) d'études Pêche, Natura 2000 et Biodiversité",
-   "employeur": "Direction Départementale des Territoires et de la Mer de Charente-Maritime (DDTM 17)",
-   "lieu": "Charente Maritime (17)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-O012261123001915",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-atlas-de-la-biodiversite-communale---petr-du-haut-rouergue-reference-O012261123001915/",
-   "titre": "Chargé(e) de mission Atlas de la Biodiversité Communale - PETR du Haut Rouergue",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Aveyron (12)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-16",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o012261123001915-charge-e-mission-atlas-biodiversite-communale?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-O089261201000622",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-biodiversite---communaute-de-communes-de-puisaye-forterre-reference-O089261201000622/",
-   "titre": "Chargé(e) de mission biodiversité - COMMUNAUTE DE COMMUNES DE PUISAYE-FORTERRE",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Yonne (89)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o089261201000622-charge-e-mission-biodiversite?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2396109",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-mission-coordination-et-accompagnement---eau-et-biodiversite-reference-2026-2396109/",
-   "titre": "Chargé(e) de mission coordination et accompagnement - eau et biodiversité",
-   "employeur": "Direction Départementale des Territoires de l'Eure-et-Loir (DDT 28)",
-   "lieu": "Eure et Loir (28)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-O044261124001304",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projets-citoyennete-inclusion-ecologie--parentalite---mairie-de-pont-saint-martin-reference-O044261124001304/",
-   "titre": "Chargé(e) de projets Citoyenneté, Inclusion, Ecologie & Parentalité - MAIRIE DE PONT SAINT MARTIN",
-   "employeur": "Communes",
-   "lieu": "Loire Atlantique (44)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-24",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o044261124001304-charge-e-projets-citoyennete-inclusion-ecologie-parentalite?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2297190",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-e-d-etudes-et-de-projets-statistiques-reference-2026-2297190/",
-   "titre": "Chargé-e d'études et de projets statistiques",
-   "employeur": "Direction Régionale de l'Environnement, de l'Aménagement et du Logement Occitanie (DREAL Occitanie)",
-   "lieu": "Hérault (34)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2430859",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-e-de-mission-biodiversite-reference-2026-2430859/",
-   "titre": "Chargé-e de mission biodiversité",
-   "employeur": "Direction Départementale des Territoires de la Marne (DDT 51)",
-   "lieu": "Marne (51)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2486470",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-du-service-eau-et-biodiversite-reference-2026-2486470/",
-   "titre": "Chef(fe) du service eau et biodiversité",
-   "employeur": "Direction Départementale des Territoires et de la Mer d'Ille-et-Vilaine (DDTM 35)",
-   "lieu": "Ille et Vilaine (35)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR7330-CELPIN-023",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7330-CELPIN-023/Default.aspx",
-   "titre": "Chercheur en reconstitutions glaciaires en Antarctique de l’Est à l’aide de la datation par le 14C in situ et de la modélisation glaciaire",
-   "employeur": "CNRS",
-   "lieu": "Aix En Provence",
-   "region": "france",
-   "contrat": "Chercheur CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-27",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Poste de chercheur : doctorat généralement exigé"
-     }
-    ],
-    "conseil": "Un critère ne colle pas avec ton profil. Si le sujet te plaît, contacte quand même le responsable pour en discuter.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-18",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-2026-2488342",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chercheur-en-sciences-des-donnees-et-ecologie-computationnelle-fh-reference-2026-2488342/",
-   "titre": "Chercheur en sciences des données et écologie computationnelle F/H",
-   "employeur": "Institut de Recherche pour le Développement (IRD)",
-   "lieu": "Guyane (973)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Poste de chercheur : doctorat généralement exigé"
-     }
-    ],
-    "conseil": "Un critère ne colle pas avec ton profil. Si le sujet te plaît, contacte quand même le responsable pour en discuter.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-03",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR5070-ELZBAS-019",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5070-ELZBAS-019/Default.aspx",
-   "titre": "Ingénieur·e de recherche en imagerie computationnelle et modélisation optique",
-   "employeur": "CNRS",
-   "lieu": "Toulouse",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-25",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-16",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UMR6074-ANNORG-011",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR6074-ANNORG-011/Default.aspx",
-   "titre": "Post-doc  sur la modélisation et la simulation énergétiques des équipements Wi-Fi",
-   "employeur": "CNRS",
-   "lieu": "Rennes",
-   "region": "france",
-   "contrat": "Chercheur CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-24",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-15",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UPR8001-OLILLO-003",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UPR8001-OLILLO-003/Default.aspx",
-   "titre": "Post-doc : Caractérisation et modélisation de lasers pulsés pour applications quantiques",
-   "employeur": "CNRS",
-   "lieu": "Toulouse",
-   "region": "france",
-   "contrat": "Chercheur CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-25",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-16",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-O049261120001370",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-gestionnaire-despaces-paysagers-et-referent-biodiversite-fh-reference-O049261120001370/",
-   "titre": "Responsable gestionnaire d’espaces paysagers et référent biodiversité",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Maine et Loire (49)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-20",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o049261120001370-responsable-gestionnaire-espaces-paysagers-referent-biodiversite-h?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR7372-DELBON-022",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7372-DELBON-022/Default.aspx",
-   "titre": "TECHNICIEN.NE FAUNE SAUVAGE",
-   "employeur": "CNRS",
-   "lieu": "Villiers En Bois",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-17",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-O076261201000286",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/technicien-biodiversite-hf---le-havre-reference-O076261201000286/",
-   "titre": "Technicien biodiversité (H/F) - LE HAVRE",
-   "employeur": "Communes",
-   "lieu": "Seine Maritime (76)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-01",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "https://www.sweeeft.app/offers/ville-du-havre/45543/apply?platformId=emploi-territorial",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2477811",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/une-chargee-d-etudes-statistiques-reference-2026-2477811/",
-   "titre": "Un·e chargé·e d'études statistiques",
-   "employeur": "Université de Limoges",
-   "lieu": "Haute Vienne (87)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-O974261201000063",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-en-ecologie-des-eaux-continentales-et-littorales---office-de-l-eau-de-la-reunion-reference-O974261201000063/",
-   "titre": "chargé(e) de projet en écologie des eaux continentales et littorales - OFFICE DE L'EAU DE LA REUNION",
-   "employeur": "Etablissements publics locaux",
-   "lieu": "Réunion (974)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 24,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-03",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
   },
   {
    "id": "csp-2026-2396124",
@@ -8812,166 +9912,6 @@
    "disponibilite": "non_verifiable"
   },
   {
-   "id": "csp-O019261203000837",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-de-fourriere-animale-hf---commune-de-brive-la-gaillarde-reference-O019261203000837/",
-   "titre": "Agent de fourrière animale (h/f) - COMMUNE DE BRIVE-LA-GAILLARDE",
-   "employeur": "Communes",
-   "lieu": "Corrèze (19 )",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-03",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o019261203000837-agent-fourriere-animale?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR5169-LAUVER-002",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5169-LAUVER-002/Default.aspx",
-   "titre": "Assistant ingénieur en neurosciences expérimentales",
-   "employeur": "CNRS",
-   "lieu": "Toulouse",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-17",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur",
-    "sites": [
-     {
-      "nom": "Choisir le service public",
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/assistant-ingenieur-en-neurosciences-experimentales-hf-reference-UMR5169-LAUVER-002/"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cnrs-UMR7261-AICBEL-058",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7261-AICBEL-058/Default.aspx",
-   "titre": "Assistant.e ingénieur .e en biologie des insectes",
-   "employeur": "CNRS",
-   "lieu": "Tours",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-22",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-AGRI_2026-17-A6D1500006-58159",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-service-sante-et-protection-animale-reference-AGRI_2026-17-A6D1500006-58159/",
-   "titre": "Chef de service santé et protection animale",
-   "employeur": "Direction départementale de l'emploi, du travail, des solidarités et de la protection des populations du Cantal (DDETSPP 15)",
-   "lieu": "Cantal (15)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-13",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D1500006-58159",
-   "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-08",
-   "recoupement": {
-    "url_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D1500006-58159",
-    "statut": "employeur"
-   },
-   "disponibilite": "disponible"
-  },
-  {
    "id": "cnrs-UMR7249-NICBON-012",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7249-NICBON-012/Default.aspx",
@@ -8986,7 +9926,7 @@
     "score": 18,
     "niveau": "hors",
     "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
+    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
     "missions": [],
     "prerequis": [],
     "competences": [],
@@ -8999,96 +9939,15 @@
      }
     ],
     "conseil": "Un critère ne colle pas avec ton profil. Si le sujet te plaît, contacte quand même le responsable pour en discuter.",
-    "salaire_min": null,
-    "salaire_max": null,
+    "salaire_min": 3131,
+    "salaire_max": 4806,
     "duree_mois": null,
     "date_limite": "2026-12-14",
     "contact": null,
     "lien_these": false
    },
    "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UMR5075-VALLAN-059",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5075-VALLAN-059/Default.aspx",
-   "titre": "Chercheur en biologie structurale",
-   "employeur": "CNRS",
-   "lieu": "Grenoble",
-   "region": "france",
-   "contrat": "Chercheur CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-03",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Poste de chercheur : doctorat généralement exigé"
-     }
-    ],
-    "conseil": "Un critère ne colle pas avec ton profil. Si le sujet te plaît, contacte quand même le responsable pour en discuter.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-24",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UMR5203-JULBOU-002",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULBOU-002/Default.aspx",
-   "titre": "Ingénieur en biologie structurale des protéines membranaires",
-   "employeur": "CNRS",
-   "lieu": "Montpellier",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-22",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
+   "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
    "verifiee_le": "2026-12-08",
    "disponibilite": "disponible",
    "recoupement": {
@@ -9170,355 +10029,6 @@
    "recoupement": {
     "statut": "employeur"
    }
-  },
-  {
-   "id": "csp-AGRI_2026-17-A6D8500077-58147",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-sante-et-protection-animales---pole-volailles-reference-AGRI_2026-17-A6D8500077-58147/",
-   "titre": "Inspecteur Santé et Protection Animales - Pôle volailles",
-   "employeur": "Direction départementale de la protection des populations de Vendée (DDPP 85)",
-   "lieu": "Vendée (85)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-13",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500077-58147",
-   "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-08",
-   "recoupement": {
-    "url_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500077-58147",
-    "statut": "employeur"
-   },
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-AGRI_2026-17-A6D8500131-58146",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-en-sante-et-protection-animales---vaccins-iahp-reference-AGRI_2026-17-A6D8500131-58146/",
-   "titre": "Inspecteur en santé et protection animales - Vaccins IAHP",
-   "employeur": "Direction départementale de la protection des populations de Vendée (DDPP 85)",
-   "lieu": "Vendée (85)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-13",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500131-58146",
-   "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-08",
-   "recoupement": {
-    "url_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D8500131-58146",
-    "statut": "employeur"
-   },
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR5588-GWECOU-001",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5588-GWECOU-001/Default.aspx",
-   "titre": "Post-Doctorate  : micronageurs pilotés par ultrasons",
-   "employeur": "CNRS",
-   "lieu": "St Martin D Heres",
-   "region": "france",
-   "contrat": "Chercheur CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-23",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-14",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-MENJ-04-2026-50940",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/professeure-contractuelle-de-sciences-et-vie-de-la-terre-svt-reference-MENJ-04-2026-50940/",
-   "titre": "Professeur(e) contractuel(le) de Sciences et Vie de la Terre (SVT)",
-   "employeur": "Rectorat de Bordeaux",
-   "lieu": "Gironde (33)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-07",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DkA3J",
-   "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-INRAE-OT-31162",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/preparateur-trice-en-biologie-reference-INRAE-OT-31162/",
-   "titre": "Préparateur-trice en biologie",
-   "employeur": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement (INRAE)",
-   "lieu": "Gironde (33)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-12-04",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-15",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "lien_employeur": "http://jobs.inrae.fr/ot-31162",
-   "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-08",
-   "recoupement": {
-    "url_employeur": "http://jobs.inrae.fr/ot-31162",
-    "statut": "employeur"
-   },
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-MENJ-70-2026-51580",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/technicienne-de-recherche-et-formation-en-svt-caen-14-reference-MENJ-70-2026-51580/",
-   "titre": "Technicien.ne de recherche et formation en SVT, Caen, 14",
-   "employeur": "Rectorat de Normandie",
-   "lieu": "Calvados (14)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-15",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DoHFu",
-   "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR7325-VALSEV-169",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7325-VALSEV-169/Default.aspx",
-   "titre": "chercheur/chercheuse en croissance de films minces et d’hétérostructures supraconductrices/antiferromagnétique et étude de leurs propriétés électroniques",
-   "employeur": "CNRS",
-   "lieu": "Marseille 09",
-   "region": "france",
-   "contrat": "Chercheur CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-03",
-   "analyse": {
-    "score": 18,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Poste de chercheur : doctorat généralement exigé"
-     }
-    ],
-    "conseil": "Un critère ne colle pas avec ton profil. Si le sujet te plaît, contacte quand même le responsable pour en discuter.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-24",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "joo-aa6c8a328744",
-   "source": "smartrecruiters.com",
-   "url": "https://fr.jooble.org/desc/5531204952336815123?ckey=biostatisticien&rgn=12&pos=1&groupId=22976&elckey=2013434705987675092&p=1&aq=8854650605253798476&cid=853&jobAge=177&brelb=100&bscr=178.02115&scr=178.02115",
-   "titre": "Biostatisticien (H/F)",
-   "employeur": "Agence de la biomédecine",
-   "lieu": "Saint-Denis",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-27",
-   "salaire_texte": "",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "...systèmes d’allocation des greffons. Le pôle est composé de quatre biostatisticien( ne)s et d’un(e) médecin épidémiologiste, responsable du pôle....",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "non_verifiable"
-  },
-  {
-   "id": "csp-DEF_27-00060625",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etude-pilotage-effectifs-et-organisation-reference-DEF_27-00060625/",
-   "titre": "CHARGE D'ETUDE PILOTAGE EFFECTIFS ET ORGANISATION",
-   "employeur": "Service infrastructure de la défense (SID)",
-   "lieu": "Yvelines (78)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
   },
   {
    "id": "csp-DEF_54-00072358",
@@ -10125,6 +10635,65 @@
     "statut": "employeur",
     "url_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-17-A6D1400004-58116"
    }
+  },
+  {
+   "id": "csp-O019261203000837",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-de-fourriere-animale-hf---commune-de-brive-la-gaillarde-reference-O019261203000837/",
+   "titre": "Agent de fourrière animale (h/f) - COMMUNE DE BRIVE-LA-GAILLARDE",
+   "employeur": "Communes",
+   "lieu": "Corrèze (19 )",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "La commune de Brive-la-Gaillarde recherche un·e agent·e de fourrière animale pour la capture et l'hébergement d'animaux. Ce poste ne correspond pas aux compétences quantitatives ni aux ambitions de recherche du candidat.",
+    "missions": [
+     "Assurer la capture, la prise en charge et l'hébergement des animaux errants ou en état de divagation",
+     "Assurer l'accueil du public sur le site de Puymège et la gestion des encaissements",
+     "Participer aux astreintes du service et intervenir sur des situations à risques",
+     "Gérer la régulation des nuisibles et appliquer les protocoles de sécurité"
+    ],
+    "prerequis": [
+     "Connaissance de la réglementation relative aux chiens dangereux et du Code Rural",
+     "Maîtrise des techniques de capture et de manipulation des animaux"
+    ],
+    "competences": [
+     {
+      "nom": "comportement animal",
+      "ok": true
+     },
+     {
+      "nom": "R",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Connaissances en éthologie et comportement animal"
+    ],
+    "manques": [
+     "Expérience en fourrière",
+     "Connaissance des logiciels administratifs de régie"
+    ],
+    "bloquants": [],
+    "conseil": "Poste très éloigné de la recherche académique et de la biostatistique visée. Candidature non recommandée sauf besoin alimentaire urgent.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Agent de fourrière animale (h/f) - COMMUNE DE BRIVE-LA-GAILLARDE\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les foncti",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o019261203000837-agent-fourriere-animale?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
   },
   {
    "id": "inrae-ot-31072",
@@ -10851,6 +11420,55 @@
    }
   },
   {
+   "id": "cnrs-UMR5203-JULBOU-002",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULBOU-002/Default.aspx",
+   "titre": "Ingénieur en biologie structurale des protéines membranaires",
+   "employeur": "CNRS",
+   "lieu": "Montpellier",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-01",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste d'ingénieur en biologie structurale se concentre sur la purification et la production de protéines membranaires en laboratoire. Cette offre de travail de paillasse ne correspond pas aux aspirations du candidat orienté vers l'écologie, le comportement animal et la biostatistique.",
+    "missions": [
+     "Réaliser des expériences de biologie moléculaire et de clonage",
+     "Assurer l'expression, la production et la purification de protéines membranaires",
+     "Caractériser la qualité et la stabilité des échantillons protéiques",
+     "Préparer des échantillons pour la cryo-microscopie électronique"
+    ],
+    "prerequis": [
+     "Licence ou master en biologie, biochimie, biotechnologies"
+    ],
+    "competences": [],
+    "atouts": [
+     "Formation en biologie (Master PRIAM)"
+    ],
+    "manques": [
+     "Biologie moléculaire de paillasse"
+    ],
+    "bloquants": [],
+    "conseil": "Le candidat souhaite éviter le travail de laboratoire de paillasse. Si vous candidatez malgré tout, mettez en avant votre rigueur expérimentale acquise lors de votre stage à l'INRAE.",
+    "salaire_min": 2522,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2026-12-22",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Ingénieur en biologie structurale des protéines membranaires (H/F)\n\n Institut de génomique fonctionnelle\r\n\nMONTPELLIER • Hérault\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut de génomique fonctionn",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "csp-2026-2176494",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieure-d-etude-sen-biologielab-manager-reference-2026-2176494/",
@@ -11274,6 +11892,126 @@
    }
   },
   {
+   "id": "cnrs-UPR8001-MORDEL-024",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UPR8001-MORDEL-024/Default.aspx",
+   "titre": "Poste IT en contrat CDD (IE) [] sur la caractérisation phénotypique par microscopie",
+   "employeur": "CNRS",
+   "lieu": "Toulouse",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-08",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste d'ingénieur d'études au CNRS concerne la caractérisation phénotypique par microscopie et apprentissage automatique. Il est peu intéressant car il est axé sur la biologie cellulaire et la microscopie plutôt que sur l'écologie ou le comportement animal.",
+    "missions": [
+     "Imager les cellules et caractériser leur phénotype",
+     "Réaliser de la culture cellulaire",
+     "Mettre en œuvre l'analyse d'image automatique"
+    ],
+    "prerequis": [
+     "BAC+3/4"
+    ],
+    "competences": [
+     {
+      "nom": "culture cellulaire",
+      "ok": false
+     },
+     {
+      "nom": "microscopie",
+      "ok": false
+     },
+     {
+      "nom": "utilisation de Python",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Formation en biologie"
+    ],
+    "manques": [
+     "Python",
+     "culture cellulaire",
+     "microscopie"
+    ],
+    "bloquants": [],
+    "conseil": "Le poste demande Python et de la culture cellulaire, ce qui ne correspond pas au profil quantitatif et éthologique du candidat.",
+    "salaire_min": 2497,
+    "salaire_max": 2497,
+    "duree_mois": 6,
+    "date_limite": "2026-12-29",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Poste IT en contrat CDD (IE) [H/F] sur la caractérisation phénotypique par microscopie\n\n Nouveau\r\n\n Laboratoire d'analyse et d'architecture des systèmes\r\n\nTOULOUSE • Haute-Garonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-INRAE-OT-31162",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/preparateur-trice-en-biologie-reference-INRAE-OT-31162/",
+   "titre": "Préparateur-trice en biologie",
+   "employeur": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement (INRAE)",
+   "lieu": "Gironde (33)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste de préparateur-trice en biologie à l'INRAE (Cestas Pierroton) axé sur la préparation d'échantillons et la manipulation en laboratoire. Ce poste implique un travail de paillasse qui va à l'encontre des préférences du candidat.",
+    "missions": [
+     "Réception, préparation et conditionnement d'échantillons biologiques",
+     "Préparation de solutions et réactifs selon des protocoles établis",
+     "Réalisation de manipulations simples et tenue d'un cahier de laboratoire",
+     "Saisie informatique de données"
+    ],
+    "prerequis": [
+     "Formation en biologie"
+    ],
+    "competences": [
+     {
+      "nom": "biologie moléculaire de paillasse",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Formation solide en biologie"
+    ],
+    "manques": [
+     "Travail de laboratoire et de paillasse non souhaité par le candidat"
+    ],
+    "bloquants": [],
+    "conseil": "Bien que le candidat n'ait pas de bloquant formel d'expérience, le poste de technicien de laboratoire de paillasse ne correspond pas au projet professionnel orienté vers l'écologie comportementale, la biostatistique ou le terrain.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Préparateur-trice en biologie\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionna",
+   "lien_employeur": "http://jobs.inrae.fr/ot-31162",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-08",
+   "recoupement": {
+    "url_employeur": "http://jobs.inrae.fr/ot-31162",
+    "statut": "employeur"
+   },
+   "disponibilite": "disponible"
+  },
+  {
    "id": "inrae-ot-31162",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31162",
@@ -11461,6 +12199,63 @@
    "recoupement": {
     "statut": "employeur"
    }
+  },
+  {
+   "id": "csp-MENJ-70-2026-51580",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/technicienne-de-recherche-et-formation-en-svt-caen-14-reference-MENJ-70-2026-51580/",
+   "titre": "Technicien.ne de recherche et formation en SVT, Caen, 14",
+   "employeur": "Rectorat de Normandie",
+   "lieu": "Calvados (14)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste de technicien.ne de recherche et formation en SVT dans un lycée ou un établissement scolaire, axé sur la préparation des TP et la gestion de laboratoire. Ce poste ne correspond pas aux ambitions de recherche, d'éthologie ou de biostatistiques du candidat et constitue un travail de paillasse/technique non visé.",
+    "missions": [
+     "Assurer la qualité du service et le bon déroulement des cours et des TP",
+     "Préparer le matériel et les produits pour les travaux pratiques de SVT",
+     "Entretenir les appareils scientifiques (ExAO, électrophorèse, PCR)",
+     "Gérer les stocks et les inventaires du laboratoire"
+    ],
+    "prerequis": [
+     "Niveau 4 : Baccalauréat scientifique à dominante SVT ou biotechnologies"
+    ],
+    "competences": [
+     {
+      "nom": "biologie",
+      "ok": true
+     },
+     {
+      "nom": "conception de protocoles",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Solide formation scientifique en biologie"
+    ],
+    "manques": [
+     "Poste trop éloigné de la recherche en éthologie et de l'analyse de données"
+    ],
+    "bloquants": [],
+    "conseil": "À éviter, ce poste de technicien de laboratoire en lycée ne valorise pas vos compétences en biostatistiques ni votre projet de thèse en éthologie.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Technicien.ne de recherche et formation en SVT, Caen, 14\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nRémunération variable selon diplômes et expériences professionn",
+   "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DoHFu",
+   "employeur_verifie": "non_verifiable",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
   },
   {
    "id": "inrae-ot-30456",
@@ -11982,6 +12777,76 @@
    }
   },
   {
+   "id": "cnrs-UMR5095-KILAUD-081",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5095-KILAUD-081/Default.aspx",
+   "titre": "Assistant Ingénieur en biologie cellulaire",
+   "employeur": "CNRS",
+   "lieu": "Bordeaux",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-13",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste d'assistant ingénieur en biologie cellulaire sur les biofilms de levures à Bordeaux. Ne correspond pas au projet du candidat en comportement animal et biostatistiques, et impose un travail de laboratoire exclu par le profil.",
+    "missions": [
+     "Mettre en œuvre des techniques de culture cellulaire (S. cerevisiae, C. albicans)",
+     "Conduire des protocoles pour évaluer le statut quiescent des cellules",
+     "Réaliser un criblage de molécules candidates sur des modèles de biofilms",
+     "Consigner et présenter les résultats des analyses"
+    ],
+    "prerequis": [
+     "BAC + 2 minimum",
+     "Connaissances en microbiologie et biologie cellulaire"
+    ],
+    "competences": [
+     {
+      "nom": "Pack Office",
+      "ok": true
+     },
+     {
+      "nom": "biologie cellulaire",
+      "ok": false
+     },
+     {
+      "nom": "microbiologie",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Solide formation scientifique en biologie (Master)",
+     "Rigueur expérimentale"
+    ],
+    "manques": [
+     "Compétences en microbiologie et biologie cellulaire de paillasse",
+     "Expérience en culture de levures"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Travail de laboratoire (paillasse/culture) explicitement exclu par le candidat"
+     }
+    ],
+    "conseil": "Offre inadaptée aux objectifs de recherche en comportement animal et biostatistiques du candidat.",
+    "salaire_min": 2280,
+    "salaire_max": 2409,
+    "duree_mois": 6,
+    "date_limite": "2026-12-19",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Assistant Ingénieur en biologie cellulaire (H/F)\n\n Institut de Biochimie et Génétique Cellulaires\r\n\nBORDEAUX • Gironde\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC + 2\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut de Biochimie et Génétique Cellula",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "cnrs-UMR9002-CHABOU-010",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UMR9002-CHABOU-010/Default.aspx",
@@ -12212,6 +13077,58 @@
    "disponibilite": "non_verifiable"
   },
   {
+   "id": "csp-2026-2486470",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-du-service-eau-et-biodiversite-reference-2026-2486470/",
+   "titre": "Chef(fe) du service eau et biodiversité",
+   "employeur": "Direction Départementale des Territoires et de la Mer d'Ille-et-Vilaine (DDTM 35)",
+   "lieu": "Ille et Vilaine (35)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-04",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste de chef·fe de service eau et biodiversité, relevant de l'encadrement supérieur (catégorie A+). Ce poste nécessite une expérience managériale importante et des compétences de pilotage incompatibles avec le profil d'un jeune diplômé.",
+    "missions": [
+     "Définition et portage de la politique de l'eau et de la nature au niveau départemental",
+     "Management interne et encadrement d'une équipe de 30 agents",
+     "Représentation de la DDTM dans le cadre des réunions stratégiques"
+    ],
+    "prerequis": [
+     "Expérience directe ou transposable aux domaines eau, agronomie ou biodiversité",
+     "Compétences managériales"
+    ],
+    "competences": [],
+    "atouts": [
+     "Intérêt pour la biodiversité"
+    ],
+    "manques": [
+     "Expérience professionnelle en management",
+     "Première expérience professionnelle"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Poste à responsabilités d'encadrement supérieur (A+) nécessitant une expérience confirmée en management et pilotage de service."
+     }
+    ],
+    "conseil": "Ne pas candidater, le poste est réservé à des profils expérimentés en encadrement.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": "ddtm-directeur@ille-et-vilaine.gouv.fr",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "Chef(fe) du service eau et biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée ",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible"
+  },
+  {
    "id": "cnrs-UPR9002-ANGSIM-001",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UPR9002-ANGSIM-001/Default.aspx",
@@ -12318,6 +13235,73 @@
    "extrait": "Gestionnaire administratif-ve d’Unité Mixte de Recherche\n\n 34398 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées d",
    "verifiee_le": "2026-12-08",
    "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-UMR5261-ARNJAC-002",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/hf-ingenieure-d-etudes-en-biologie-cellulaire-et-preclinique--physiologie-musculaire-et-therapie-gen-reference-UMR5261-ARNJAC-002/",
+   "titre": "H/F Ingénieur·e d'études en biologie cellulaire et préclinique – Physiologie musculaire et thérapie gén",
+   "employeur": "CNRS",
+   "lieu": "Rhône (69)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-08",
+   "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur d'études en biologie cellulaire et préclinique sur la physiologie musculaire à Lyon. Ne correspond ni au domaine visé (comportement animal, écologie) ni au format de poste recherché (travail de paillasse/animalerie exclu).",
+    "missions": [
+     "Réaliser et entretenir des cultures de cellules musculaires humaines",
+     "Mettre en œuvre des expériences de traitement cellulaire et des essais de coculture",
+     "Participer aux protocoles expérimentaux chez la souris",
+     "Réaliser des analyses histologiques et immunohistochimiques"
+    ],
+    "prerequis": [
+     "Diplôme en biologie"
+    ],
+    "competences": [
+     {
+      "nom": "biologie cellulaire et moléculaire",
+      "ok": false
+     },
+     {
+      "nom": "expérimentation animale",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Niveau Master en biologie",
+     "Capacités d'analyse et rigueur"
+    ],
+    "manques": [
+     "Habilitation à l'expérimentation animale",
+     "Expérience en culture cellulaire humaine et histologie"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Travail de laboratoire (paillasse et animalerie) exclu par le candidat"
+     }
+    ],
+    "conseil": "Poste de laboratoire pur, à éviter au regard du projet professionnel orienté vers l'écologie comportementale et les biostatistiques.",
+    "salaire_min": 2521,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2026-12-29",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "H/F Ingénieur·e d'études en biologie cellulaire et préclinique – Physiologie musculaire et thérapie gén\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les con",
    "recoupement": {
     "statut": "employeur"
    }
@@ -12948,6 +13932,70 @@
    }
   },
   {
+   "id": "cnrs-UMR5261-ARNJAC-002",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx",
+   "titre": "Ingénieur·e d'études en biologie cellulaire et préclinique – Physiologie musculaire et thérapie génique.",
+   "employeur": "CNRS",
+   "lieu": "Lyon 08",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-07",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste d'ingénieur d'études au CNRS concerne la physiologie musculaire et la thérapie génique préclinique. Il ne correspond pas aux attentes du candidat qui souhaite éviter le travail de laboratoire de paillasse.",
+    "missions": [
+     "Réaliser et entretenir des cultures de cellules musculaires",
+     "Participer aux protocoles expérimentaux chez la souris",
+     "Analyser les résultats et assurer la traçabilité des données"
+    ],
+    "prerequis": [
+     "BAC+3/4 (Master 2 ou diplôme d'ingénieur recommandé)"
+    ],
+    "competences": [
+     {
+      "nom": "biologie cellulaire",
+      "ok": false
+     },
+     {
+      "nom": "culture cellulaire",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Niveau Master 2"
+    ],
+    "manques": [
+     "Biologie cellulaire de paillasse",
+     "Habilitation à l'expérimentation animale",
+     "Culture cellulaire"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Travail en animalerie / expérimentation animale sur souris sans habilitation"
+     }
+    ],
+    "conseil": "Poste à éviter car il implique de la biologie moléculaire de paillasse et de l'expérimentation animale en laboratoire, ce qui va à l'encontre des critères d'exclusion du candidat.",
+    "salaire_min": 2521,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2026-12-28",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-08",
+   "extrait": "Ingénieur·e d'études en biologie cellulaire et préclinique – Physiologie musculaire et thérapie génique.\n\n Nouveau\r\n\n Pathophysiologie et génétique du neurone et du muscle\r\n\nLYON 08 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre",
+   "verifiee_le": "2026-12-08",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "cnrs-UMR5557-BEABIG-048",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx",
@@ -13380,76 +14428,6 @@
    "disponibilite": "disponible"
   },
   {
-   "id": "csp-2026-2418414",
-   "source": "MNHN",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/assistant-du-service-accueil-et-relation-clients-fh-reference-2026-2418414/",
-   "titre": "Assistant du service Accueil et Relation Clients",
-   "employeur": "MNHN",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-10-23",
-   "analyse": {
-    "score": 8,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-10-23",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2418318",
-   "source": "MNHN",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/cheffe-d-quipe-sret-nuit-fh-reference-2026-2418318/",
-   "titre": "CHEF(FE) D'ÉQUIPE SÛRETÉ NUIT",
-   "employeur": "MNHN",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-10-23",
-   "analyse": {
-    "score": 8,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-10-23",
-   "extrait": "",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
    "id": "csp-2026-2474579",
    "source": "MNHN",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-action-culturelle-fh-reference-2026-2474579/",
@@ -13557,41 +14535,6 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1673&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2416427",
-   "source": "MNHN",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-services-applicatifs-iam--outils-collaboratifs--authentification-fh-reference-2026-2416427/",
-   "titre": "Chargé de services applicatifs IAM & outils collaboratifs / authentification",
-   "employeur": "MNHN",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-10-23",
-   "analyse": {
-    "score": 8,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-10-23",
-   "extrait": "",
    "verifiee_le": "2026-12-08",
    "disponibilite": "disponible"
   },
@@ -13777,41 +14720,6 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1690&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-08",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-2026-2441110",
-   "source": "MNHN",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-financier-et-comptable-fh-reference-2026-2441110/",
-   "titre": "Gestionnaire financier et comptable",
-   "employeur": "MNHN",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-10-23",
-   "analyse": {
-    "score": 8,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-10-23",
-   "extrait": "",
    "verifiee_le": "2026-12-08",
    "disponibilite": "disponible"
   },
