@@ -1,2 +1,18 @@
-23:28:35 Recoupement : 0 pages revérifiées (0 plus en ligne), 0 recherches sur le web
-23:28:35 Revérification : 0 offres retirées du site, 251 restantes
+02:52:04   plus en ligne : Doctorant  en neurobiologie évolutive / neuroéthologie (https://emploi.cnrs.fr/Offres/Doctorant/UMR9191-ANTCOU-001/Default.aspx)
+02:53:28   plus en ligne : Ingénieur de recherche en environnements géo-naturels et anthropisés (https://emploi.cnrs.fr/Offres/CDD/UMR6249-SEBLAN-022/Default.aspx)
+02:53:39 Retirée chez l'employeur : Chargé d'études en analyse de données statistiques H/F (https://recrutement-unicaen.nous-recrutons.fr/poste/7u09n57ymd-charge-detudes-en-analyse-de-donnees-statistiques-hf/)
+02:53:39   plus en ligne : Chargé d'études en analyse de données statistiques H/F (https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etudes-en-analyse-de-donnees-statistiques-hf-reference-2026-2458198/)
+02:55:53   plus en ligne : Doctorant  Modélisation multi-échelle des interactions et du transport (https://emploi.cnrs.fr/Offres/CDD/UMR5239-CHRCHA-010/Default.aspx)
+02:56:05 Retirée chez l'employeur : Ingénieur en techniques biologiques (H/F) - biologie de la c (https://emploi.cnrs.fr/Offres/CDD/UMR9198-DANNOO-006/Default.aspx)
+02:56:05   plus en ligne : Ingénieur en techniques biologiques (H/F) - biologie de la chromatine (https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-en-techniques-biologiques-hf---biologie-de-la-chromatine-reference-UMR9198-DANNOO-006/)
+02:58:54   plus en ligne : Ingénieur en techniques biologiques  - biologie de la chromatine (https://emploi.cnrs.fr/Offres/CDD/UMR9198-DANNOO-006/Default.aspx)
+02:59:26   plus en ligne : Ingénieur de recherche  en neurosciences computationnelles (https://emploi.cnrs.fr/Offres/CDD/UMR6174-JEAAUC-012/Default.aspx)
+03:03:52 Recoupement : 251 pages revérifiées (7 plus en ligne), 0 recherches sur le web
+03:03:52   retirée : Doctorant  en neurobiologie évolutive / neuroéthologie (https://emploi.cnrs.fr/Offres/Doctorant/UMR9191-ANTCOU-001/Default.aspx)
+03:03:52   retirée : Ingénieur de recherche en environnements géo-naturels et anthropisés (https://emploi.cnrs.fr/Offres/CDD/UMR6249-SEBLAN-022/Default.aspx)
+03:03:52   retirée : Chargé d'études en analyse de données statistiques H/F (https://recrutement-unicaen.nous-recrutons.fr/poste/7u09n57ymd-charge-detudes-en-analyse-de-donnees-statistiques-hf/)
+03:03:52   retirée : Doctorant  Modélisation multi-échelle des interactions et du transport (https://emploi.cnrs.fr/Offres/CDD/UMR5239-CHRCHA-010/Default.aspx)
+03:03:52   retirée : Ingénieur en techniques biologiques (H/F) - biologie de la chromatine (https://emploi.cnrs.fr/Offres/CDD/UMR9198-DANNOO-006/Default.aspx)
+03:03:52   retirée : Ingénieur en techniques biologiques  - biologie de la chromatine (https://emploi.cnrs.fr/Offres/CDD/UMR9198-DANNOO-006/Default.aspx)
+03:03:52   retirée : Ingénieur de recherche  en neurosciences computationnelles (https://emploi.cnrs.fr/Offres/CDD/UMR6174-JEAAUC-012/Default.aspx)
+03:03:52 Revérification : 7 offres retirées du site, 244 restantes
