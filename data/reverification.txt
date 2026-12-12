@@ -1,14 +1,11 @@
-05:48:47   plus en ligne : Offre de thèse  : Comportement thermique et climatique de toitures mét (https://emploi.cnrs.fr/Offres/Doctorant/UMR8236-MARHEN-001/Default.aspx)
-05:49:05   plus en ligne : Assistant-e ingénieur-e en expérimentation végétale (https://jobs.inrae.fr/ot-31180)
-05:49:44   plus en ligne : Ingénieur de recherche  en analyse chimique (https://emploi.cnrs.fr/Offres/CDD/UMR9168-DAVTOU-005/Default.aspx)
-05:50:00   plus en ligne : / Doctorante en géomorphologie littorale et modélisation côtière. (https://emploi.cnrs.fr/Offres/Doctorant/UMR7330-NOEGAR-077/Default.aspx)
-05:50:38   plus en ligne : Ingénieur de recherche  en traitement du signal et instrumentation pou (https://emploi.cnrs.fr/Offres/CDD/UMR7039-GILMIL-002/Default.aspx)
-05:53:43   plus en ligne : Chercheur post-doctoral en biologie structurale et fonctionnelle des A (https://emploi.cnrs.fr/Offres/CDD/UPR9002-ANGSIM-001/Default.aspx)
-05:55:12 Recoupement : 244 pages revérifiées (6 plus en ligne), 0 recherches sur le web
-05:55:12   retirée : Offre de thèse  : Comportement thermique et climatique de toitures mét (https://emploi.cnrs.fr/Offres/Doctorant/UMR8236-MARHEN-001/Default.aspx)
-05:55:12   retirée : Assistant-e ingénieur-e en expérimentation végétale (https://jobs.inrae.fr/ot-31180)
-05:55:12   retirée : Ingénieur de recherche  en analyse chimique (https://emploi.cnrs.fr/Offres/CDD/UMR9168-DAVTOU-005/Default.aspx)
-05:55:12   retirée : / Doctorante en géomorphologie littorale et modélisation côtière. (https://emploi.cnrs.fr/Offres/Doctorant/UMR7330-NOEGAR-077/Default.aspx)
-05:55:12   retirée : Ingénieur de recherche  en traitement du signal et instrumentation pou (https://emploi.cnrs.fr/Offres/CDD/UMR7039-GILMIL-002/Default.aspx)
-05:55:12   retirée : Chercheur post-doctoral en biologie structurale et fonctionnelle des A (https://emploi.cnrs.fr/Offres/CDD/UPR9002-ANGSIM-001/Default.aspx)
-05:55:12 Revérification : 6 offres retirées du site, 238 restantes
+05:49:33   plus en ligne : Ingénieur d'études  en Biologie cellulaire et Mécanobiologie cutanée ( (https://emploi.cnrs.fr/Offres/CDD/UMR5305-CEDCHA-002/Default.aspx)
+05:49:38 Retirée chez l'employeur : Ingénieur d'études (H/F) en Biologie cellulaire et Mécanobio (https://emploi.cnrs.fr/Offres/CDD/UMR5305-CEDCHA-002/Default.aspx)
+05:49:38   plus en ligne : Ingénieur d'études (H/F) en Biologie cellulaire et Mécanobiologie cuta (https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-d-etudes-hf-en-biologie-cellulaire-et-mecanobiologie-cutanee-15-mois-developpement-d-un-reference-UMR5305-CEDCHA-002/)
+05:50:28   plus en ligne : Ingénieur de Recherche en électrophysiologie et neurosciences de la do (https://emploi.cnrs.fr/Offres/CDD/UMR5203-EMMBOU-005/Default.aspx)
+05:53:59   plus en ligne : Ingénieur d’études en administration des services numériques et sécuri (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-269/Default.aspx)
+05:54:57 Recoupement : 238 pages revérifiées (4 plus en ligne), 0 recherches sur le web
+05:54:58   retirée : Ingénieur d'études  en Biologie cellulaire et Mécanobiologie cutanée ( (https://emploi.cnrs.fr/Offres/CDD/UMR5305-CEDCHA-002/Default.aspx)
+05:54:58   retirée : Ingénieur d'études (H/F) en Biologie cellulaire et Mécanobiologie cuta (https://emploi.cnrs.fr/Offres/CDD/UMR5305-CEDCHA-002/Default.aspx)
+05:54:58   retirée : Ingénieur de Recherche en électrophysiologie et neurosciences de la do (https://emploi.cnrs.fr/Offres/CDD/UMR5203-EMMBOU-005/Default.aspx)
+05:54:58   retirée : Ingénieur d’études en administration des services numériques et sécuri (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-269/Default.aspx)
+05:54:58 Revérification : 4 offres retirées du site, 234 restantes
