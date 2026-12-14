@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T04:51+01:00",
+ "maj": "2026-12-14T09:43+01:00",
  "offres": [
   {
    "id": "cnrs-UMR7179-YAMSEK-001",
@@ -67,6 +67,93 @@
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-2026-2498034",
+   "source": "MNHN",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-en-ecologie-marine-des-communautes-de-poissons-cotiers-rocheux-fh-reference-2026-2498034/",
+   "titre": "Chargé de mission en écologie marine des communautés de poissons côtiers rocheux",
+   "employeur": "MNHN",
+   "lieu": "Ille et Vilaine (35)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1697&id_origin=0",
+   "employeur_verifie": "non_verifiable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 78,
+    "niveau": "coeur",
+    "mode": "ia",
+    "resume": "Poste au MNHN (Station de Dinard) centré sur la gestion et l'analyse biostatistique de données écologiques marines, pouvant déboucher sur une publication. C'est une excellente opportunité d'ingénieur d'études valorisant pleinement vos compétences en R et biostatistique, bien que situé en Bretagne.",
+    "missions": [
+     "Structurer et gérer des jeux de données complexes en écologie marine",
+     "Réaliser les analyses biostatistiques spatiales et temporelles sous R",
+     "Rédiger ou co-rédiger les livrables du projet ASPER et participer à la rédaction d'un article scientifique",
+     "Participer ponctuellement aux missions de terrain de suivi des poissons côtiers"
+    ],
+    "prerequis": [
+     "Formation Bac+5 / Master en écologie, biologie marine ou biostatistique",
+     "Maîtrise de la programmation sous R et de l'analyse de données complexes",
+     "Connaissances en écologie des communautés de poissons et théorie de l'échantillonnage",
+     "Connaissance des principes FAIR et Open Data"
+    ],
+    "competences": [
+     {
+      "nom": "Programmation et modélisation sous R",
+      "ok": true
+     },
+     {
+      "nom": "Biostatistique et analyse de données écologiques",
+      "ok": true
+     },
+     {
+      "nom": "Rédaction d'articles scientifiques",
+      "ok": true
+     },
+     {
+      "nom": "Écologie des communautés de poissons marins",
+      "ok": false
+     },
+     {
+      "nom": "Principes FAIR et Open Data",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Excellente maîtrise de R et des analyses statistiques de données biologiques",
+     "Expérience préalable sur modèle poisson (larves de zebrafish à l'INRAE)",
+     "Déjà co-auteur d'une publication scientifique internationale",
+     "Affinité forte avec le milieu de la recherche académique et le MNHN"
+    ],
+    "manques": [
+     "Connaissances spécifiques en écologie marine des poissons côtiers rocheux",
+     "Pratique formelle des bases de données de biodiversité (SINP, GBIF, principes FAIR)"
+    ],
+    "bloquants": [],
+    "conseil": "Mettez en avant votre rigueur statistique sous R, votre publication scientifique et votre stage INRAE sur modèle poisson. Montrez votre capacité d'adaptation rapide aux spécificités de la faune marine côtière.",
+    "salaire_min": 2300,
+    "salaire_max": 2600,
+    "duree_mois": null,
+    "date_limite": "2027-01-11",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Chargé de mission en écologie marine des communautés de poissons côtiers rocheux (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n2300€ -2600€par mois avant pas\n €",
+   "recoupement": {
+    "sites": [
+     {
+      "nom": "recrutement.mnhn.fr",
+      "url": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1340&id_origin=0"
+     }
+    ],
+    "url_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1340&id_origin=0",
+    "cherche_le": "2026-12-14",
     "statut": "employeur"
    }
   },
@@ -456,6 +543,80 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "TECHNICIEN.NE FAUNE SAUVAGE H/F\n\n Centre d'études biologiques de Chizé\r\n\nVILLIERS EN BOIS • Deux-Sèvres\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nCentre d'études biologiques de Chizé\n\nType de Contrat\n\nIT en",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "inrae-ot-31191",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31191",
+   "titre": "Thèse sur les effets de la sylviculture, les sécheresses et les ongulés sur la durabilité de la forêt",
+   "employeur": "INRAE",
+   "lieu": "Saint-Martin-d'Hères",
+   "region": "france",
+   "contrat": "Thèse 36 mois",
+   "type": "these",
+   "date_publication": "2026-12-09",
+   "analyse": {
+    "score": 75,
+    "niveau": "coeur",
+    "mode": "ia",
+    "resume": "Sujet de thèse de 36 mois combinant modélisation forestière et impact de l'abroutissement par les ongulés sauvages. Très pertinent pour votre projet de thèse en écologie quantitative et interactions faune-milieu, bien que situé en région grenobloise.",
+    "missions": [
+     "Réaliser la synthèse bibliographique sur les interactions sylviculture, sécheresse et grands herbivores",
+     "Prendre en main, calibrer et évaluer les modèles sous la plateforme de simulation CAPSIS",
+     "Sélectionner des placettes forestières et réaliser des mesures de terrain complémentaires sur la régénération",
+     "Construire des plans d'expériences de simulation et analyser statistiquement les résultats",
+     "Rédiger des articles scientifiques et valoriser les travaux en congrès"
+    ],
+    "prerequis": [
+     "Diplôme de Master 2 ou école d'ingénieur en écologie, modélisation écologique ou sciences forestières",
+     "Compétences solides en analyse de données et modélisation"
+    ],
+    "competences": [
+     {
+      "nom": "Modélisation et simulation écologique",
+      "ok": true
+     },
+     {
+      "nom": "Biostatistique et analyse de données sous R",
+      "ok": true
+     },
+     {
+      "nom": "Écologie de terrain et collecte de données",
+      "ok": true
+     },
+     {
+      "nom": "Écologie des ongulés et interactions faune-végétation",
+      "ok": true
+     },
+     {
+      "nom": "Plateforme CAPSIS / modélisation forestière",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Solide bagage biostatistique et modélisation acquis en Master PRIAM",
+     "Expérience de terrain et rigueur méthodologique attestée par une publication scientifique",
+     "Intérêt fort pour la dynamique des populations animales et les interactions écologiques"
+    ],
+    "manques": [
+     "Maîtrise préalable de la plateforme CAPSIS et des modèles de dynamique forestière spécifiques"
+    ],
+    "bloquants": [],
+    "conseil": "Contactez rapidement Benoît Courbaud (INRAE Lessem) et Sonia Saïd (OFB) en valorisant vos compétences en modélisation statistique sous R et votre intérêt marqué pour les interactions entre grands mammifères et leur écosystème.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 36,
+    "date_limite": "2026-12-23",
+    "contact": "Benoit Courbaud (INRAE Lessem), Sonia Saïd (OFB)",
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Thèse sur les effets de la sylviculture, les sécheresses et les ongulés sur la durabilité de la forêt\n\n 38402 Saint Martin d' Hères \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités d",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
@@ -1276,133 +1437,6 @@
    }
   },
   {
-   "id": "inrae-ot-31091",
-   "source": "INRAE",
-   "url": "https://jobs.inrae.fr/ot-31091",
-   "titre": "Ingénieur-e d'études en phytopathologie et génétique quantitative",
-   "employeur": "INRAE",
-   "lieu": "Montfavet",
-   "region": "france",
-   "contrat": "Mission temporaire 9 mois",
-   "type": "emploi",
-   "date_publication": "2026-11-23",
-   "analyse": {
-    "score": 60,
-    "niveau": "tres_proche",
-    "mode": "ia",
-    "resume": "Ce poste d'ingénieur d'études à l'INRAE de Montfavet porte sur la phytopathologie et la génétique quantitative (projet co-GWAS). Il est intéressant pour le volet analyse statistique et génétique des populations, mais demande de la biologie moléculaire de paillasse qui manque au profil.",
-    "missions": [
-     "Réaliser les semis, les inoculations virales et le suivi des plantes en conditions contrôlées",
-     "Quantifier la charge virale par des analyses de biologie moléculaire (hybridation dot blot)",
-     "Réaliser des analyses statistiques et de génétique d'association (GWAS)"
-    ],
-    "prerequis": [
-     "Formation en biologie, génétique ou agronomie"
-    ],
-    "competences": [
-     {
-      "nom": "Biostatistique",
-      "ok": true
-     },
-     {
-      "nom": "Génétique des populations",
-      "ok": true
-     },
-     {
-      "nom": "Biologie moléculaire de paillasse",
-      "ok": false
-     }
-    ],
-    "atouts": [
-     "Formation en génétique des populations",
-     "Solides compétences en analyses statistiques et gestion de données"
-    ],
-    "manques": [
-     "Biologie moléculaire de paillasse (hybridation dot blot)"
-    ],
-    "bloquants": [],
-    "conseil": "Mettez en avant votre formation en génétique des populations et votre capacité à traiter et analyser des jeux de données complexes. Mentionnez votre motivation pour apprendre rapidement les techniques de laboratoire demandées.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 9,
-    "date_limite": "2026-12-13",
-    "contact": null,
-    "lien_these": true
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Ingénieur-e d'études en phytopathologie et génétique quantitative\n\n 84140 Montfavet \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, impla",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "inrae-ot-30822",
-   "source": "INRAE",
-   "url": "https://jobs.inrae.fr/ot-30822",
-   "titre": "Ingénieur-e de recherche en génétique et amélioration des plantes sur la luzerne",
-   "employeur": "INRAE",
-   "lieu": "Lusignan",
-   "region": "france",
-   "contrat": "Mission temporaire 15 mois",
-   "type": "emploi",
-   "date_publication": "2026-10-23",
-   "analyse": {
-    "score": 60,
-    "niveau": "tres_proche",
-    "mode": "ia",
-    "resume": "Ce poste d'ingénieur de recherche en génétique et amélioration des plantes à Lusignan implique des analyses de génomique du paysage et d'estimation de la vulnérabilité génomique. Il est intéressant pour le profil quantitative du candidat bien que le domaine (végétal) et le lieu soient éloignés des attentes.",
-    "missions": [
-     "Identifier les marqueurs associés aux conditions pédoclimatiques régionales",
-     "Utiliser des méthodes d'analyse de génomique du paysage",
-     "Estimer la vulnérabilité génomique (genomic offset)",
-     "Valider l'offset génomique sur des jeux de données phénotypiques"
-    ],
-    "prerequis": [
-     "Diplôme d'ingénieur ou Master en génétique/bioinformatique"
-    ],
-    "competences": [
-     {
-      "nom": "Génétique des populations",
-      "ok": true
-     },
-     {
-      "nom": "R",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Formation en génétique des populations",
-     "Solides compétences en modélisation et R"
-    ],
-    "manques": [
-     "Expérience professionnelle exigée (premier emploi)",
-     "Spécialisation végétale (profil animal)"
-    ],
-    "bloquants": [
-     {
-      "type": "experience",
-      "texte": "Premiers emplois souvent soumis à des attentes d'expériences spécifiques en génomique végétale"
-     }
-    ],
-    "conseil": "Mettez en avant vos compétences en modélisation sous R et votre formation en génétique des populations, mais le poste est géographiquement éloigné et centré sur le végétal.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 15,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": true
-   },
-   "vu_le": "2026-10-24",
-   "extrait": "Ingénieur-e de recherche en génétique et amélioration des plantes sur la luzerne\n\n 86600 Lusignan \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérim",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
    "id": "csp-INRAE-OT-30644",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-e-en-analyse-dimages-et-vision-par-ordinateur-appliquees-au-comportement-de-la-truite-arc-reference-INRAE-OT-30644/",
@@ -1536,69 +1570,6 @@
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-2026-2477811",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/une-chargee-d-etudes-statistiques-reference-2026-2477811/",
-   "titre": "Un·e chargé·e d'études statistiques",
-   "employeur": "Université de Limoges",
-   "lieu": "Haute Vienne (87)",
-   "region": "france",
-   "contrat": "CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 60,
-    "niveau": "tres_proche",
-    "mode": "ia",
-    "resume": "Ce poste de chargé·e d'études statistiques à l'Université de Limoges implique de produire et analyser des indicateurs et enquêtes. Bien que pertinent pour les compétences en statistiques, il s'éloigne du domaine de l'écologie ou du comportement animal visé pour une future thèse.",
-    "missions": [
-     "Collecter, consolider et fiabiliser des données statistiques",
-     "Produire des indicateurs de pilotage et tableaux de bord",
-     "Concevoir et mettre en œuvre des enquêtes",
-     "Analyser les résultats et valoriser les données"
-    ],
-    "prerequis": [
-     "Maîtrise des méthodes statistiques",
-     "Maîtrise des outils de gestion et de traitement de données"
-    ],
-    "competences": [
-     {
-      "nom": "biostatistique",
-      "ok": true
-     },
-     {
-      "nom": "analyse de données",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Solides compétences en traitement de données",
-     "Rigueur méthodologique"
-    ],
-    "manques": [
-     "Maîtrise de Sphinx et PowerBI",
-     "Expérience en statistiques institutionnelles ou universitaires"
-    ],
-    "bloquants": [],
-    "conseil": "Mettez en avant vos compétences analytiques et votre maîtrise des modèles statistiques pour compenser l'absence de certains logiciels demandés.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Un·e chargé·e d'études statistiques\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nA voir selon profil\n € brut/an \n Fourchette indicativ",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "sites": [],
-    "cherche_le": "2026-12-08",
-    "statut": "officiel"
    }
   },
   {
@@ -1894,6 +1865,95 @@
    "recoupement": {
     "statut": "employeur"
    }
+  },
+  {
+   "id": "cnrs-UMR8249-SOPBAG-001",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR8249-SOPBAG-001/Default.aspx",
+   "titre": "Ingénieur de recherche en éléctrophysiologie et comportement",
+   "employeur": "CNRS",
+   "lieu": "Paris 05",
+   "region": "idf",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-12",
+   "recoupement": {
+    "sites": [
+     {
+      "nom": "Choisir le service public",
+      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-de-recherche-en-electrophysiologie-et-comportement-hf-reference-UMR8249-SOPBAG-001/"
+     }
+    ],
+    "statut": "employeur"
+   },
+   "analyse": {
+    "score": 52,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur de recherche à Paris portant sur l'acquisition et la modélisation de données comportementales et électrophysiologiques. Bien qu'offrant un ancrage recherche de pointe en Île-de-France, il exige un doctorat et comporte des manipulations invasives de laboratoire.",
+    "missions": [
+     "Développer des outils optogénétiques pour le contrôle de la respiration chez la souris",
+     "Acquérir et analyser des données électrophysiologiques et comportementales",
+     "Mettre au point des tâches de prise de décision et modéliser le comportement animal",
+     "Réaliser des interventions d'expérimentation animale et de biochimie/immunohistochimie"
+    ],
+    "prerequis": [
+     "Doctorat exigé",
+     "Expérience en développement et analyse comportementale",
+     "Connaissances en neurophysiologie respiratoire et électrophysiologie",
+     "Expérimentation animale sur modèle murin"
+    ],
+    "competences": [
+     {
+      "nom": "Analyse et modélisation du comportement animal",
+      "ok": true
+     },
+     {
+      "nom": "Mesures comportementales automatisées (tracking vidéo)",
+      "ok": true
+     },
+     {
+      "nom": "Électrophysiologie",
+      "ok": false
+     },
+     {
+      "nom": "Optogénétique et neurophysiologie",
+      "ok": false
+     },
+     {
+      "nom": "Habilitation à l'expérimentation animale murine et chirurgie",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Solides compétences en biostatistique et modélisation du comportement",
+     "Expérience pratique du suivi automatisé du comportement",
+     "Localisation idéale à Paris 5e au sein d'une unité CNRS de renom"
+    ],
+    "manques": [
+     "Doctorat",
+     "Habilitation à l'expérimentation animale",
+     "Électrophysiologie et optogénétique",
+     "Techniques de paillasse (immunohistochimie, manipulation de réactifs)"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé"
+     }
+    ],
+    "conseil": "L'offre étant calibrée pour un profil post-doctoral (IR), contactez directement les chercheurs de l'équipe eMOBBS à l'ESPCI pour proposer votre profil en analyse/modélisation de données comportementales pour un rôle d'ingénieur d'études ou en vue d'un montage de projet de thèse.",
+    "salaire_min": 3238,
+    "salaire_max": null,
+    "duree_mois": 5,
+    "date_limite": "2027-01-02",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur de recherche en éléctrophysiologie et comportement (H/F)\n\n Nouveau\r\n\n Plasticité du cerveau\r\n\nPARIS 05 • Paris\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 5 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'u",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible"
   },
   {
    "id": "joo-26da1f91cfa2",
@@ -2489,6 +2549,60 @@
    }
   },
   {
+   "id": "csp-MENJ-24-2026-52709",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/professeurprofesseure-de-biotechnologie-segpa-hygiene-et-alimentation-77-reference-MENJ-24-2026-52709/",
+   "titre": "Professeur/Professeure de biotechnologie (SEGPA hygiène et alimentation) (77)",
+   "employeur": "Rectorat de Créteil",
+   "lieu": "Seine et Marne (77)",
+   "region": "idf",
+   "contrat": "CDD (professeur contractuel)",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "categorie": "enseignement",
+   "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DyXRR",
+   "employeur_verifie": "non_verifiable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 50,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Poste de professeur contractuel en biotechnologie en SEGPA (77), proposé comme job alimentaire acceptable dans le profil. Il permet une première expérience professionnelle et valorise la médiation.",
+    "missions": [
+     "Construire, mettre en œuvre et animer des situations d'apprentissage",
+     "Préparer et organiser des stages en milieu professionnel",
+     "Assurer le suivi individuel et l'évaluation de chaque élève"
+    ],
+    "prerequis": [
+     "Titulaire d'un diplôme de niveau 5 (Bac+2) ou supérieur"
+    ],
+    "competences": [
+     {
+      "nom": "Master",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Master en biologie",
+     "Expérience en médiation scientifique (service civique)"
+    ],
+    "manques": [
+     "Expérience de l'enseignement"
+    ],
+    "bloquants": [],
+    "conseil": "C'est un job alimentaire acceptable indiqué par le candidat. Mettre en avant le service civique de médiation scientifique et le solide bagage en biologie.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2026-12-30",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Professeur/Professeure de biotechnologie (SEGPA hygiène et alimentation) (77)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Débutant \n- \n Rémunération\n Fourchette indicative pour les contractuels\n💶 Votre rémunération varie en fonction du diplô"
+  },
+  {
    "id": "csp-O974261201000063",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-de-projet-en-ecologie-des-eaux-continentales-et-littorales---office-de-l-eau-de-la-reunion-reference-O974261201000063/",
@@ -2550,6 +2664,81 @@
    "extrait": "chargé(e) de projet en écologie des eaux continentales et littorales - OFFICE DE L'EAU DE LA REUNION\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourch",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible"
+  },
+  {
+   "id": "inrae-ot-31190",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31190",
+   "titre": "Ingénieur-e Deep Learning – Modélisation prédictive de la parenté génétique à partir de spectres proche infrarouge (NIRS)",
+   "employeur": "INRAE",
+   "lieu": "Ardon (45)",
+   "region": "france",
+   "contrat": "Mission temporaire 12 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-10",
+   "analyse": {
+    "score": 48,
+    "niveau": "proche",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur d'études de 12 mois dédié à la prédiction de parenté génétique par Deep Learning appliqué à la spectroscopie proche infrarouge. Il mobilise vos notions en génétique des populations et spectrométrie, mais requiert une expertise poussée en Deep Learning qui n'est pas votre cœur de profil.",
+    "missions": [
+     "Prendre en main et nettoyer les jeux de données spectroscopiques NIRS et génomiques",
+     "Concevoir, implémenter et comparer des architectures de réseaux de neurones (Deep Learning)",
+     "Évaluer la capacité des modèles à prédire des matrices de distances et de parenté génétique",
+     "Valoriser les méthodes développées à l'interface intelligence artificielle et génétique quantitative"
+    ],
+    "prerequis": [
+     "Diplôme d'ingénieur ou Master 2 en bioinformatique, modélisation, intelligence artificielle ou génétique quantitative",
+     "Compétences en apprentissage profond (Deep Learning) et spectroscopie/génomique"
+    ],
+    "competences": [
+     {
+      "nom": "Génétique des populations et génétique quantitative",
+      "ok": true
+     },
+     {
+      "nom": "Spectrométrie infrarouge",
+      "ok": true
+     },
+     {
+      "nom": "Traitement de données sous R",
+      "ok": true
+     },
+     {
+      "nom": "Deep Learning / Réseaux de neurones",
+      "ok": false
+     },
+     {
+      "nom": "Programmation Python",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Bases solides en génétique des populations issues du Master PRIAM",
+     "Initiation pratique à la spectrométrie infrarouge lors du stage au MNHN",
+     "Rigueur dans le traitement de données scientifiques"
+    ],
+    "manques": [
+     "Compétences en Deep Learning et réseaux de neurones",
+     "Programmation en Python et librairies d'apprentissage profond",
+     "Expérience sur des données génomiques à haut débit"
+    ],
+    "bloquants": [],
+    "conseil": "Si l'approche méthodologique vous motive, mettez en avant votre double compétence génétique quantitative / spectrométrie acquise en formation et démontrez votre capacité d'apprentissage rapide sur les outils d'apprentissage automatique.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2027-01-24",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur-e Deep Learning – Modélisation prédictive de la parenté génétique à partir de spectres proche infrarouge (NIRS)\n\n 45160 ARDON \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unit",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "csp-O095261102001190",
@@ -2619,60 +2808,6 @@
     "statut": "employeur",
     "url_employeur": "https://recrutement.valdoise.fr/5202/1/intitule-de-poste-charge-e-de-mission-strategie-departementale-biodiversite-f-h?backlink=search"
    }
-  },
-  {
-   "id": "csp-MENJ-08-2026-50768",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/animateur--animatrice-dateliers-de-mediation-scientifique---gip-fipag-valence-reference-MENJ-08-2026-50768/",
-   "titre": "Animateur / animatrice d’ateliers de médiation scientifique - GIP FIPAG Valence",
-   "employeur": "Rectorat de Grenoble",
-   "lieu": "Drôme (26)",
-   "region": "france",
-   "contrat": "CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 45,
-    "niveau": "proche",
-    "mode": "ia",
-    "resume": "Ce poste d'animateur de médiation scientifique à Valence est intéressant pour la dimension de vulgarisation, mais il est géographiquement éloigné de l'Île-de-France et ne constitue pas un tremplin direct vers une thèse en recherche fondamentale. Le contrat d'un an en CDD correspond toutefois à la durée recherchée.",
-    "missions": [
-     "Conduire les séances d'animation scientifique à partir des supports fournis",
-     "Accueillir les publics et accompagner les manipulations",
-     "Animer les dispositifs Parallaxe 2050 et 2100 ainsi que les Cordées de la réussite",
-     "Préparer, installer et vérifier le matériel nécessaire aux animations"
-    ],
-    "prerequis": [
-     "Bac +2 minimum",
-     "Formation dans les domaines de l'animation, de la médiation scientifique, des sciences, du numérique, de l'électronique ou de l'éducation",
-     "Expérience d'animation auprès de jeunes ou de publics variés souhaitée"
-    ],
-    "competences": [
-     {
-      "nom": "médiation scientifique",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Expérience réussie en médiation scientifique (service civique)",
-     "Aisance relationnelle et culture scientifique"
-    ],
-    "manques": [
-     "Compétences spécifiques en numérique ou électronique mentionnées dans l'offre"
-    ],
-    "bloquants": [],
-    "conseil": "Mettez en avant votre service civique de médiation scientifique au Jardin des Serres d'Auteuil pour compenser l'attente d'une expérience confirmée dans le domaine.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 12,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Animateur / animatrice d’ateliers de médiation scientifique - GIP FIPAG Valence\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\nSalaire selon profi",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible"
   },
   {
    "id": "cnrs-UMR5169-LAUVER-002",
@@ -2933,57 +3068,79 @@
    "disponibilite": "non_verifiable"
   },
   {
-   "id": "mail-fae494c6ec0e",
-   "source": "Indeed",
-   "url": "https://fr.indeed.com/rc/clk/dl?jk=54348cd607e5a690&from=ja&qd=RnZhMybXSk4M3QtTVGXWoYRIQ3uMCON8eztoFmznvdJTmfvVUupRMStGdqo3-VKZ1R1C8I-n0MyJ3bJBZfjm0KR2DFfYE8neeZ6qkso3S-KC_TBUJnCFFJD65Jb-ev09Uc6wSCKn44FjHMxLRFYF3_jR74eNvTbpq17HZogRisxCLTD53p8WipuKifRUOHkNfQ_TzOWZQJDVGHpJqHWpzj_Mg5t2a6p6DEN-WQUtWrxbdo5H3whAOQX72qHwBkUgHrDgmwacUice_3w1aZPq-LfitBLYO_UYaGagraSiZpg4EKoAUM5n6NKb05cpPp5u&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k5sme7hoidp7800&alid=6ace28964186fb27d67f0660&bb=vmV3hlaBX77hvSyaLqF84mSkbH6vOZb-Rwx2pK8FS0jYZzzIIA-2T5n1uSbYEaze1-iA2YI8aOGCeDpOYNm4ECxoQ6YNtbdu3B5Uy69tzUVN5hTsbYA5_EK29D8J0Qi3I5LpC-QEvYGUr9cNubJyYz_iuuMbveGe&tmtk=1k5sme7hoidp7800",
-   "titre": "Chargé d’études quantitatives sur l’éducation (H/F)",
-   "employeur": "CNRS",
-   "lieu": "Paris 5e (75)",
+   "id": "csp-2026-2496925",
+   "source": "MNHN",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-recherche---transcriptomique-comparative--et-biologie-evolutive-des-insectes-fh-reference-2026-2496925/",
+   "titre": "Chargé de recherche - transcriptomique comparative et biologie évolutive des insectes",
+   "employeur": "MNHN",
+   "lieu": "Paris (75)",
    "region": "idf",
    "contrat": "CDD",
    "type": "emploi",
-   "date_publication": "2026-10-26",
-   "salaire_texte": "2 571 € par mois",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1696&id_origin=0",
+   "employeur_verifie": "non_verifiable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
    "analyse": {
     "score": 45,
     "niveau": "proche",
     "mode": "ia",
-    "resume": "Poste de chargé d'études quantitatives en éducation au CNRS à Paris. L'offre est en Île-de-France et propose un CDD avec un bon salaire, mais le domaine (éducation/psychologie) est éloigné de l'écologie et du comportement animal visés.",
+    "resume": "Ce poste au MNHN à Paris porte sur la transcriptomique comparative et la biologie évolutive chez les insectes, au sein d'une équipe de recherche reconnue. Il présente un intérêt thématique pour l'évolution mais nécessite beaucoup de paillasse moléculaire (extraction ARN) et de bioinformatique, domaines éloignés des souhaits et compétences du candidat.",
     "missions": [
-     "Conduire des études quantitatives",
-     "Traiter et analyser des données",
-     "Rédiger des rapports de synthèse"
+     "Planifier et réaliser les échantillonnages de tissus alaires sur insectes en colonie",
+     "Préparer les échantillons pour RNA-seq et contrôler la qualité des ARN",
+     "Assurer le contrôle qualité, l'assemblage et l'analyse d'expression différentielle RNA-seq",
+     "Identifier et interpréter les gènes candidats liés aux caractères acoustiques et alaires"
     ],
     "prerequis": [
-     "Master ou diplôme équivalent en statistiques ou sciences humaines/sociales avec volet quantitatif"
+     "Formation en biologie moléculaire, génomique, bioinformatique ou biologie évolutive",
+     "Niveau ingénieur d'études (Master)",
+     "Doctorat ou expérience de recherche appréciés"
     ],
     "competences": [
      {
-      "nom": "biostatistique",
+      "nom": "R",
+      "ok": true
+     },
+     {
+      "nom": "Bioinformatique / RNA-seq",
+      "ok": false
+     },
+     {
+      "nom": "Biologie moléculaire (extraction ARN)",
+      "ok": false
+     },
+     {
+      "nom": "Biologie évolutive",
+      "ok": true
+     },
+     {
+      "nom": "Anglais",
       "ok": true
      }
     ],
     "atouts": [
-     "Solides compétences en statistiques et modélisation",
-     "Localisation en Île-de-France",
-     "Cadre académique (CNRS)"
+     "Formation solide en biologie évolutive et quantitative",
+     "Maîtrise de l'environnement R pour l'analyse de données",
+     "Familiarité avec l'écosystème de recherche du MNHN"
     ],
     "manques": [
-     "Expérience en éducation ou psychologie"
+     "Compétences en paillasse moléculaire (extraction ARN)",
+     "Outils de bioinformatique et pipelines RNA-seq sous Linux",
+     "Volonté déclarée d'éviter le travail de paillasse"
     ],
     "bloquants": [],
-    "conseil": "Mettez en avant vos compétences générales en traitement de données quantitatives et votre rigueur scientifique, même si le domaine appliqué diffère de votre formation initiale.",
-    "salaire_min": 2571,
-    "salaire_max": 2571,
+    "conseil": "Si la composante évolutive vous motive malgré la paillasse, contactez le Pr Tony Robillard en valorisant vos bases en génétique des populations et votre rigueur méthodologique en analyse R.",
+    "salaire_min": null,
+    "salaire_max": null,
     "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
+    "date_limite": "2027-01-10",
+    "contact": "Tony Robillard",
+    "lien_these": true
    },
-   "vu_le": "2026-10-27",
-   "extrait": "Laboratoire de Psychologie du Développement et de l'Education de l'enfant",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "non_verifiable"
+   "vu_le": "2026-12-14",
+   "extrait": "Chargé de recherche - transcriptomique comparative et biologie évolutive des insectes (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette"
   },
   {
    "id": "csp-2026-2222465",
@@ -3605,126 +3762,82 @@
    "disponibilite": "non_verifiable"
   },
   {
-   "id": "csp-2026-2468023",
+   "id": "csp-2026-2156917",
    "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieure-d-etude-en-biologie--agronomie-reference-2026-2468023/",
-   "titre": "Ingénieur(e) d'étude en Biologie / Agronomie",
-   "employeur": "Institut Agro",
-   "lieu": "Cote d'Or (21)",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-e-biologiste-en-analyse-de-donnees-bioinformaticienne-reference-2026-2156917/",
+   "titre": "Ingénieur-e biologiste en analyse de données (Bioinformaticien.ne)",
+   "employeur": "INSERM",
+   "lieu": "Bas Rhin (67)",
    "region": "france",
    "contrat": "CDD",
    "type": "emploi",
-   "date_publication": "2026-11-15",
+   "date_publication": "2026-12-14",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
     "niveau": "proche",
     "mode": "ia",
-    "resume": "Poste d'ingénieur d'étude en biologie/agronomie à l'Institut Agro (Cote d'Or) pour évaluer l'impact des cultures intermédiaires sur la qualité biologique des sols. L'offre est incomplète mais présente un intérêt potentiel pour l'analyse de données, bien que l'aspect agronomique et pédologique soit éloigné de l'éthologie animale.",
+    "resume": "Poste d'ingénieur d'études en bioinformatique à l'INSERM pour analyser des données RNA-seq et multi-omiques sur l'hépatite virale. Bien qu'il s'agisse d'un CDD de recherche tremplin, les compétences exigées sont purement bioinformatiques et très éloignées de l'éthologie et de l'écologie.",
     "missions": [
-     "Consolider un réseau d’agriculteurs méthaniseurs",
-     "Finaliser un questionnaire d’enquête et sélectionner des variables pertinentes",
-     "Réaliser les enquêtes de terrain et prélèvements de sol",
-     "Analyser les données issues d’enquêtes et du laboratoire"
+     "Traiter et analyser des données de séquençage RNA-seq (bulk, single-cell et spatial)",
+     "Développer et adapter des workflows bioinformatiques (QC, alignement, clustering, analyse différentielle)",
+     "Intégrer les données omiques avec les données cliniques",
+     "Contribuer aux publications et valoriser les résultats au sein du consortium Delta-DECODE"
     ],
     "prerequis": [
-     "Expérience confirmée"
+     "Master 2 ou Doctorat en bioinformatique, biostatistiques ou sciences des données",
+     "Expérience indispensable en analyse RNA-seq",
+     "Maîtrise de R et/ou Python et packages spécialisés (DESeq2, edgeR, Seurat/Scanpy)",
+     "Anglais scientifique"
     ],
     "competences": [
      {
-      "nom": "Analyse de données",
+      "nom": "R (ggplot2, analyses statistiques)",
       "ok": true
      },
      {
-      "nom": "Conception de protocoles / questionnaires",
+      "nom": "Statistiques appliquées à la biologie",
       "ok": true
+     },
+     {
+      "nom": "Anglais scientifique",
+      "ok": true
+     },
+     {
+      "nom": "Bioinformatique / RNA-seq",
+      "ok": false
+     },
+     {
+      "nom": "Python",
+      "ok": false
      }
     ],
     "atouts": [
-     "Compétences en analyse de données et conception de protocoles",
-     "Formation en biologie (AgroParisTech)"
+     "Bonne maîtrise du langage R et des statistiques appliquées à la biologie",
+     "Expérience de la publication scientifique et bon niveau d'anglais"
     ],
     "manques": [
-     "Expérience professionnelle confirmée exigée",
-     "Permis de conduire probable pour les enquêtes de terrain"
+     "Bioinformatique et pipelines RNA-seq / single-cell",
+     "Langage Python",
+     "Expérience sur des données omiques de santé humaine"
     ],
     "bloquants": [
      {
-      "type": "experience",
-      "texte": "Expérience confirmée souhaitée"
+      "type": "autre",
+      "texte": "Expérience en analyse RNA-seq indispensable"
      }
     ],
-    "conseil": "Mettez en avant vos compétences méthodologiques et vos enquêtes de terrain réalisées durant vos stages (Cambridge/Gibraltar) pour compenser le manque d'expérience professionnelle.",
-    "salaire_min": null,
-    "salaire_max": null,
+    "conseil": "Si vous souhaitez vous réorienter vers la génomique et la bioinformatique médicale, valorisez vos compétences solides en R et en modélisation statistique, mais le poste exige un savoir-faire immédiat sur des données RNA-seq que vous n'avez pas.",
+    "salaire_min": 2927,
+    "salaire_max": 4295,
     "duree_mois": 12,
-    "date_limite": "2026-12-12",
+    "date_limite": null,
     "contact": null,
-    "lien_these": false
+    "lien_these": true
    },
-   "vu_le": "2026-11-15",
-   "extrait": "Ingénieur(e) d'étude en Biologie / Agronomie\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonct"
-  },
-  {
-   "id": "inrae-ot-30834",
-   "source": "INRAE",
-   "url": "https://jobs.inrae.fr/ot-30834",
-   "titre": "Ingénieur-e d'études en nutrition animale et analyse de données",
-   "employeur": "INRAE",
-   "lieu": "Petit-Bourg (97)",
-   "region": "france",
-   "contrat": "Mission temporaire 6 mois",
-   "type": "emploi",
-   "date_publication": "2026-10-26",
-   "analyse": {
-    "score": 45,
-    "niveau": "proche",
-    "mode": "ia",
-    "resume": "L'offre propose un poste d'ingénieur d'études en nutrition animale et analyse de données à Petit-Bourg pour une durée de 6 mois. Ce poste implique le développement de modèles de prévision, mais s'éloigne du cœur de cible du candidat en raison de sa localisation outre-mer et de sa thématique axée sur les ruminants tropicaux.",
-    "missions": [
-     "Contribuer au développement de modèles de prévision des valeurs des aliments et des besoins des ruminants",
-     "Reparamétrer et recalibrer le système INRA 2018 pour le contexte tropical",
-     "Développer de nouveaux modèles spécifiques pour les régions chaudes",
-     "Intégrer les modèles dans un outil informatisé de rationnement"
-    ],
-    "prerequis": [
-     "Formation Master ou Ingénieur en agriculture, élevage ou modélisation"
-    ],
-    "competences": [
-     {
-      "nom": "analyse de données",
-      "ok": true
-     },
-     {
-      "nom": "modélisation",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Solides compétences en analyse de données et modélisation",
-     "Rigueur méthodologique issue d'un parcours en biologie intégrative"
-    ],
-    "manques": [
-     "Connaissances spécifiques en nutrition animale et ruminants",
-     "Expérience des systèmes tropicaux"
-    ],
-    "bloquants": [],
-    "conseil": "Mettez en avant vos compétences en modélisation et traitement de données sous R, même si le domaine appliqué (ruminants) diffère de votre parcours initial en éthologie.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 6,
-    "date_limite": "2026-12-14",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-10-27",
-   "extrait": "Ingénieur-e d'études en nutrition animale et analyse de données\n\n 97170 PETIT-BOURG \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, impla",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur-e biologiste en analyse de données (Bioinformaticien.ne)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n2927,84 à 4295,15 euros bru"
   },
   {
    "id": "inrae-ot-31122",
@@ -3983,65 +4096,6 @@
    "disponibilite": "disponible"
   },
   {
-   "id": "inrae-ot-31041",
-   "source": "INRAE",
-   "url": "https://jobs.inrae.fr/ot-31041",
-   "titre": "Technicien-ne en élevage d’insectes",
-   "employeur": "INRAE",
-   "lieu": "Versailles",
-   "region": "idf",
-   "contrat": "Mission temporaire 13 mois",
-   "type": "emploi",
-   "date_publication": "2026-11-17",
-   "analyse": {
-    "score": 45,
-    "niveau": "proche",
-    "mode": "ia",
-    "resume": "Poste de technicien en élevage d'insectes à Versailles pour une durée de 13 mois. Ce contrat court en Île-de-France est accessible avec un bac+2/3, mais s'éloigne des compétences en biostatistiques et comportement animal de haut niveau visées.",
-    "missions": [
-     "Assurer l'élevage des lépidoptères en conditions contrôlées",
-     "Préparer et renouveler le milieu nutritif",
-     "Suivre le développement des insectes et la mortalité",
-     "Tenir à jour les registres d'élevage"
-    ],
-    "prerequis": [
-     "Formation professionnelle ou technique jusqu'au niveau Bac+2 ou Bac+3",
-     "Intérêt pour le travail avec des insectes vivants"
-    ],
-    "competences": [
-     {
-      "nom": "éthologie",
-      "ok": true
-     },
-     {
-      "nom": "protocoles expérimentaux",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Diplômé bac+5 (Master) donc surqualifié sur le papier, rigueur scientifique"
-    ],
-    "manques": [
-     "Expérience spécifique en élevage d'insectes ravageurs"
-    ],
-    "bloquants": [],
-    "conseil": "Mettez en avant votre rigueur méthodologique et vos stages précédents en suivi comportemental (comme sur les zebrafish) pour montrer votre sérieux face à des tâches d'élevage rigoureuses.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 13,
-    "date_limite": "2026-12-08",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-22",
-   "extrait": "Technicien-ne en élevage d’insectes\n\n 78026 Versailles \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur tou",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
    "id": "inrae-ot-31103",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31103",
@@ -4228,44 +4282,6 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur-e en Analyses statistiques des circulations\n\n 2100 Dijon \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 cen",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UMR5070-ELZBAS-019",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5070-ELZBAS-019/Default.aspx",
-   "titre": "Ingénieur·e de recherche en imagerie computationnelle et modélisation optique",
-   "employeur": "CNRS",
-   "lieu": "Toulouse",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-25",
-   "analyse": {
-    "score": 42,
-    "niveau": "eloigne",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-16",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Ingénieur·e de recherche en imagerie computationnelle et modélisation optique (H/F)\n\n RESTORE, a geroscience and rejuvenation research center\r\n\nTOULOUSE • Haute-Garonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'u",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
@@ -4582,6 +4598,62 @@
    }
   },
   {
+   "id": "joo-15adefd4e5d5",
+   "source": "candidatus.com",
+   "url": "https://fr.jooble.org/desc/2371848052666773349?ckey=biostatisticien&rgn=12&pos=3&groupId=22976&elckey=2013434705987675092&p=1&aq=8854650605253798476&cid=853&jobAge=105&brelb=100&bscr=117.89357&scr=117.89357",
+   "titre": "Chef de projet biostatisticien - MiMED (H/F)",
+   "employeur": "",
+   "lieu": "Saint-Denis",
+   "region": "idf",
+   "contrat": "Intérimaire",
+   "type": "emploi",
+   "date_publication": "2026-11-30",
+   "salaire_texte": "",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Pas une offre complète : l'offre est un simple titre sans description, ce qui rend l'évaluation prudente bien que le profil biostatisticien corresponde en partie.",
+    "missions": [
+     "Pilotage de projets biostatistiques",
+     "Analyses statistiques de données",
+     "Collaboration avec les équipes de recherche"
+    ],
+    "prerequis": [
+     "Formation en biostatistique"
+    ],
+    "competences": [
+     {
+      "nom": "biostatistique",
+      "ok": true
+     },
+     {
+      "nom": "R",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Solides compétences en biostatistique et modélisation sous R"
+    ],
+    "manques": [
+     "Manque de description précise des attendus du poste",
+     "Expérience en gestion de projet non détaillée"
+    ],
+    "bloquants": [],
+    "conseil": "Demander plus de précisions sur le contenu exact du poste et le type d'expérience réellement exigé, le contrat en intérim étant par ailleurs moins idéal qu'un CDD.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-04",
+   "extrait": "...Date : 30/11/2026 Poste à pourvoir Chef de projet biostatisticien (h/f) à la MiMED Emploi Conduite de projet – Evaluations...",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "non_verifiable"
+  },
+  {
    "id": "csp-DEF_30-00072505",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/hrodata-manager-412contrat-de-projet-reference-DEF_30-00072505/",
@@ -4772,6 +4844,154 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Ingénieur chargé d'études statistiques (H/F)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les "
+  },
+  {
+   "id": "csp-2026-2495380",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-d-etudes-en-virologie-moleculaire-et-analyse-de-donnees-reference-2026-2495380/",
+   "titre": "Ingénieur d'études en virologie moléculaire et analyse de données",
+   "employeur": "INSERM",
+   "lieu": "Hérault (34)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur d'études associant surveillance virologique de terrain, paillasse et analyse statistique de données au sein d'un grand consortium de recherche. Bien que le volet data et épidémiologie soit formateur pour un tremplin doctoral, le poste implique une charge importante de biologie moléculaire que vous ne maîtrisez pas et souhaitez éviter.",
+    "missions": [
+     "Organiser et réaliser les campagnes de prélèvements sur le terrain (eau, faune aviaire, moustiques)",
+     "Effectuer les extractions d'acides nucléiques et détections virales par RT-qPCR",
+     "Développer les scripts de traitement, structurer les bases de données et mener les analyses statistiques",
+     "Contribuer à la rédaction des rapports techniques, protocoles et publications scientifiques"
+    ],
+    "prerequis": [
+     "Diplôme de niveau Bac+5 / Master",
+     "Connaissance approfondie des techniques de biologie moléculaire (RT-qPCR)",
+     "Expérience acceptée : débutant"
+    ],
+    "competences": [
+     {
+      "nom": "Analyses statistiques et scripts de traitement (R)",
+      "ok": true
+     },
+     {
+      "nom": "Gestion et structuration de données scientifiques",
+      "ok": true
+     },
+     {
+      "nom": "Prélèvements de terrain et suivi faune",
+      "ok": true
+     },
+     {
+      "nom": "Biologie moléculaire (extraction ARN, RT-qPCR)",
+      "ok": false
+     },
+     {
+      "nom": "Virologie moléculaire",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Excellentes compétences en modélisation et traitement statistique sous R",
+     "Expérience de terrain et rigueur dans le recueil de données biologiques",
+     "Expérience en milieu académique/recherche et co-signature d'articles"
+    ],
+    "manques": [
+     "Pratique de paillasse en biologie moléculaire (extractions d'ARN, RT-qPCR)",
+     "Localisation hors Île-de-France (Hérault)"
+    ],
+    "bloquants": [],
+    "conseil": "Si vous souhaitez postuler malgré les manipulations de paillasse, valorisez fortement votre capacité de traitement biostatistique des données multi-sources et votre expérience sur des modèles infectieux acquise à l'INRAE.",
+    "salaire_min": 2446,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2027-01-08",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur d'études en virologie moléculaire et analyse de données\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Débutant \n- \n Rémunération\n Fourchette indicative pour les contractuels\nA partir de 2445,87 euros brut\n €"
+  },
+  {
+   "id": "cnrs-UAR3365-SANVIA-005",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UAR3365-SANVIA-005/Default.aspx",
+   "titre": "Ingénieur de Recherche en modélisation climat-éco-épidémiologique et prévision probabiliste du risque vectoriel",
+   "employeur": "CNRS",
+   "lieu": "St Denis",
+   "region": "idf",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-12",
+   "analyse": {
+    "score": 40,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur de recherche en modélisation climat-éco-épidémiologique et dynamique vectorielle à La Réunion. La thématique de modélisation du vivant et de santé animale/vectorielle est stimulante, mais le poste exige un doctorat et se situe hors métropole.",
+    "missions": [
+     "Modéliser la chaîne climat-écologie-épidémiologie et intégrer les données d'immunité et d'occupation des sols",
+     "Calibrer et quantifier les incertitudes des modèles sur des épidémies historiques",
+     "Produire des prévisions probabilistes de risque vectoriel et d'abondance",
+     "Participer à la co-construction du service Climat-Santé et restituer les indicateurs",
+     "Rédiger des articles scientifiques et rapports techniques"
+    ],
+    "prerequis": [
+     "Doctorat exigé",
+     "Compétences avancées en modélisation épidémiologique et climatique",
+     "Expérience en traitement de données climatiques et écologiques"
+    ],
+    "competences": [
+     {
+      "nom": "Modélisation et biostatistique",
+      "ok": true
+     },
+     {
+      "nom": "Analyse de données sous R",
+      "ok": true
+     },
+     {
+      "nom": "Rédaction scientifique et restitution",
+      "ok": true
+     },
+     {
+      "nom": "Modélisation climatique et épidémiologique vectorielle",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Excellentes bases quantitatives et en modélisation statistique",
+     "Capacité démontrée à rédiger pour des revues scientifiques"
+    ],
+    "manques": [
+     "Doctorat",
+     "Connaissances spécifiques en modélisation climatique et épidémiologie des vecteurs"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé pour ce poste d'Ingénieur de Recherche (IR)"
+     }
+    ],
+    "conseil": "Ce poste requiert un niveau post-doctoral (IR CNRS). Vous pouvez plutôt contacter le responsable pour candidater spontanément sur des postes d'Ingénieur d'Études (IE) ou identifier des opportunités de thèse au sein de l'OSU Réunion.",
+    "salaire_min": 4240,
+    "salaire_max": 4594,
+    "duree_mois": 24,
+    "date_limite": "2027-01-02",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur de Recherche en modélisation climat-éco-épidémiologique et prévision probabiliste du risque vectoriel (H/F)\n\n Nouveau\r\n\n Observatoire des Sciences de l'Univers - REUNION\r\n\nST DENIS • Réunion\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 24 mois\r\n\n- \r\n Doctorat\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "joo-5f78577a64d7",
@@ -5444,6 +5664,86 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "CHARGE D'ENVIRONNEMENT-CHARGE DE LA PREPARATION OPERATIONNELLE ET BIODIVERSITE 3B/23\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative "
+  },
+  {
+   "id": "csp-O972261117001554",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission--atlas-de-la-biodiversite-communale-du-nord-et-du-centre-martinique--hf-reference-O972261117001554/",
+   "titre": "CHARGE DE MISSION « ATLAS DE LA BIODIVERSITE COMMUNALE DU NORD ET DU CENTRE MARTINIQUE »",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Martinique (972)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o972261117001554-charge-mission-atlas-biodiversite-communale-nord-centre-martinique?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 35,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de coordination territoriale pour l'élaboration d'Atlas de la Biodiversité Communale en Martinique. Très orienté gestion administrative, concertation locale et passation de marchés publics, il offre peu de perspectives pour un projet de thèse en recherche fondamentale.",
+    "missions": [
+     "Coordonner le projet d'ABC sur plusieurs communes de Martinique",
+     "Animer les comités de pilotage, réunions techniques et ateliers participatifs",
+     "Rédiger les cahiers des charges et piloter les prestataires naturalistes",
+     "Élaborer les protocoles d'inventaires et synthétiser les atlas communaux"
+    ],
+    "prerequis": [
+     "Bac+5 en environnement ou biodiversité",
+     "Expérience d'au moins 3 ans dans le domaine de l'environnement et de la biodiversité",
+     "Connaissance du territoire martiniquais et de ses acteurs",
+     "Expérience en rédaction de cahiers des charges et marchés publics"
+    ],
+    "competences": [
+     {
+      "nom": "Gestion de projet en biodiversité",
+      "ok": true
+     },
+     {
+      "nom": "Élaboration de protocoles d'inventaires",
+      "ok": true
+     },
+     {
+      "nom": "Médiation et animation participative",
+      "ok": true
+     },
+     {
+      "nom": "Rédaction de marchés publics et cahiers des charges",
+      "ok": false
+     },
+     {
+      "nom": "Connaissance du contexte local martiniquais",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Compétences en conception de protocoles et synthèse naturaliste",
+     "Expérience d'animation et de médiation scientifique (Service civique)"
+    ],
+    "manques": [
+     "Expérience professionnelle de 3 ans exigée",
+     "Connaissance du réseau d'acteurs et de la biodiversité de Martinique",
+     "Maîtrise de la commande publique territoriale"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Expérience d’au moins 3 ans dans le domaine de l’environnement et de la biodiversité exigée"
+     }
+    ],
+    "conseil": "Si vous souhaitez postuler malgré le blocage d'expérience, mettez en avant votre expérience de médiation en service civique et votre rigueur méthodologique en biodiversité pour convaincre la collectivité.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "CHARGE DE MISSION « ATLAS DE LA BIODIVERSITE COMMUNALE DU NORD ET DU CENTRE MARTINIQUE » (H/F)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette i"
   },
   {
    "id": "csp-MINT_BA092ACB-126112",
@@ -6131,70 +6431,6 @@
    }
   },
   {
-   "id": "inrae-ot-31108",
-   "source": "INRAE",
-   "url": "https://jobs.inrae.fr/ot-31108",
-   "titre": "Ingénieur en ingénierie logicielle",
-   "employeur": "INRAE",
-   "lieu": "Saint Martin d'Hères",
-   "region": "france",
-   "contrat": "Mission temporaire 6 mois",
-   "type": "emploi",
-   "date_publication": "2026-11-25",
-   "analyse": {
-    "score": 35,
-    "niveau": "eloigne",
-    "mode": "ia",
-    "resume": "Ce poste d'ingénieur en ingénierie logicielle à l'INRAE de Grenoble consiste à développer et maintenir des applications de traitement et suivi de données environnementales. Il est peu adapté au profil du candidat qui cherche plutôt de la biostatistique et de l'éthologie, même si la maîtrise de R pour certaines applications fait écho à ses compétences.",
-    "missions": [
-     "Prendre en charge le développement de nouvelles applications et l'harmonisation des applications existantes",
-     "Assurer le suivi, la maintenance et l'amélioration des outils existants",
-     "Mettre les codes à disposition de la communauté scientifique",
-     "Rédiger une documentation technique et fonctionnelle précise"
-    ],
-    "prerequis": [
-     "Diplôme en informatique / ingénierie logicielle (implicite d'après l'intitulé)"
-    ],
-    "competences": [
-     {
-      "nom": "R",
-      "ok": true
-     },
-     {
-      "nom": "Développement logiciel",
-      "ok": false
-     }
-    ],
-    "atouts": [
-     "Maîtrise du langage R (utile notamment pour les applications R Shiny mentionnées)"
-    ],
-    "manques": [
-     "Expérience en ingénierie logicielle et développement d'applications web/logicielles",
-     "Compétences avancées en programmation informatique hors analyse statistique"
-    ],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Profil informatique / génie logiciel attendu"
-     }
-    ],
-    "conseil": "Ce poste est trop orienté informatique pure (développement logiciel) par rapport à votre profil en biologie quantitative et biostatistiques. Si vous postulez, mettez en avant vos scripts réutilisables sous R et vos compétences en traitement de données.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 6,
-    "date_limite": "2026-12-08",
-    "contact": "Romain BIRON",
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Ingénieur en ingénierie logicielle\n\n 38400 Saint Martin d'Hères \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centre",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
    "id": "cnrs-UPR3212-IPEYAL-012",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UPR3212-IPEYAL-012/Default.aspx",
@@ -6447,6 +6683,64 @@
    "extrait": "Ingénieur-e en conception instrumentale \n\n 69100 Lyon \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur tout",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-AGRI_2026-19-A6D0800008-58392",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-en-sante-et-protection-animales-reference-AGRI_2026-19-A6D0800008-58392/",
+   "titre": "Inspecteur en santé et protection animales",
+   "employeur": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations des Ardennes (DDETSPP 08)",
+   "lieu": "Ardennes (08)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D0800008-58392",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 35,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'inspecteur en santé et protection animales en région. Le poste s'éloigne fortement de la recherche en éthologie et biostatistiques visée par le candidat, bien qu'il touche au bien-être animal.",
+    "missions": [
+     "Assurer le suivi de la filière carnivores domestiques",
+     "Effectuer des inspections dans le secteur équin",
+     "Gérer les maladies réglementées en filières apicole",
+     "Gérer la technique de la tuberculose bovine"
+    ],
+    "prerequis": [
+     "Connaissances réglementaires et techniques spécifiques",
+     "Maîtrise des outils informatiques"
+    ],
+    "competences": [
+     {
+      "nom": "Pack Office",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Formation en biologie et intérêt pour la protection animale"
+    ],
+    "manques": [
+     "Connaissances réglementaires vétérinaires",
+     "Expérience en inspection sanitaire"
+    ],
+    "bloquants": [],
+    "conseil": "Ce poste est très éloigné d'un tremplin vers une thèse en écologie/comportement animal. Mieux vaut orienter sa candidature vers des postes en laboratoire ou en bureau d'études.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-10",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Inspecteur en santé et protection animales\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseign",
    "recoupement": {
     "statut": "employeur"
    }
@@ -6961,72 +7255,6 @@
    "disponibilite": "disponible"
   },
   {
-   "id": "csp-MINT_BA067ATA-128116",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chargee-du-suivi-des-politiques-publiques-environnement-energies-biodiversite-agriculture-reference-MINT_BA067ATA-128116/",
-   "titre": "Chargé(e) du suivi des politiques publiques environnement, énergies, biodiversité, agriculture",
-   "employeur": "Préfecture du Bas-Rhin",
-   "lieu": "Bas Rhin (67)",
-   "region": "france",
-   "contrat": "CDD",
-   "type": "emploi",
-   "date_publication": "2026-10-28",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 30,
-    "niveau": "eloigne",
-    "mode": "ia",
-    "resume": "Poste de chargé de suivi des politiques publiques en environnement, agriculture et biodiversité à la préfecture du Bas-Rhin. Le poste est accessible aux débutants et aborde la biodiversité, mais il s'agit d'administration publique pure, sans dimension de recherche académique ni lien avec une thèse.",
-    "missions": [
-     "Élaborer des synthèses, analyses et assurer le suivi financier/évaluation des programmes régionaux",
-     "Préparer les dossiers pour les comités d'administration régionale (CAR) et les réunions préfectorales",
-     "Assurer une veille documentaire sur les thématiques environnement, transition énergétique et biodiversité",
-     "Collaborer au traitement de données statistiques avec les services d'études régionaux"
-    ],
-    "prerequis": [
-     "Diplôme de niveau Bac+5 (Catégorie A)",
-     "Profil débutant accepté",
-     "Capacités d'analyse, de synthèse et aisance rédactionnelle"
-    ],
-    "competences": [
-     {
-      "nom": "Traitement de données statistiques",
-      "ok": true
-     },
-     {
-      "nom": "Connaissances en biodiversité et environnement",
-      "ok": true
-     },
-     {
-      "nom": "Rédaction et esprit de synthèse",
-      "ok": true
-     },
-     {
-      "nom": "Connaissance de l'administration préfectorale et des politiques publiques régionales",
-      "ok": false
-     }
-    ],
-    "atouts": [
-     "Profil débutant accepté",
-     "Bases solides en analyse de données et connaissances générales en biodiversité"
-    ],
-    "manques": [
-     "Expérience des rouages administratifs de l'État et des financements publics"
-    ],
-    "bloquants": [],
-    "conseil": "Si vous souhaitez élargir vers l'action publique en région Grand Est, le poste accepte les débutants. Cependant, il ne vous permettra pas de manipuler des modèles comportementaux ni de préparer une thèse en éthologie.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-10-28",
-   "extrait": "Chargé(e) du suivi des politiques publiques environnement, énergies, biodiversité, agriculture\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Débutant \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette i"
-  },
-  {
    "id": "cnrs-UMR7330-CELPIN-023",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7330-CELPIN-023/Default.aspx",
@@ -7246,6 +7474,88 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "ECOLOGUE FAUNE/FLORE - CHARGE DE MISSION BIODIVERSITE ET ZONE HUMIDE (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les f"
+  },
+  {
+   "id": "csp-UMR8197-VALHER-272",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/hf-post-doc-en-ecologie-evolution-du-plancton-eucaryote-reference-UMR8197-VALHER-272/",
+   "titre": "H/F Post-doc en écologie évolution du plancton eucaryote",
+   "employeur": "CNRS",
+   "lieu": "Paris (75)",
+   "region": "idf",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-272/Default.aspx",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 30,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de post-doctorat en modélisation éco-évolutive et génétique des populations de plancton au CNRS à Paris. L'aspect modélisation et la localisation sont attractifs, mais le sujet est éloigné du comportement animal et le statut postdoctoral est inaccessible.",
+    "missions": [
+     "Reconstruire les paléo-océans du Cénozoïque via des modèles de système Terre",
+     "Modéliser la différenciation génétique du plancton à l'aide de la génétique des populations",
+     "Implémenter du code et réaliser des tests par simulation",
+     "Analyser les données et rédiger des articles scientifiques"
+    ],
+    "prerequis": [
+     "Doctorat (Niveau 8) exigé",
+     "Compétences en modélisation paléoclimatique et éco-évolutive",
+     "Connaissances en écologie du plancton"
+    ],
+    "competences": [
+     {
+      "nom": "Génétique des populations",
+      "ok": true
+     },
+     {
+      "nom": "Modélisation éco-évolutive / codage",
+      "ok": true
+     },
+     {
+      "nom": "Analyse de données",
+      "ok": true
+     },
+     {
+      "nom": "Rédaction scientifique",
+      "ok": true
+     },
+     {
+      "nom": "Écologie du plancton et paléoclimats",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Formation solide en génétique des populations et biostatistique",
+     "Expérience de publication scientifique",
+     "Localisation idéale à Paris"
+    ],
+    "manques": [
+     "Doctorat",
+     "Expertise sur le plancton et la modélisation paléoclimatique"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé (offre de post-doctorat)"
+     }
+    ],
+    "conseil": "Le poste est explicitement réservé aux docteurs. Vous pouvez néanmoins contacter l'équipe BioDiv pour signaler votre profil de biostatisticien/modélisateur en vue d'un contrat d'ingénieur d'études ou d'un sujet de thèse.",
+    "salaire_min": 3131,
+    "salaire_max": 4806,
+    "duree_mois": 12,
+    "date_limite": "2027-01-02",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "H/F Post-doc en écologie évolution du plancton eucaryote\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nSelon expérience - Entre: 3 131€ et 4",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "cnrs-UMR7275-PASBAR-020",
@@ -7470,6 +7780,92 @@
    "extrait": "Ingénieur d'étude biologie des chromosomes (H/F)\n\n Laboratoire de Biologie et Modélisation de la Cellule\r\n\nLYON 07 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 4 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nLaboratoire de Biologie et Modélisatio",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible"
+  },
+  {
+   "id": "cnrs-UMR8174-CLEBOS-005",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR8174-CLEBOS-005/Default.aspx",
+   "titre": "Ingénieur de recherche en économie appliquée",
+   "employeur": "CNRS",
+   "lieu": "Paris 13",
+   "region": "idf",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-09",
+   "analyse": {
+    "score": 30,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce CDD de 6 mois au CNRS à Paris propose du traitement et de la modélisation de grandes bases de données spatiales au Centre d'Économie de la Sorbonne. Bien que le candidat maîtrise R et QGIS dans un cadre de recherche en Île-de-France, la thématique en économie quantitative s'éloigne totalement de la biologie animale et n'offre pas de passerelle vers une thèse dans son domaine.",
+    "missions": [
+     "Réaliser une revue bibliographique sur l'impact des infrastructures de transport",
+     "Construire et consolider des bases de données historiques géographiques (France, USA)",
+     "Traiter, modéliser et visualiser les données sous R, Stata ou QGIS",
+     "Participer à la rédaction d'articles de recherche et de notes de valorisation"
+    ],
+    "prerequis": [
+     "Master 2 en économie quantitative exigé",
+     "Solide connaissance en micro-économétrie",
+     "Maîtrise d'outils de traitement de données (STATA, Python, R, QGIS)",
+     "Maîtrise de l'anglais et/ou du français"
+    ],
+    "competences": [
+     {
+      "nom": "R",
+      "ok": true
+     },
+     {
+      "nom": "QGIS",
+      "ok": true
+     },
+     {
+      "nom": "Économie quantitative / Micro-économétrie",
+      "ok": false
+     },
+     {
+      "nom": "Python",
+      "ok": false
+     },
+     {
+      "nom": "STATA",
+      "ok": false
+     },
+     {
+      "nom": "Anglais courant",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Excellente maîtrise de R et de la manipulation de données complexes",
+     "Compétences avérées sous QGIS",
+     "Anglais bilingue (IELTS 8.5)"
+    ],
+    "manques": [
+     "Diplôme en économie quantitative",
+     "Connaissances en micro-économétrie",
+     "Maîtrise de Python et STATA"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Master 2 en économie quantitative exigé"
+     }
+    ],
+    "conseil": "Si vous souhaitez postuler pour l'aspect pur data analyst/SIG, contactez directement Clément Bosquet en mettant en avant la transférabilité de vos compétences statistiques sous R et géographiques sous QGIS, bien que le diplôme requis constitue un filtre strict.",
+    "salaire_min": 3238,
+    "salaire_max": 4961,
+    "duree_mois": 6,
+    "date_limite": "2026-12-30",
+    "contact": "Clément Bosquet",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur de recherche en économie appliquée (H/F)\n\n Nouveau\r\n\n Centre d'économie de la Sorbonne\r\n\nPARIS 13 • Paris\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nCe",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "joo-5530789a6d35",
@@ -7765,6 +8161,70 @@
    }
   },
   {
+   "id": "csp-O093261117000776",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-tude-amenagement-des-espaces-publics-hf---plaine-commune-t6-reference-O093261117000776/",
+   "titre": "Chargé d'Étude Aménagement des Espaces Publics (h/f) - Plaine Commune (T6)",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Seine Saint-Denis (93)",
+   "region": "idf",
+   "contrat": "CDI / Titulaire",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "lien_employeur": "https://plainecommune.fr/index.php?id=1290&idDiffusion=595733832",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de chargé d'études aménagement des espaces publics chez Plaine Commune. Bien que situé en Île-de-France, ce poste relève du génie urbain et de l'aménagement paysager, éloigné de la biologie et de l'écologie comportementale.",
+    "missions": [
+     "Concevoir des projets d'aménagement des espaces publics",
+     "Réaliser des métrés et le suivi des situations de travaux",
+     "Rédiger des comptes rendus techniques"
+    ],
+    "prerequis": [
+     "Bac +2 minimum, spécialité génie urbain ou aménagement paysager",
+     "Une expérience d'au moins 1 an dans des fonctions similaires est souhaitée"
+    ],
+    "competences": [
+     {
+      "nom": "AUTOCAD",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Formation scientifique de niveau master"
+    ],
+    "manques": [
+     "Expérience de 1 an en aménagement urbain",
+     "Maîtrise d'AUTOCAD",
+     "Spécificité en génie urbain"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Une expérience d'au moins 1 an dans des fonctions similaires est souhaitée."
+     },
+     {
+      "type": "diplome",
+      "texte": "Spécificité génie urbain ou aménagement paysager"
+     }
+    ],
+    "conseil": "Ce poste technique en aménagement urbain ne correspond pas à vos objectifs en écologie et éthologie. Mieux vaut orienter vos recherches vers des profils d'études faune ou biodiversité.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Chargé d'Étude Aménagement des Espaces Publics (h/f) - Plaine Commune (T6)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour "
+  },
+  {
    "id": "csp-O051261203000181",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-ou-chargee-d-etude-environnement---cte-de-communes-cotes-de-champagne-et-val-de-saulx-reference-O051261203000181/",
@@ -7884,6 +8344,82 @@
    "disponibilite": "non_verifiable"
   },
   {
+   "id": "inrae-ot-31203",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31203",
+   "titre": "Chargé-e d'études en économie de l'alimentation",
+   "employeur": "INRAE",
+   "lieu": "Petit-Bourg (97)",
+   "region": "france",
+   "contrat": "Mission temporaire 6 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-11",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Ce poste propose de concevoir un protocole d'économie expérimentale et d'analyser des données d'enquêtes alimentaires en Guadeloupe. Bien qu'il s'agisse d'un CDD de recherche à l'INRAE mobilisant des statistiques, la thématique socio-économique et la localisation sont très éloignées du projet en comportement animal en Île-de-France.",
+    "missions": [
+     "Réaliser une revue de littérature sur les pratiques et préférences alimentaires",
+     "Co-concevoir le design d'économie expérimentale et le questionnaire sous LimeSurvey",
+     "Assurer le recrutement des participantes et la logistique des expérimentations",
+     "Nettoyer, préparer et analyser statistiquement les données recueillies",
+     "Rédiger un document de synthèse et de valorisation des résultats"
+    ],
+    "prerequis": [
+     "Niveau Licence/Master (Bac+3/5)",
+     "Capacité à maîtriser la recherche bibliographique et appréhender des concepts théoriques",
+     "Aptitude à organiser des collectes de terrain et coordonner la logistique expérimentale"
+    ],
+    "competences": [
+     {
+      "nom": "Conception de protocoles expérimentaux",
+      "ok": true
+     },
+     {
+      "nom": "Analyse de données et statistiques",
+      "ok": true
+     },
+     {
+      "nom": "Enquêtes et médiation / contact public",
+      "ok": true
+     },
+     {
+      "nom": "Économie expérimentale / économétrie",
+      "ok": false
+     },
+     {
+      "nom": "Programmation LimeSurvey",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Solide rigueur méthodologique dans la conception de protocoles expérimentaux",
+     "Compétences poussées en gestion, nettoyage et analyse de données sous R",
+     "Aisance relationnelle acquise lors du service civique de médiation"
+    ],
+    "manques": [
+     "Connaissances en économie comportementale, économétrie et sociologie de l'alimentation",
+     "Expérience sur l'outil LimeSurvey"
+    ],
+    "bloquants": [],
+    "conseil": "Si vous souhaitez postuler malgré l'éloignement géographique et thématique, mettez en valeur votre capacité à construire des plans expérimentaux rigoureux et votre maîtrise du traitement de données quantitatives.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 6,
+    "date_limite": "2027-01-31",
+    "contact": "Pascale Bazoche / Valérie Angeon",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Chargé-e d'études en économie de l'alimentation\n\n 97170 PETIT-BOURG \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 ce",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "inrae-ot-31166",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31166",
@@ -7932,6 +8468,70 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chargé-e de recherche Architectures comparatives pour l'ethnographie\n\n 21079 Dijon Cedex \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, ",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "inrae-ot-31196",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31196",
+   "titre": "Chef-fe de projet coordinateur de Living Lab",
+   "employeur": "INRAE",
+   "lieu": "Montpellier",
+   "region": "france",
+   "contrat": "Mission temporaire 1 an",
+   "type": "emploi",
+   "date_publication": "2026-12-10",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'un an à Montpellier dédié à la coordination partenariale et l'animation d'un Living Lab viticole face au changement climatique. Il s'agit essentiellement de chefferie de projet organisationnelle, très éloignée de la biologie quantitative et du comportement animal.",
+    "missions": [
+     "Assurer la coordination opérationnelle, administrative et partenariale du projet DIVINILAB",
+     "Animer le collectif d'acteurs (chercheurs, professionnels viticoles, chambres d'agriculture)",
+     "Faciliter le déploiement des actions de recherche, d'innovation et de co-construction"
+    ],
+    "prerequis": [
+     "Niveau Ingénieur ou Master",
+     "Compétences en coordination de projet multi-acteurs et animation participative"
+    ],
+    "competences": [
+     {
+      "nom": "Animation de réseau et coordination partenariale",
+      "ok": true
+     },
+     {
+      "nom": "Médiation et communication scientifique",
+      "ok": true
+     },
+     {
+      "nom": "Connaissance de la filière viticole et agronomie méditerranéenne",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Expérience d'animation et de médiation (service civique, comités)",
+     "Contrat CDD de 12 mois dans un grand institut public de recherche"
+    ],
+    "manques": [
+     "Expertise sectorielle en viticulture",
+     "Localisation à Montpellier (hors Île-de-France)"
+    ],
+    "bloquants": [],
+    "conseil": "Poste purement organisationnel sans travail de données, d'écologie comportementale ou de laboratoire. Ne candidatez que si vous souhaitez vous réorienter vers le montage et l'animation de projets de recherche.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2027-01-30",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Chef-fe de projet coordinateur de Living Lab\n\n 34060 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centr",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
@@ -7993,6 +8593,87 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chercheur post-doctoral synthèse de données stocks de carbone dans les sols urbains (H/F)\n\n Nouveau\r\n\n Laboratoire de géologie de l'Ecole Normale Supérieure\r\n\nPARIS 05 • Paris\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "cnrs-UMR8236-CATVIL-001",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR8236-CATVIL-001/Default.aspx",
+   "titre": "Ingénieur  de recherche en biologie cellulaire et moléculaire",
+   "employeur": "CNRS",
+   "lieu": "Paris 13",
+   "region": "idf",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-09",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur de recherche en biophysique et biologie cellulaire du cancer à Paris 13e. Bien qu'idéalement situé en Île-de-France, le poste requiert impérativement un doctorat et se concentre sur l'oncologie cellulaire.",
+    "missions": [
+     "Concevoir et interpréter des expériences sur la biomécanique des cellules cancéreuses en confinement",
+     "Développer des approches d'imagerie avancée et de biologie moléculaire",
+     "Encadrer et former des stagiaires et des étudiants en thèse",
+     "Rédiger des articles scientifiques et présenter les résultats en conférences"
+    ],
+    "prerequis": [
+     "Doctorat",
+     "Connaissances approfondies en biologie cellulaire et microscopie",
+     "Capacité avérée à encadrer des chercheurs juniors"
+    ],
+    "competences": [
+     {
+      "nom": "Doctorat",
+      "ok": false
+     },
+     {
+      "nom": "Biologie cellulaire et moléculaire",
+      "ok": false
+     },
+     {
+      "nom": "Microscopie avancée",
+      "ok": false
+     },
+     {
+      "nom": "Encadrement doctoral",
+      "ok": false
+     },
+     {
+      "nom": "Rédaction et valorisation scientifique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Localisation idéale à Paris 13e",
+     "Expérience d'auteur d'une publication scientifique internationale",
+     "Environnement académique propice à la recherche"
+    ],
+    "manques": [
+     "Doctorat (exigé pour ce poste d'ingénieur de recherche)",
+     "Expérience en biologie cellulaire et étude du cancer",
+     "Expérience d'encadrement de thèses"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé"
+     }
+    ],
+    "conseil": "Le poste exige un doctorat pour encadrer des thésards, ce qui bloque administrativement la candidature pour un premier emploi post-master. Orientez-vous plutôt vers des offres d'Ingénieur d'Études (IE) ouvertes aux titulaires de Master.",
+    "salaire_min": 3237,
+    "salaire_max": null,
+    "duree_mois": 6,
+    "date_limite": "2026-12-30",
+    "contact": "Catherine Villard",
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
@@ -8395,6 +9076,166 @@
    }
   },
   {
+   "id": "csp-UAR3444-ANAJAC-002",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-e-en-biologie-animale-hf-reference-UAR3444-ANAJAC-002/",
+   "titre": "Ingénieur-e en biologie animale H/F",
+   "employeur": "CNRS",
+   "lieu": "Rhône (69)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UAR3444-ANAJAC-002/Default.aspx",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur en expérimentation animale centré sur l'infectiologie et les modèles murins en laboratoire de confinement à Lyon. L'offre est très éloignée de l'éthologie et de l'écologie, et relève de l'expérimentation en animalerie que le candidat souhaite éviter.",
+    "missions": [
+     "Développer des modèles murins humanisés pour l'étude des maladies infectieuses",
+     "Réaliser des expérimentations in vivo en confinement A2 et A3 (immunisations, infections, suivi longitudinal)",
+     "Veiller au bien-être des animaux et au respect réglementaire de l'expérimentation animale",
+     "Mettre au point et réaliser des analyses immunitaires et phénotypiques",
+     "Traiter, analyser et mettre en forme les données scientifiques"
+    ],
+    "prerequis": [
+     "Formation scientifique en biologie cellulaire, microbiologie, immunologie et/ou physiologie",
+     "Connaissance de l'expérimentation animale rongeur"
+    ],
+    "competences": [
+     {
+      "nom": "Expérimentation animale rongeurs",
+      "ok": false
+     },
+     {
+      "nom": "Biologie cellulaire / immunologie",
+      "ok": false
+     },
+     {
+      "nom": "Suivi longitudinal et bien-être animal",
+      "ok": true
+     },
+     {
+      "nom": "Traitement et analyse de données",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Expérience du suivi longitudinal sur modèles animaux (larves de zebrafish à l'INRAE)",
+     "Sensibilisation déontologique et réglementaire (comité d'éthique AgroParisTech)",
+     "Maîtrise de l'analyse statistique sous R"
+    ],
+    "manques": [
+     "Habilitation à l'expérimentation animale sur rongeurs",
+     "Compétences de laboratoire en immunologie et microbiologie",
+     "Expérience en zone confinée A2/A3"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Habilitation à l'expérimentation animale sur rongeurs requise"
+     }
+    ],
+    "conseil": "Candidature non recommandée : le travail d'animalerie et d'infectiologie murine est exclu de vos critères de recherche, et le poste se situe à Lyon. Privilégiez des postes axés sur le comportement ou la biostatistique.",
+    "salaire_min": 2521,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2027-01-01",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur-e en biologie animale H/F\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nà partir de 2 521€ brut mensuel selon expérience\n € brut/a",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "cnrs-IRL2046-HERQUE0-001",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/IRL2046-HERQUE0-001/Default.aspx",
+   "titre": "Jeune chercheur en modélisation agro climatique et optimisation spatiale des zones viticoles non irriguée )",
+   "employeur": "CNRS",
+   "lieu": "Lincoln",
+   "region": "france",
+   "contrat": "Chercheur CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-09",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de jeune chercheur (postdoc) au CNRS en Nouvelle-Zélande portant sur la modélisation agroclimatique et l'optimisation spatiale viticole. Bien que mobilisant des outils SIG et quantitatifs, il exige impérativement un doctorat et se déroule à l'étranger à temps partiel.",
+    "missions": [
+     "Développer une base de données spatio-temporelle sur les contraintes et facteurs de la viticulture non irriguée",
+     "Concevoir un modèle d'optimisation spatiale multicritères intégrant contraintes biophysiques et climatiques",
+     "Produire des cartographies et analyser les solutions selon différents scénarios climatiques",
+     "Participer à la rédaction d'articles scientifiques et à l'analyse de la littérature"
+    ],
+    "prerequis": [
+     "Doctorat exigé",
+     "Compétences approfondies en bases de données, modélisation spatiale, géomatique et informatique",
+     "Grande maîtrise de l'anglais"
+    ],
+    "competences": [
+     {
+      "nom": "Géomatique et modélisation spatiale (QGIS)",
+      "ok": true
+     },
+     {
+      "nom": "Anglais courant",
+      "ok": true
+     },
+     {
+      "nom": "Rédaction scientifique",
+      "ok": true
+     },
+     {
+      "nom": "Gestion de bases de données / SQL",
+      "ok": false
+     },
+     {
+      "nom": "Agroclimatologie et viticulture",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Pratique des SIG (QGIS) et analyse de données quantitatives",
+     "Excellent niveau d'anglais (IELTS 8.5)",
+     "Expérience de publication scientifique"
+    ],
+    "manques": [
+     "Doctorat",
+     "Bases de données relationnelles / SQL",
+     "Connaissances spécialisées en agronomie/viticulture"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé (contrat de chercheur CDD / post-doctorat)"
+     }
+    ],
+    "conseil": "Poste inaccessible directement car le doctorat est indispensable pour ce contrat de chercheur CNRS. En revanche, le laboratoire (IRL CliMoA) travaille sur l'agroécologie et la modélisation spatiale : vous pouvez surveiller d'éventuels postes d'ingénieur d'études (IE) ou des sujets de thèse financés au sein de cette équipe.",
+    "salaire_min": 2130,
+    "salaire_max": 2130,
+    "duree_mois": 12,
+    "date_limite": "2026-12-30",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Jeune chercheur en modélisation agro climatique et optimisation spatiale des zones viticoles non irriguée H/F)\n\n Climat, Modélisation, Agroécologie\r\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "csp-APHP_2026-20379",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/lead-clinical-data-manager-fh--reference-APHP_2026-20379/",
@@ -8513,6 +9354,162 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "Lyon 1 Université - Technicien en expérimentation animale (H/F)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n2 243,16 € (brut/mois)\n € brut"
+  },
+  {
+   "id": "cnrs-UMR8197-VALHER-272",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-272/Default.aspx",
+   "titre": "Post-doc en écologie évolution du plancton eucaryote",
+   "employeur": "CNRS",
+   "lieu": "Paris 05",
+   "region": "idf",
+   "contrat": "Chercheur CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-11",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Post-doctorat en écologie évolutive et modélisation de génétique des populations de plancton marin à l'IBENS. Le sujet scientifique recoupe les bases en génétique des populations du candidat, mais le poste nécessite impérativement un doctorat déjà obtenu.",
+    "missions": [
+     "Reconstruire les paléo-océans du Cénozoïque à l'aide de modèles de système Terre",
+     "Modéliser la différenciation génétique des populations de plancton",
+     "Implémenter des codes et réaliser des simulations éco-évolutives",
+     "Analyser les données et rédiger les publications scientifiques"
+    ],
+    "prerequis": [
+     "Doctorat en écologie, évolution, modélisation ou mathématiques appliquées",
+     "Compétences en modélisation des paléoclimats et des systèmes éco-évolutifs",
+     "Connaissance de l'écologie du plancton"
+    ],
+    "competences": [
+     {
+      "nom": "Génétique des populations",
+      "ok": true
+     },
+     {
+      "nom": "Modélisation éco-évolutive et codage",
+      "ok": true
+     },
+     {
+      "nom": "Analyse de données sous R",
+      "ok": true
+     },
+     {
+      "nom": "Modélisation paléoclimatique",
+      "ok": false
+     },
+     {
+      "nom": "Écologie du plancton",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Bases solides en génétique des populations et biostatistique",
+     "Expérience de publication scientifique",
+     "Localisation idéale au centre de Paris (IBENS)"
+    ],
+    "manques": [
+     "Doctorat",
+     "Connaissances en écologie marine / plancton et modèles paléoclimatiques"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Doctorat exigé (poste de chercheur post-doctoral)"
+     }
+    ],
+    "conseil": "Ne postulez pas directement car le doctorat est obligatoire, mais contactez l'équipe BioDiv à l'IBENS pour leur adresser une candidature spontanée pour un poste d'ingénieur d'études ou pour vous positionner sur un futur sujet de thèse.",
+    "salaire_min": 3131,
+    "salaire_max": 4806,
+    "duree_mois": 12,
+    "date_limite": "2027-01-01",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Post-doc en écologie évolution du plancton eucaryote\n\n Nouveau\r\n\n Institut de biologie de l'Ecole Normale Supérieure\r\n\nPARIS 05 • Paris\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre ",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "inrae-ot-31195",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31195",
+   "titre": "Technicien-ne en mesures laboratoire/forêt",
+   "employeur": "INRAE",
+   "lieu": "Champenoux",
+   "region": "france",
+   "contrat": "Mission temporaire 6 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-11",
+   "analyse": {
+    "score": 25,
+    "niveau": "eloigne",
+    "mode": "ia",
+    "resume": "Poste de technicien d'instrumentation et de mesures physiques en forêt dans le cadre du projet WIND-SWEEP en Lorraine. Bien qu'ancré en écologie forestière, le profil technique et physique ne correspond pas au cursus du candidat et exige le permis B.",
+    "missions": [
+     "Préparer et calibrer les capteurs et instruments scientifiques",
+     "Assurer le suivi expérimental sur les arbres en forêt de Haye et Tronçais",
+     "Réaliser l'acquisition d'images par LIDAR terrestre",
+     "Collecter, vérifier et pré-traiter les données acquises"
+    ],
+    "prerequis": [
+     "BTS/DUT (Bac+2) en mesures physiques ou instrumentation scientifique",
+     "Permis B obligatoire",
+     "Capacité au travail de terrain en forêt (port de charges)"
+    ],
+    "competences": [
+     {
+      "nom": "Traitement de données",
+      "ok": true
+     },
+     {
+      "nom": "Instrumentation scientifique et mesures physiques",
+      "ok": false
+     },
+     {
+      "nom": "Acquisition et traitement LIDAR",
+      "ok": false
+     },
+     {
+      "nom": "Permis B",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Expérience de collecte de données sur le terrain",
+     "Rigueur dans le suivi de protocoles expérimentaux"
+    ],
+    "manques": [
+     "Permis de conduire B",
+     "Formation en mesures physiques / capteurs",
+     "Expérience du LIDAR terrestre"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Permis B obligatoire"
+     }
+    ],
+    "conseil": "Le permis B est indispensable pour les déplacements sur placettes forestières distantes ; sans permis et sans formation en mesures physiques, la candidature n'est pas recommandée.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 6,
+    "date_limite": "2026-12-31",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Technicien-ne en mesures laboratoire/forêt\n\n 54280 Champenoux \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres ",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "inrae-ot-31051",
@@ -8790,42 +9787,306 @@
    "disponibilite": "non_verifiable"
   },
   {
-   "id": "cnrs-UMR7249-NICBON-012",
+   "id": "cnrs-UMR5261-GAEBON-006",
    "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7249-NICBON-012/Default.aspx",
-   "titre": "Chercheur  Développement de métasurfaces pour la microscopie optique",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5261-GAEBON-006/Default.aspx",
+   "titre": "Ingénieur d’études en biologie cellulaire",
    "employeur": "CNRS",
-   "lieu": "Marseille 13",
+   "lieu": "Lyon 08",
    "region": "france",
-   "contrat": "Chercheur CDD",
+   "contrat": "Ingénieur/Technicien CDD",
    "type": "emploi",
-   "date_publication": "2026-11-23",
+   "date_publication": "2026-12-10",
    "analyse": {
-    "score": 18,
+    "score": 20,
     "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
+    "mode": "ia",
+    "resume": "Poste d'ingénieur d'études en biologie cellulaire et moléculaire centré sur les cellules souches pluripotentes à Lyon. Il relève exclusivement de la biologie de paillasse, à l'opposé de votre projet professionnel en éthologie et biostatistique.",
+    "missions": [
+     "Entretenir et différencier des cellules souches pluripotentes induites humaines (hiPSC)",
+     "Générer des lignées éditées par CRISPR/Cas9 et transfections virales",
+     "Réaliser des techniques de biologie moléculaire (clonage, extraction d'ADN) et de biochimie",
+     "Effectuer des acquisitions et analyses en imagerie confocale et épifluorescence"
+    ],
+    "prerequis": [
+     "Diplôme Bac+3/4 en biologie",
+     "Maîtrise de la culture de cellules adhérentes",
+     "Connaissances pratiques en biologie cellulaire, moléculaire et biochimie",
+     "Bonne maîtrise de la langue anglaise"
+    ],
+    "competences": [
+     {
+      "nom": "Culture cellulaire (hiPSC)",
+      "ok": false
+     },
+     {
+      "nom": "Biologie moléculaire (CRISPR/Cas9, clonage)",
+      "ok": false
+     },
+     {
+      "nom": "Microscopie confocale",
+      "ok": false
+     },
+     {
+      "nom": "Anglais scientifique",
+      "ok": true
+     },
+     {
+      "nom": "Rigueur et travail en équipe",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Anglais courant (IELTS 8.5)",
+     "Solide socle général en sciences de la vie"
+    ],
+    "manques": [
+     "Expérience en culture cellulaire humaine et manipulation d'iPSC",
+     "Pratique de la biologie moléculaire de paillasse (CRISPR, clonage)"
+    ],
+    "bloquants": [],
+    "conseil": "Poste à écarter : il s'agit d'un travail 100 % paillasse et culture cellulaire que vous ne souhaitez pas faire, sans composante comportementale ni analyse biostatistique.",
+    "salaire_min": 2521,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2026-12-31",
+    "contact": "Gaelle Boncompain",
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur d’études en biologie cellulaire H/F\n\n Nouveau\r\n\n Pathophysiologie et génétique du neurone et du muscle\r\n\nLYON 08 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "cnrs-UMR5297-MELDES0-348",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5297-MELDES0-348/Default.aspx",
+   "titre": "Ingénieur en techniques biologiques et microscopie - imagerie fonctionnelle du vivant",
+   "employeur": "CNRS",
+   "lieu": "Bordeaux",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-10",
+   "analyse": {
+    "score": 20,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce contrat d'ingénieur d'études CNRS est accessible à un niveau Bac+5 mais concerne l'imagerie fonctionnelle et la culture cellulaire neuronale à Bordeaux. Le poste requiert un travail de paillasse exclusif (culture cellulaire 2D/3D), que le candidat souhaite expressément éviter.",
+    "missions": [
+     "Préparer les échantillons pour l'imagerie fonctionnelle de cultures cellulaires 2D/3D (neurones, organoïdes)",
+     "Réaliser l'imagerie optogénétique, calcique et en microscopie confocale spinning disk",
+     "Optimiser les protocoles de marquage, de transparisation et d'imagerie",
+     "Gérer la maintenance technique du laboratoire (stocks, commandes, procédures d'hygiène et sécurité)"
+    ],
+    "prerequis": [
+     "Bac+5 (Master ou diplôme d'ingénieur)",
+     "Expérience en culture cellulaire aseptique et imagerie de fluorescence"
+    ],
+    "competences": [
+     {
+      "nom": "Culture cellulaire aseptique",
+      "ok": false
+     },
+     {
+      "nom": "Microscopie de fluorescence / confocale",
+      "ok": false
+     },
+     {
+      "nom": "Développement et suivi de protocoles",
+      "ok": true
+     },
+     {
+      "nom": "Analyse de données",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Diplôme Bac+5 validé (Master PRIAM)",
+     "Rigueur dans la formalisation de protocoles expérimentaux"
+    ],
+    "manques": [
+     "Pratique de la culture cellulaire (neurones, organoïdes)",
+     "Compétences en microscopie confocale avancée et optogénétique",
+     "Expérience de paillasse (travail sous PSM)",
+     "Localisation hors Île-de-France (Bordeaux)"
+    ],
+    "bloquants": [],
+    "conseil": "Postuler uniquement par opportunisme d'insertion CNRS, en valorisant la rigueur méthodologique et le traitement de données issus de l'expérience zebrafish, mais garder en tête que le poste est centré sur la paillasse et éloigné de l'éthologie de terrain.",
+    "salaire_min": 2497,
+    "salaire_max": 2662,
+    "duree_mois": 12,
+    "date_limite": "2026-12-31",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur en techniques biologiques et microscopie - imagerie fonctionnelle du vivant H/F\n\n Nouveau\r\n\n Institut Interdisciplinaire de Neurosciences\r\n\nBORDEAUX • Gironde\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "inrae-ot-25938",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-25938",
+   "titre": "Ingénieur-e d'étude en physiologie végétale",
+   "employeur": "INRAE",
+   "lieu": "Versailles (78)",
+   "region": "idf",
+   "contrat": "Mission temporaire 6 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-10",
+   "recoupement": {
+    "sites": [
+     {
+      "nom": "jobs.inrae.fr",
+      "url": "https://fr.jooble.org/desc/6610821389454436152?ckey=ing%c3%a9nieur+d%27%c3%a9tudes+biologie&rgn=12&pos=5&groupId=-1158654151&elckey=-8276484101310127840&p=1&aq=-1628091539715292874&cid=853&jobAge=112&brelb=100&bscr=170.8928&scr=170.8928"
+     }
+    ],
+    "statut": "employeur"
+   },
+   "analyse": {
+    "score": 20,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur d'études en génétique moléculaire et physiologie végétale à l'IJPB de Versailles. Bien que situé en Île-de-France au sein d'un laboratoire de recherche réputé, il repose exclusivement sur de la paillasse et de la biologie moléculaire, ce que le candidat refuse.",
+    "missions": [
+     "Réaliser l'édition du génome mitochondrial des plantes",
+     "Créer des constructions génétiques et cribler des mutants de respiration",
+     "Effectuer la transformation génétique végétale par PEG ou canon à particules",
+     "Caractériser cytologiquement, biochimiquement et moléculairement les lignées"
+    ],
+    "prerequis": [
+     "Master 2 ou équivalent en biologie végétale ou physiologie végétale",
+     "Compétences prouvées en culture in vitro et biologie moléculaire"
+    ],
+    "competences": [
+     {
+      "nom": "Biologie moléculaire (clonage, constructions)",
+      "ok": false
+     },
+     {
+      "nom": "Culture in vitro végétale",
+      "ok": false
+     },
+     {
+      "nom": "Transformation génétique",
+      "ok": false
+     },
+     {
+      "nom": "Travail en équipe et autonomie en laboratoire",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Niveau Master 2 en biologie",
+     "Localisation en Île-de-France (Versailles)"
+    ],
+    "manques": [
+     "Compétences en biologie moléculaire de paillasse",
+     "Compétences en culture in vitro végétale",
+     "Spécialisation en biologie végétale (profil orienté biologie animale)"
+    ],
     "bloquants": [
      {
       "type": "diplome",
-      "texte": "Poste de chercheur : doctorat généralement exigé"
+      "texte": "Formation exigée en biologie ou physiologie végétale avec maîtrise de la biologie moléculaire"
      }
     ],
-    "conseil": "Un critère ne colle pas avec ton profil. Si le sujet te plaît, contacte quand même le responsable pour en discuter.",
-    "salaire_min": 3131,
-    "salaire_max": 4806,
-    "duree_mois": null,
-    "date_limite": "2026-12-14",
+    "conseil": "Offre à éviter : le candidat a explicitement exclu le travail de laboratoire à la paillasse et ne possède pas le bagage requis en génétique moléculaire végétale.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 6,
+    "date_limite": "2027-02-28",
+    "contact": "Hakim Mireau (hakim.mireau@inrae.fr)",
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur-e d'étude en physiologie végétale\n\n 78000 VERSAILLES \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible"
+  },
+  {
+   "id": "cnrs-UAR3444-ANAJAC-002",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UAR3444-ANAJAC-002/Default.aspx",
+   "titre": "Ingénieur-e en biologie animale",
+   "employeur": "CNRS",
+   "lieu": "Lyon 07",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-10",
+   "analyse": {
+    "score": 20,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste en plateforme de recherche dédié à l'expérimentation in vivo et la gestion de modèles rongeurs en confinement A2/A3. L'offre est en décalage direct avec votre profil : elle exige une pratique intensive d'animalerie rongeurs et de biologie cellulaire sans lien avec vos compétences en biostatistique ou écologie comportementale.",
+    "missions": [
+     "Développer des modèles murins et réaliser des expérimentations in vivo en confinement A2 et A3",
+     "Mettre au point et réaliser des analyses immunitaires et de biologie cellulaire",
+     "Maintenir le statut sanitaire de l'animalerie et appliquer les normes de biosécurité",
+     "Traiter les données expérimentales et présenter les résultats"
+    ],
+    "prerequis": [
+     "Bac+3/4 minimum en biologie cellulaire, microbiologie, immunologie ou physiologie",
+     "Connaissance de l'expérimentation animale rongeur et de la réglementation éthique",
+     "Aptitude au travail en confinement A2 et A3 avec pathogènes"
+    ],
+    "competences": [
+     {
+      "nom": "Réglementation éthique de l'expérimentation animale",
+      "ok": true
+     },
+     {
+      "nom": "Anglais scientifique (B1-B2)",
+      "ok": true
+     },
+     {
+      "nom": "Expérimentation animale in vivo sur rongeurs",
+      "ok": false
+     },
+     {
+      "nom": "Techniques de biologie cellulaire et moléculaire",
+      "ok": false
+     },
+     {
+      "nom": "Travail en laboratoire de confinement A2/A3",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Sensibilité à l'éthique animale (comité d'éthique AgroParisTech)",
+     "Niveau d'anglais supérieur aux attentes (IELTS 8.5)"
+    ],
+    "manques": [
+     "Habilitation à l'expérimentation animale rongeurs",
+     "Compétences de laboratoire de paillasse (immunologie, biologie cellulaire)",
+     "Localisation à Lyon (souhait IDF)"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Compétence requise en expérimentation animale rongeur in vivo et manipulation d'agents pathogènes A2/A3 sans formation préalable du candidat"
+     }
+    ],
+    "conseil": "À éviter : ce poste correspond précisément au travail d'animalerie et de paillasse que vous avez exclu de votre recherche.",
+    "salaire_min": 2521,
+    "salaire_max": null,
+    "duree_mois": 10,
+    "date_limite": "2026-12-31",
     "contact": null,
     "lien_these": false
    },
-   "vu_le": "2026-11-26",
-   "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur-e en biologie animale H/F\n\n Nouveau\r\n\n SFR Biosciences\r\n\nLYON 07 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 10 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nSFR Biosciences\n\nType de Contrat\n\nIT en contrat CDD\n\nTemps de Travail\n\nComple",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
@@ -8907,299 +10168,6 @@
    "recoupement": {
     "statut": "employeur"
    }
-  },
-  {
-   "id": "csp-DEF_54-00072358",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-detude--continuite-dactivite---resilience--reference-DEF_54-00072358/",
-   "titre": "CHARGE D’ETUDE « CONTINUITE D’ACTIVITE - RESILIENCE »",
-   "employeur": "Direction de la protection des installations, moyens et activités de la défense (DPID)",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "CHARGE D’ETUDE « CONTINUITE D’ACTIVITE - RESILIENCE »\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Expert \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non rens"
-  },
-  {
-   "id": "csp-DEF_54-00072360",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-detude--politique-de-protection--reference-DEF_54-00072360/",
-   "titre": "CHARGE D’ETUDE « POLITIQUE DE PROTECTION »",
-   "employeur": "Direction de la protection des installations, moyens et activités de la défense (DPID)",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "CHARGE D’ETUDE « POLITIQUE DE PROTECTION »\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Expert \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée \n- \n"
-  },
-  {
-   "id": "csp-MINT_BA092ACA-117725",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charg-d-etude-et-d-analyse-en-gestion-des-risques-hf-reference-MINT_BA092ACA-117725/",
-   "titre": "CHARGÉ D'ETUDE ET D'ANALYSE EN GESTION DES RISQUES H/F",
-   "employeur": "Direction générale de la sécurité intérieure",
-   "lieu": "Hauts-de-Seine (92)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-31",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://ministereinterieur-career.talent-soft.com/Pages/Offre/DetailOffre.aspx?idOffre=117725&idOrigine=&LCID=1036",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "csp-O093261117000776",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-tude-amenagement-des-espaces-publics-hf---plaine-commune-t6-reference-O093261117000776/",
-   "titre": "Chargé d'Étude Aménagement des Espaces Publics (h/f) - Plaine Commune (T6)",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Seine Saint-Denis (93)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "lien_employeur": "https://plainecommune.fr/index.php?id=1290&idDiffusion=595733832",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-16",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Chargé d'Étude Aménagement des Espaces Publics (h/f) - Plaine Commune (T6)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour "
-  },
-  {
-   "id": "csp-O094261022000868",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etude-ressource-en-eau-et-milieux-hf---syndicat-mixte-a-vocation-unique-marne-vive-reference-O094261022000868/",
-   "titre": "Chargé d'étude \"ressource en eau et milieux\" (h/f) - Syndicat mixte à vocation unique Marne Vive",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Val de Marne (94)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-21",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Chargé d'étude \"ressource en eau et milieux\" (h/f) - Syndicat mixte à vocation unique Marne Vive\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourc"
-  },
-  {
-   "id": "csp-O078261002000407",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etude-et-de-conception-des-sujets-reference-O078261002000407/",
-   "titre": "Chargé d'étude et de conception des sujets",
-   "employeur": "Etablissements publics locaux",
-   "lieu": "Yvelines (78)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "lien_employeur": "https://recrutement.cigversailles.fr/offers/228868",
-   "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Analyse automatique simplifiée (IA indisponible ce jour-là). Ouvre l'offre pour le détail.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-17",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "Chargé d'étude et de conception des sujets\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseign",
-   "recoupement": {
-    "statut": "employeur",
-    "url_employeur": "https://recrutement.cigversailles.fr/offers/228868"
-   }
-  },
-  {
-   "id": "csp-O095260217001378",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etude-et-travaux-de-voirie-et-reseaux-divers---mairie-de-montmorency-reference-O095260217001378/",
-   "titre": "Chargé d'étude et travaux de voirie et réseaux divers - Mairie de MONTMORENCY",
-   "employeur": "Communes",
-   "lieu": "Val d'Oise (95)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2027-01-23",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o095260217001378-charge-etude-travaux-voirie-reseaux-divers?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible"
-  },
-  {
-   "id": "joo-15adefd4e5d5",
-   "source": "candidatus.com",
-   "url": "https://fr.jooble.org/desc/2371848052666773349?ckey=biostatisticien&rgn=12&pos=3&groupId=22976&elckey=2013434705987675092&p=1&aq=8854650605253798476&cid=853&jobAge=105&brelb=100&bscr=117.89357&scr=117.89357",
-   "titre": "Chef de projet biostatisticien - MiMED (H/F)",
-   "employeur": "",
-   "lieu": "Saint-Denis",
-   "region": "idf",
-   "contrat": "Intérimaire",
-   "type": "emploi",
-   "date_publication": "2026-11-30",
-   "salaire_texte": "",
-   "analyse": {
-    "score": 16,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": null,
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "...Date : 30/11/2026 Poste à pourvoir Chef de projet biostatisticien (h/f) à la MiMED Emploi Conduite de projet – Evaluations...",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "non_verifiable"
   },
   {
    "id": "csp-MINT_BA075ACA-129104",
@@ -9493,123 +10461,6 @@
    }
   },
   {
-   "id": "inrae-ot-30891",
-   "source": "INRAE",
-   "url": "https://jobs.inrae.fr/ot-30891",
-   "titre": "Assistant-e ingénieur-e en microbiologie",
-   "employeur": "INRAE",
-   "lieu": "Villenave-D'Ornon (33)",
-   "region": "france",
-   "contrat": "Mission temporaire 15 mois",
-   "type": "emploi",
-   "date_publication": "2026-11-06",
-   "analyse": {
-    "score": 15,
-    "niveau": "hors",
-    "mode": "ia",
-    "resume": "Ce poste d'assistant ingénieur en microbiologie à l'INRAE concerne la culture de souches microbiennes et la phytopathologie. Il est très éloigné des compétences en éthologie et biostatistique du candidat.",
-    "missions": [
-     "Préparer les milieux de culture et cultiver les souches microbiennes",
-     "Inoculer les consortia microbiens sur disques foliaires et plantes",
-     "Quantifier les symptômes de mildiou et le prélèvement d'échantillons",
-     "Quantification d'ADN microbien en qPCR"
-    ],
-    "prerequis": [
-     "BTS/DUT ou équivalent en microbiologie et/ou écologie microbienne"
-    ],
-    "competences": [],
-    "atouts": [
-     "Rigueur expérimentale"
-    ],
-    "manques": [
-     "Microbiologie",
-     "Biologie moléculaire",
-     "Biologie cellulaire de paillasse",
-     "qPCR"
-    ],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Formation en microbiologie exigée"
-     }
-    ],
-    "conseil": "Passez votre chemin, ce poste relève de la biologie moléculaire et de la microbiologie de paillasse, absentes du profil.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 15,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-07",
-   "extrait": "Assistant-e ingénieur-e en microbiologie\n\n 33140 VILLENAVE-D'ORNON \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 cen",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "csp-O974261112000017",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/capteure-animal---communaute-intercommunale-reunion-est-reference-O974261112000017/",
-   "titre": "Capteur(e) animal - COMMUNAUTE INTERCOMMUNALE REUNION EST",
-   "employeur": "Etablissements publics de coopération intercommunale",
-   "lieu": "Réunion (974)",
-   "region": "france",
-   "contrat": "CDD",
-   "type": "emploi",
-   "date_publication": "2026-11-15",
-   "lien_employeur": "https://www.emploi-territorial.fr/offre/o974261112000017-capteur-e-animal?pk_campaign=ep",
-   "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "analyse": {
-    "score": 15,
-    "niveau": "hors",
-    "mode": "ia",
-    "resume": "Poste de capteur animal à la Réunion pour lutter contre l'errance animale et gérer une fourrière. Le poste est purement technique et opérationnel, sans lien avec la recherche scientifique, la biostatistique ou l'éthologie comportementale visée.",
-    "missions": [
-     "Assurer des tournées de capture d'animaux domestiques errants",
-     "Respecter les procédures d'hygiène et de sécurité",
-     "Assurer le transport des animaux vers la fourrière ou un vétérinaire",
-     "Participer au fonctionnement de la fourrière et au nourrissage des animaux"
-    ],
-    "prerequis": [
-     "Connaissance de la réglementation et des techniques de capture",
-     "Expérience confirmée"
-    ],
-    "competences": [
-     {
-      "nom": "Observation du comportement animal",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Sensibilité au bien-être animal"
-    ],
-    "manques": [
-     "Expérience professionnelle confirmée",
-     "Connaissance des techniques de capture réglementaires d'animaux errants"
-    ],
-    "bloquants": [
-     {
-      "type": "experience",
-      "texte": "Expérience confirmée"
-     }
-    ],
-    "conseil": "Offre non pertinente par rapport à votre profil d'ingénieur en biologie quantitative et vos objectifs de thèse.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-13",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-15",
-   "extrait": "Capteur(e) animal - COMMUNAUTE INTERCOMMUNALE REUNION EST\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n No"
-  },
-  {
    "id": "csp-2026-2478947",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-enseignement-d-ecologie-appliquee-au-paysage-et-projet-de-paysage-hf-reference-2026-2478947/",
@@ -9767,6 +10618,87 @@
    "extrait": "À propos de nous Depuis 1968, BWO est une agence de recrutement spécialisée dans les métiers tertiaires, du back-office aux fonctions managériales (finance...",
    "verifiee_le": "2026-12-14",
    "disponibilite": "non_verifiable"
+  },
+  {
+   "id": "csp-AGRI_2026-19-A6D8300049-58379",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-pisu-et-referent-expert-en-faune-sauvage-captive--reference-AGRI_2026-19-A6D8300049-58379/",
+   "titre": "Chargé de mission PISU et référent expert en faune sauvage captive",
+   "employeur": "Direction départementale de la protection des populations du Var (DDPP 83)",
+   "lieu": "Var (83)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D8300049-58379",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste régalien en DDPP dédié à la gestion sanitaire d'urgence et au contrôle de la faune sauvage captive dans le Var. Il s'agit d'un poste administratif et vétérinaire strict, sans lien avec la recherche scientifique.",
+    "missions": [
+     "Encadrer les agents en charge de la faune sauvage captive et apporter un appui réglementaire",
+     "Suivre les parcs zoologiques et les mouvements d'animaux",
+     "Mettre à jour le plan ORSEC épizootie et le plan PISU",
+     "Animer les groupes de travail départementaux et exercices de crise sanitaire"
+    ],
+    "prerequis": [
+     "Diplôme vétérinaire exigé",
+     "Expérience de niveau expert exigée",
+     "Maîtrise de la réglementation relative à la faune sauvage captive et à la santé animale"
+    ],
+    "competences": [
+     {
+      "nom": "Diplôme vétérinaire",
+      "ok": false
+     },
+     {
+      "nom": "Réglementation faune sauvage captive",
+      "ok": false
+     },
+     {
+      "nom": "Gestion de plans d'urgence sanitaire (PISU, ORSEC)",
+      "ok": false
+     },
+     {
+      "nom": "Animation de réunions et pédagogie",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Intérêt pour la faune sauvage captive et le bien-être animal",
+     "Sensibilisation à l'éthique animale"
+    ],
+    "manques": [
+     "Diplôme d'État de docteur vétérinaire (strictement requis)",
+     "Connaissance des procédures réglementaires DDPP et gestion de crise épizootique"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "Diplôme vétérinaire exigé"
+     },
+     {
+      "type": "experience",
+      "texte": "Niveau d'expérience expert exigé"
+     }
+    ],
+    "conseil": "Candidature impossible : le diplôme vétérinaire est une condition stricte d'exercice pour ce poste d'inspection officielle.",
+    "salaire_min": 3633,
+    "salaire_max": 4716,
+    "duree_mois": null,
+    "date_limite": "2027-01-10",
+    "contact": "Nathalie Guerson (nathalie.guerson@var.gouv.fr) / Sophie Strugar (sophie.strugar@var.gouv.fr)",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Chargé de mission PISU et référent expert en faune sauvage captive \nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Expert \n- \n Rémunération\n Fourchette indicative pour les contractuels\nEntre 3633€ et 4716€ bruts\n € brut/an \n Fourchette indicati",
+   "recoupement": {
+    "statut": "employeur"
+   }
   },
   {
    "id": "inrae-ot-31106",
@@ -10497,6 +11429,180 @@
    }
   },
   {
+   "id": "csp-AGRI_2026-19-A6D6100035-58398",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-sante-et-protection-animales-reference-AGRI_2026-19-A6D6100035-58398/",
+   "titre": "Inspecteur Santé et protection animales",
+   "employeur": "Direction Départementale de l'Emploi, du Travail, des Solidarités et de la Protection des Populations de l'Orne (DDETSPP 61)",
+   "lieu": "Orne (61)",
+   "region": "france",
+   "contrat": "CDD / Fonction publique",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D6100035-58398",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste d'inspecteur de la santé et protection animales se concentre sur le suivi sanitaire et les contrôles en élevages avicoles, cunicoles et piscicoles. Il s'agit d'un travail de contrôle réglementaire et sanitaire éloigné de la recherche en éthologie ou des biostatistiques.",
+    "missions": [
+     "Planification et réalisation des contrôles et inspections en élevage",
+     "Mise en œuvre du plan d'urgence IAHP et prélèvements",
+     "Rédaction de rapports d'inspection et de procès-verbaux",
+     "Suivi des dossiers administratifs et certificats"
+    ],
+    "prerequis": [
+     "Connaissances techniques des filières suivies",
+     "Maîtrise des procédures juridiques liées aux contrôles"
+    ],
+    "competences": [
+     {
+      "nom": "Pack Office",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Connaissances générales en biologie animale"
+    ],
+    "manques": [
+     "Expérience en inspection sanitaire réglementaire",
+     "Maîtrise des outils spécifiques RESYTAL, Cartogip"
+    ],
+    "bloquants": [],
+    "conseil": "Offre trop éloignée de votre objectif de recherche et de modélisation. Passez votre tour ou candidatez uniquement si vous cherchez un poste alimentaire sans lien avec la recherche.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-10",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Inspecteur Santé et protection animales\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée ",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-AGRI_2026-19-A6D7200062-58372",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-en-sante-et-protection-animale-reference-AGRI_2026-19-A6D7200062-58372/",
+   "titre": "Inspecteur en santé et protection animale",
+   "employeur": "Direction départementale de la protection des populations de la Sarthe (DDPP 72)",
+   "lieu": "Sarthe (72)",
+   "region": "france",
+   "contrat": "CDD / Fonction publique",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D7200062-58372",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste d'inspecteur en santé et protection animale implique des contrôles de terrain en élevage et des enquêtes sur la gestion des plaintes. Bien que tourné vers le monde animal, il s'agit d'un poste de contrôle réglementaire et non de recherche scientifique ou d'éthologie.",
+    "missions": [
+     "Réalisation d'inspections en protection et santé animale dans les filières équidés, ruminants, volailles et pisciculture",
+     "Gestion des plaintes et contrôles dans le cadre de la conditionnalité",
+     "Réalisation de prélèvements pour recherche de pathogènes",
+     "Saisie dans les systèmes d'information Resytal et SIGAL"
+    ],
+    "prerequis": [
+     "Niveau 4 Baccalauréat minimum"
+    ],
+    "competences": [
+     {
+      "nom": "Pack Office",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Solide formation en biologie et physiologie animale",
+     "Rigueur et sens du relationnel"
+    ],
+    "manques": [
+     "Connaissances juridiques en droit administratif",
+     "Expérience en inspection ou contrôle réglementaire"
+    ],
+    "bloquants": [],
+    "conseil": "Ce poste de contrôle sanitaire est éloigné d'un projet de thèse en écologie ou éthologie. Mettez en avant votre sens du terrain et vos connaissances zootechniques si vous candidatez.",
+    "salaire_min": 2239,
+    "salaire_max": 2973,
+    "duree_mois": null,
+    "date_limite": "2027-01-10",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Inspecteur en santé et protection animale\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nEntre 2 239 € et 2 973 € bruts mensuels selon expérience.\n € brut/an \n Fourche",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-AGRI_2026-19-A6O7600009-58350",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/inspecteur-en-sante-et-protection-animales-reference-AGRI_2026-19-A6O7600009-58350/",
+   "titre": "Inspecteur en santé et protection animales",
+   "employeur": "Direction de l'Alimentation de l'agriculture et de la Forêt de Mayotte (DAAF Mayotte)",
+   "lieu": "Mayotte (976)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6O7600009-58350",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 15,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste d'inspecteur en santé et protection animales à Mayotte concerne le contrôle réglementaire des filières d'élevage, un domaine éloigné des objectifs de recherche et d'éthologie du candidat.",
+    "missions": [
+     "Veiller au respect de la réglementation en santé et protection animales",
+     "Suivi des filières avicoles et de la prophylaxie",
+     "Réalisation des inspections en santé et protection animale",
+     "Contrôle des actions réalisées par les cabinets vétérinaires"
+    ],
+    "prerequis": [
+     "Niveau bac +2 minimum",
+     "Connaissances/expériences en santé animale"
+    ],
+    "competences": [
+     {
+      "nom": "Connaissances en santé animale",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Formation en biologie animale et sensibilité au bien-être animal"
+    ],
+    "manques": [
+     "Connaissances des pathologies en milieu tropical",
+     "Maîtrise des logiciels du Ministère (Résytal, SIGAL, Galatée)"
+    ],
+    "bloquants": [],
+    "conseil": "Poste très éloigné d'un tremplin vers une thèse académique et situé géographiquement à Mayotte, non prioritaire.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-10",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Inspecteur en santé et protection animales\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseign",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "cnrs-UPR8001-MORDEL-024",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UPR8001-MORDEL-024/Default.aspx",
@@ -10973,41 +12079,6 @@
    "extrait": "Vacation – chargé d'étude juridique – pôle réglementation \nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette i"
   },
   {
-   "id": "csp-O069261110001111",
-   "source": "Choisir le service public",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etude-environnement---conseil-dpartemental-du-rhne-reference-O069261110001111/",
-   "titre": "Chargé d'étude environnement - CONSEIL DÉPARTEMENTAL DU RHÔNE",
-   "employeur": "Conseils départementaux",
-   "lieu": "Rhône (69)",
-   "region": "france",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-26",
-   "analyse": {
-    "score": 14,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-26",
-   "extrait": "",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible"
-  },
-  {
    "id": "csp-MENJ-01-2026-52119",
    "source": "Choisir le service public",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/enseignant-du-second-degre-en-biotechnologie-sante-environnement-fh-reference-MENJ-01-2026-52119/",
@@ -11151,6 +12222,71 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "inrae-ot-31186",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31186",
+   "titre": "Technicien-ne de recherche en élevage Petits-ruminants",
+   "employeur": "INRAE",
+   "lieu": "Le Moule (97)",
+   "region": "france",
+   "contrat": "Mission temporaire 3 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-08",
+   "analyse": {
+    "score": 12,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste de technicien en élevage de petits ruminants en Guadeloupe pour une durée de 3 mois. Il est très éloigné des aspirations de recherche en comportement et biostatistique, relève de l'animalerie/élevage et se situe outre-mer.",
+    "missions": [
+     "Assurer l'hébergement et l'entretien des animaux d'élevage et de leur environnement",
+     "Réaliser le suivi zootechnique et sanitaire de routine",
+     "Contribuer à la réalisation de protocoles expérimentaux sous la supervision de collègues habilités"
+    ],
+    "prerequis": [
+     "Bac à Bac+2 (formation agricole niveau 3 ou 4 recommandée)",
+     "Permis B recommandé",
+     "Connaissances en zootechnie et sciences agronomiques"
+    ],
+    "competences": [
+     {
+      "nom": "Suivi et observation du bien-être animal",
+      "ok": true
+     },
+     {
+      "nom": "Zootechnie et entretien d'animaux d'élevage",
+      "ok": false
+     },
+     {
+      "nom": "Permis B",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Sens de l'observation et sensibilité au bien-être animal",
+     "Rigueur et expérience dans le suivi de protocoles expérimentaux"
+    ],
+    "manques": [
+     "Formation agricole / zootechnique",
+     "Permis de conduire"
+    ],
+    "bloquants": [],
+    "conseil": "Poste non recommandé : sous-qualifié par rapport à votre niveau Master, centré sur l'élevage (que vous souhaitez exclure), très court (3 mois) et basé en Guadeloupe.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 3,
+    "date_limite": "2026-12-18",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Technicien-ne de recherche en élevage Petits-ruminants\n\n 97160 LE MOULE \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 1",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
@@ -11310,74 +12446,6 @@
    "extrait": "NEXTON recrute un Product Manager / Entra ID Azure H/F, en CDI, à Paris ! Ton futur environnement de travail : Dans le cadre de son programme IAM Entra...",
    "verifiee_le": "2026-12-14",
    "disponibilite": "non_verifiable"
-  },
-  {
-   "id": "inrae-ot-30916",
-   "source": "INRAE",
-   "url": "https://jobs.inrae.fr/ot-30916",
-   "titre": "Archiviste F/H",
-   "employeur": "INRAE",
-   "lieu": "Nogent-sur-Vernisson",
-   "region": "france",
-   "contrat": "Mission temporaire 2 mois",
-   "type": "emploi",
-   "date_publication": "2026-11-10",
-   "analyse": {
-    "score": 10,
-    "niveau": "hors",
-    "mode": "ia",
-    "resume": "L'offre propose un poste d'archiviste pour une mission de courte durée à Nogent-sur-Vernisson. Ce poste ne correspond ni aux compétences en biostatistique ni aux objectifs de recherche du candidat en comportement animal.",
-    "missions": [
-     "Sélectionner, identifier et trier les dossiers d'archives",
-     "Constituer les corpus d'archives intermédiaires et définitives",
-     "Organiser les versements et les éliminations selon les normes",
-     "Interagir avec les équipes de recherche pour juger de la pertinence"
-    ],
-    "prerequis": [
-     "Licence/Master (Bac+3/5)",
-     "Master 2 ou licence pro en archivistique souhaitée",
-     "Permis B souhaitable"
-    ],
-    "competences": [
-     {
-      "nom": "connaissance de la réglementation liée aux archives",
-      "ok": false
-     },
-     {
-      "nom": "logiciels bureautiques",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Niveau Master validé",
-     "Capacité à travailler en autonomie et en équipe"
-    ],
-    "manques": [
-     "Formation en archivistique",
-     "Expérience en gestion d'archives",
-     "Permis B"
-    ],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Master 2 ou licence pro en archivistique souhaitée"
-     }
-    ],
-    "conseil": "Ce poste est très éloigné de votre profil en biologie quantitative et de vos ambitions de thèse en écologie comportementale. Il n'est pas recommandé d'y postuler.",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": 2,
-    "date_limite": "2026-12-08",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-15",
-   "extrait": "Archiviste F/H\n\n 45290 Nogent-sur-Vernisson \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur toute la Franc",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
   },
   {
    "id": "cnrs-UMR5095-KILAUD-081",
@@ -11642,6 +12710,123 @@
    }
   },
   {
+   "id": "csp-MINT_BA092ACA-117725",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charg-d-etude-et-d-analyse-en-gestion-des-risques-hf-reference-MINT_BA092ACA-117725/",
+   "titre": "CHARGÉ D'ETUDE ET D'ANALYSE EN GESTION DES RISQUES H/F",
+   "employeur": "Direction générale de la sécurité intérieure",
+   "lieu": "Hauts-de-Seine (92)",
+   "region": "idf",
+   "contrat": "CDI / Titulaire",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste de chargé d'études en gestion des risques au sein de la DGSI. Cette offre n'a aucun rapport avec la biologie, l'écologie ou l'éthologie visées par le candidat.",
+    "missions": [
+     "Contribuer au déploiement de la démarche de gestion des risques stratégiques",
+     "Réaliser des entretiens auprès de l'échelon décisionnel",
+     "Établir le diagnostic des risques et assurer la mise à jour de la cartographie",
+     "Suivre les plans d'action de maîtrise des risques"
+    ],
+    "prerequis": [
+     "Catégorie A",
+     "Maitriser les techniques et les outils de gestion des risques"
+    ],
+    "competences": [
+     {
+      "nom": "techniques et les outils de gestion des risques",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Diplômé de master"
+    ],
+    "manques": [
+     "Expérience en gestion des risques"
+    ],
+    "bloquants": [],
+    "conseil": "Ne pas candidater, le poste est totalement hors domaine (renseignement, gestion des risques de sécurité intérieure).",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "CHARGÉ D'ETUDE ET D'ANALYSE EN GESTION DES RISQUES H/F\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n ",
+   "lien_employeur": "https://ministereinterieur-career.talent-soft.com/Pages/Offre/DetailOffre.aspx?idOffre=117725&idOrigine=&LCID=1036",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible"
+  },
+  {
+   "id": "csp-O078261002000407",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-d-etude-et-de-conception-des-sujets-reference-O078261002000407/",
+   "titre": "Chargé d'étude et de conception des sujets",
+   "employeur": "Etablissements publics locaux",
+   "lieu": "Yvelines (78)",
+   "region": "idf",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-26",
+   "lien_employeur": "https://recrutement.cigversailles.fr/offers/228868",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste de chargé d'étude et de conception des sujets de concours ne correspond pas au profil scientifique du candidat, orienté vers l'écologie, l'éthologie et la biostatistique. Il ne constitue pas un tremplin vers une thèse.",
+    "missions": [
+     "Concevoir des sujets de concours, des corrigés et des critères d'évaluation",
+     "Collecter et analyser des données issues des épreuves afin d'élaborer des bilans",
+     "Effectuer une veille documentaire sur l'actualité territoriale",
+     "Identifier et mobiliser des experts",
+     "Assurer la gestion administrative"
+    ],
+    "prerequis": [
+     "Formation supérieure - Bac+3 minimum",
+     "Connaissance de l'environnement territorial et de la réglementation liée aux concours"
+    ],
+    "competences": [
+     {
+      "nom": "Pack Office",
+      "ok": true
+     },
+     {
+      "nom": "Connaissance de l'environnement territorial",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Niveau Bac+3 validé (Master obtenu)"
+    ],
+    "manques": [
+     "Connaissance de l'environnement territorial et des concours de la FPT"
+    ],
+    "bloquants": [],
+    "conseil": "Poste sans rapport avec la biologie ou l'éthologie. Candidature non recommandée pour ce profil.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Chargé d'étude et de conception des sujets\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseign",
+   "recoupement": {
+    "statut": "employeur",
+    "url_employeur": "https://recrutement.cigversailles.fr/offers/228868"
+   }
+  },
+  {
    "id": "joo-56f6a8b176f2",
    "source": "beetween.com",
    "url": "https://fr.jooble.org/desc/-4327074378327500243?ckey=biostatisticien&rgn=12&pos=7&groupId=22976&elckey=475333698205073223&p=1&aq=-7393639701023760716&cid=853&jobAge=82&brelb=110&bscr=30.18237&scr=30.18237",
@@ -11732,6 +12917,156 @@
    "disponibilite": "disponible"
   },
   {
+   "id": "csp-O976261119000286",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/directeurtrice-de-l-environnement-spanc-biodiversite-et-gemapi---cc-de-petite-terre-reference-O976261119000286/",
+   "titre": "Directeur(trice) de l'Environnement, SPANC, Biodiversité et GEMAPI - CC de Petite Terre",
+   "employeur": "Etablissements publics de coopération intercommunale",
+   "lieu": "Mayotte (976)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://www.emploi-territorial.fr/offre/o976261119000286-directeur-trice-environnement-spanc-biodiversite-gemapi?pk_campaign=ep",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste de direction de service environnemental et assainissement (SPANC, GEMAPI) en collectivité territoriale à Mayotte. Il s'agit d'un poste de cadre confirmé avec management d'équipe, hors recherche académique et sans rapport avec un projet de thèse.",
+    "missions": [
+     "Élaborer et mettre en œuvre la politique environnementale intercommunale",
+     "Superviser les activités du SPANC et la conformité des installations d'assainissement",
+     "Piloter les programmes de préservation et de restauration de la biodiversité locale",
+     "Planifier et coordonner les actions de gestion des milieux aquatiques et de prévention des inondations (GEMAPI)"
+    ],
+    "prerequis": [
+     "Profil confirmé exigé",
+     "Expérience en gestion de projet et direction d'équipe",
+     "Maîtrise des réglementations environnementales et de l'assainissement non collectif",
+     "Statut cadre A territorial"
+    ],
+    "competences": [
+     {
+      "nom": "Connaissances en biodiversité et écologie",
+      "ok": true
+     },
+     {
+      "nom": "Expérience en direction et management d'équipe",
+      "ok": false
+     },
+     {
+      "nom": "Techniques SPANC et assainissement",
+      "ok": false
+     },
+     {
+      "nom": "Réglementation territoriale GEMAPI",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Sensibilité aux enjeux de biodiversité et formation en biologie"
+    ],
+    "manques": [
+     "Expérience en direction d'équipe et management territorial",
+     "Expertise technique en assainissement non collectif et génie civil / GEMAPI",
+     "Connaissance du fonctionnement des EPCI"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Expérience confirmée et compétences de direction d'équipe requises"
+     }
+    ],
+    "conseil": "Offre à écarter : c'est un poste de direction territoriale confirmé à Mayotte, très axé sur l'assainissement et les voiries/eaux, sans aucune composante de recherche scientifique.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-18",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Directeur(trice) de l'Environnement, SPANC, Biodiversité et GEMAPI - CC de Petite Terre\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\nGrille indiciaire des attachés territ"
+  },
+  {
+   "id": "cnrs-UMR8259-VANLAN-005",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR8259-VANLAN-005/Default.aspx",
+   "titre": "Doctorants Macroéconomie quantitative et modélisation structurelle",
+   "employeur": "CNRS",
+   "lieu": "Paris 07",
+   "region": "idf",
+   "contrat": "CDD Doctorant",
+   "type": "these",
+   "date_publication": "2026-12-14",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Contrat doctoral en macroéconomie quantitative et modélisation des finances publiques à Sciences Po. Bien qu'il s'agisse d'une thèse financée, la thématique en sciences économiques est totalement en dehors du domaine de compétence du candidat.",
+    "missions": [
+     "Développer des modèles macroéconomiques à agents hétérogènes",
+     "Conduire des analyses quantitatives et empiriques sur microdonnées",
+     "Modéliser l'impact de la fiscalité et des transferts sur le marché du travail et le patrimoine",
+     "Rédiger des articles de recherche au sein du projet ERC RETTHINQ"
+    ],
+    "prerequis": [
+     "Master 2 en économie ou discipline connexe",
+     "Solide formation en macroéconomie quantitative et modélisation structurelle",
+     "Compétences en programmation",
+     "Maîtrise de l'anglais"
+    ],
+    "competences": [
+     {
+      "nom": "Macroéconomie quantitative et modélisation structurelle",
+      "ok": false
+     },
+     {
+      "nom": "Programmation et modélisation quantitative",
+      "ok": true
+     },
+     {
+      "nom": "Anglais courant",
+      "ok": true
+     },
+     {
+      "nom": "Analyse de données empiriques",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Anglais bilingue (IELTS 8.5)",
+     "Bonnes compétences en analyse quantitative et programmation"
+    ],
+    "manques": [
+     "Formation en sciences économiques et macroéconomie"
+    ],
+    "bloquants": [
+     {
+      "type": "diplome",
+      "texte": "M2 en économie ou domaine connexe exigé"
+     }
+    ],
+    "conseil": "Offre purement réservée aux économistes quantitatifs, à écarter au profit d'offres en écologie, éthologie ou santé animale.",
+    "salaire_min": 2300,
+    "salaire_max": null,
+    "duree_mois": 36,
+    "date_limite": "2027-01-04",
+    "contact": null,
+    "lien_these": true
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Doctorants Macroéconomie quantitative et modélisation structurelle H/F\n\n Nouveau\r\n\n Sciences économiques - Sciences Po\r\n\nPARIS 07 • Paris\n\n- \r\n CDD Doctorant\r\n\n- \r\n\n 36 mois\r\n\n- \r\n BAC+5\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "inrae-ot-31171",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31171",
@@ -11780,6 +13115,64 @@
    "extrait": "Gestionnaire administratif-ve d’Unité Mixte de Recherche\n\n 34398 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées d",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-AGRI_2026-19-A6D8300050-58378",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-en-sante-et-protection-animales-reference-AGRI_2026-19-A6D8300050-58378/",
+   "titre": "Gestionnaire en santé et protection animales",
+   "employeur": "Direction départementale de la protection des populations du Var (DDPP 83)",
+   "lieu": "Var (83)",
+   "region": "france",
+   "contrat": "CDD / Fonction publique",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D8300050-58378",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce poste de gestionnaire en santé et protection animales en DDPP consiste principalement à traiter des dossiers administratifs et des certificats sanitaires pour les mouvements d'animaux. Il s'éloigne nettement du profil de recherche, de biostatistique et d'éthologie recherché par le candidat.",
+    "missions": [
+     "Traitement des demandes d'exportations et d'échanges d'animaux",
+     "Vérification et édition des certificats TRACES",
+     "Traitement des déclarations d'introduction illégale de carnivores",
+     "Suivi de la prophylaxie des volailles"
+    ],
+    "prerequis": [
+     "Niveau 4 Baccalauréat minimum",
+     "Maîtrise des réglementations et des procédures"
+    ],
+    "competences": [
+     {
+      "nom": "Pack Office",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Formation solide en biologie animale"
+    ],
+    "manques": [
+     "Expérience des procédures administratives réglementaires",
+     "Connaissance des applications RESYTAL, SIGAL, TRACES"
+    ],
+    "bloquants": [],
+    "conseil": "Ce poste purement administratif et réglementaire ne correspond pas à vos objectifs de recherche ou de thèse. Si vous postulez malgré tout, mettez en avant votre rigueur administrative et vos connaissances en santé animale.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-10",
+    "contact": "Nathalie GUERSON (nathalie.guerson@var.gouv.fr)",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Gestionnaire en santé et protection animales\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée ",
    "recoupement": {
     "statut": "employeur"
    }
@@ -12333,6 +13726,150 @@
    }
   },
   {
+   "id": "joo-7b58482d9d25",
+   "source": "tekkit.io",
+   "url": "https://fr.jooble.org/away/338726640990616252?p=1&pos=12&rgn=12&cid=853&ckey=ing%c3%a9nieur+d%27%c3%a9tudes+biologie&jobAge=976&brelb=115&scr=140.00359&bscr=140.00359&aq=-1628091539715292874&crId=FR_-4005117646176791122FR_12&elckey=-8276484101310127840",
+   "titre": "Ingénieur de recherche en Optimisation et Machine Learning (H/F)",
+   "employeur": "Thales - CortAIx Factory (AI by Thales)",
+   "lieu": "Palaiseau, Essonne",
+   "region": "idf",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-03",
+   "salaire_texte": "",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste en optimisation et intelligence artificielle chez Thales, très sommairement décrit. Il est très éloigné du domaine de recherche du candidat (éthologie, écologie) et relève de l'ingénierie informatique pure.",
+    "missions": [
+     "Développer des modèles et algorithmes d'optimisation et de machine learning",
+     "Participer à la veille et aux activités technologiques du laboratoire",
+     "Assurer des activités administratives transverses liées à la recherche"
+    ],
+    "prerequis": [
+     "Diplôme d'ingénieur ou Master en Machine Learning / Informatique / Optimisation",
+     "Description de poste tronquée sans détails complets"
+    ],
+    "competences": [
+     {
+      "nom": "Machine Learning",
+      "ok": false
+     },
+     {
+      "nom": "Optimisation mathématique",
+      "ok": false
+     },
+     {
+      "nom": "Programmation Python / C++",
+      "ok": false
+     },
+     {
+      "nom": "Rigueur scientifique et méthodologique",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Profil quantitatif et scientifique",
+     "Localisation en Île-de-France (Palaiseau)"
+    ],
+    "manques": [
+     "Compétences poussées en machine learning industriel et optimisation",
+     "Programmation en Python/C++"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Description tronquée ne permettant pas d'évaluer les critères précis, mais profil informatique/IA non concordant"
+     }
+    ],
+    "conseil": "Offre tronquée et totalement hors du champ de la biologie, de l'éthologie et de l'écologie. Ne pas candidater.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": null,
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "...technologique, activités administratives transverses, etc. Votre profil Ingénieur de recherche en Optimisation et Machine Learning (H/F) Votre...",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "non_verifiable"
+  },
+  {
+   "id": "csp-UMR5261-GAEBON-006",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-detudes-en-biologie-cellulaire-hf-reference-UMR5261-GAEBON-006/",
+   "titre": "Ingénieur d’études en biologie cellulaire H/F",
+   "employeur": "CNRS",
+   "lieu": "Rhône (69)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR5261-GAEBON-006/Default.aspx",
+   "employeur_verifie": "disponible",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce contrat d'un an au CNRS à Lyon est centré sur la culture de cellules souches pluripotentes et la biologie cellulaire/moléculaire de paillasse. Il est totalement inadapté au profil car situé hors Île-de-France et reposant exclusivement sur des techniques de laboratoire humide explicitement exclues par le candidat.",
+    "missions": [
+     "Entretenir et différencier des lignées de cellules souches pluripotentes induites (iPSC)",
+     "Générer des lignées cellulaires éditées par CRISPR/Cas9",
+     "Réaliser des transfections et préparations d'ADN plasmidique/génomique",
+     "Effectuer des marquages biochimiques, immunofluorescences et imageries confocales"
+    ],
+    "prerequis": [
+     "Niveau Licence ou Master en sciences naturelles / biologie",
+     "Maîtrise de la culture de cellules adhérentes",
+     "Savoir-faire avéré en biologie cellulaire, moléculaire et biochimie",
+     "Bonne maîtrise de l'anglais"
+    ],
+    "competences": [
+     {
+      "nom": "Culture cellulaire iPSC",
+      "ok": false
+     },
+     {
+      "nom": "Biologie moléculaire / CRISPR",
+      "ok": false
+     },
+     {
+      "nom": "Biochimie / Immunofluorescence",
+      "ok": false
+     },
+     {
+      "nom": "Anglais",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Rigueur scientifique et capacité de travail en équipe"
+    ],
+    "manques": [
+     "Pratique de la culture cellulaire et de la paillasse",
+     "Techniques de biochimie et biologie moléculaire",
+     "Localisation hors Île-de-France"
+    ],
+    "bloquants": [],
+    "conseil": "Offre à écarter : le cœur de métier est de la biologie cellulaire pure en laboratoire L2, ce qui ne correspond ni à vos compétences ni à votre projet de thèse en éthologie/écologie.",
+    "salaire_min": 2521,
+    "salaire_max": null,
+    "duree_mois": 12,
+    "date_limite": "2027-01-01",
+    "contact": "Dr. Gaelle Boncompain",
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur d’études en biologie cellulaire H/F\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nà partir de 2521 euros brut mensuel selon expéri",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "inrae-ot-31113",
    "source": "INRAE",
    "url": "https://jobs.inrae.fr/ot-31113",
@@ -12426,6 +13963,84 @@
    }
   },
   {
+   "id": "inrae-ot-31202",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31202",
+   "titre": "Ingénieur-e en techniques biologiques",
+   "employeur": "INRAE",
+   "lieu": "Toulouse",
+   "region": "france",
+   "contrat": "Mission temporaire 18 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-11",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur en techniques biologiques centré sur la toxicologie alimentaire et les analyses cellulaires et moléculaires. Il correspond à des activités de paillasse pure, totalement hors de votre domaine de prédilection et en contradiction avec vos critères.",
+    "missions": [
+     "Mettre en œuvre des techniques de biologie moléculaire (RT-qPCR, purification d'ADN, banques de séquençage)",
+     "Réaliser des analyses de biologie cellulaire in vitro (cytotoxicité, génotoxicité)",
+     "Effectuer des dosages biochimiques (ELISA, western-blot, perméabilité intestinale) et immunohistochimiques",
+     "Gérer les moyens techniques des plateformes et rédiger les rapports d'expériences"
+    ],
+    "prerequis": [
+     "Bac+5 (Master ou Ingénieur) en biologie cellulaire et moléculaire ou domaine équivalent",
+     "Expérience pratique confirmée en biologie moléculaire et culture cellulaire"
+    ],
+    "competences": [
+     {
+      "nom": "Biologie moléculaire (RT-qPCR, extraction ADN)",
+      "ok": false
+     },
+     {
+      "nom": "Culture cellulaire et tests de toxicité",
+      "ok": false
+     },
+     {
+      "nom": "Techniques biochimiques (Western-blot, ELISA)",
+      "ok": false
+     },
+     {
+      "nom": "Immunohistochimie",
+      "ok": false
+     },
+     {
+      "nom": "Gestion et suivi d'expérimentations scientifiques",
+      "ok": true
+     }
+    ],
+    "atouts": [
+     "Formation scientifique générale de niveau Bac+5"
+    ],
+    "manques": [
+     "Pratique de la paillasse en biologie moléculaire (RT-qPCR, banques de séquençage)",
+     "Pratique de la culture cellulaire et de la toxicologie in vitro",
+     "Biochimie expérimentale (ELISA, Western Blot)"
+    ],
+    "bloquants": [
+     {
+      "type": "autre",
+      "texte": "Poste 100% paillasse / biologie moléculaire et cellulaire, domaine explicitement exclu par le candidat"
+     }
+    ],
+    "conseil": "Ne candidatez pas : ce poste requiert des compétences techniques de laboratoire humide (paillasse, culture cellulaire, RT-qPCR) que vous ne maîtrisez pas et qui ne correspondent pas à votre projet vers une thèse en écologie ou comportement animal.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 18,
+    "date_limite": "2026-12-31",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Ingénieur-e en techniques biologiques\n\n 31300 Toulouse \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur tou",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
    "id": "cnrs-UMR5261-ARNJAC-002",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx",
@@ -12483,6 +14098,74 @@
    },
    "vu_le": "2026-12-08",
    "extrait": "Ingénieur·e d'études en biologie cellulaire et préclinique – Physiologie musculaire et thérapie génique.\n\n Nouveau\r\n\n Pathophysiologie et génétique du neurone et du muscle\r\n\nLYON 08 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "cnrs-UMR5070-ELZBAS-019",
+   "source": "CNRS",
+   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5070-ELZBAS-019/Default.aspx",
+   "titre": "Ingénieur·e de recherche en imagerie computationnelle et modélisation optique",
+   "employeur": "CNRS",
+   "lieu": "Toulouse",
+   "region": "france",
+   "contrat": "Ingénieur/Technicien CDD",
+   "type": "emploi",
+   "date_publication": "2026-11-25",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste d'ingénieur de recherche en imagerie computationnelle et modélisation optique au CNRS de Toulouse. Cette offre ne correspond pas au profil du candidat qui est spécialisé en éthologie et biostatistique, et exclut le travail de laboratoire et la physique/optique.",
+    "missions": [
+     "Développer un système d'imagerie mésoscopique microphysiologique",
+     "Concevoir un modèle numérique pour le système optique",
+     "Produire des jeux de données synthétiques",
+     "Piloter le traitement d'images biologiques et le Deep Learning"
+    ],
+    "prerequis": [
+     "BAC+5",
+     "Solide expérience en recherche en imagerie computationnelle, Deep Learning, optimisation, traitement du signal ou vision par ordinateur"
+    ],
+    "competences": [
+     {
+      "nom": "Traitement d'images",
+      "ok": false
+     },
+     {
+      "nom": "Deep Learning",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Niveau Master 2 en biologie"
+    ],
+    "manques": [
+     "Imagerie computationnelle",
+     "Modélisation optique",
+     "Deep Learning",
+     "Zemax",
+     "Blender"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Solide expérience en recherche en imagerie computationnelle / Deep Learning exigée"
+     }
+    ],
+    "conseil": "Poste non adapté au profil orienté écologie/éthologie. Candidature non recommandée.",
+    "salaire_min": 3144,
+    "salaire_max": 3144,
+    "duree_mois": 6,
+    "date_limite": "2026-12-16",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-11-26",
+   "extrait": "Ingénieur·e de recherche en imagerie computationnelle et modélisation optique (H/F)\n\n RESTORE, a geroscience and rejuvenation research center\r\n\nTOULOUSE • Haute-Garonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'u",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible",
    "recoupement": {
@@ -12848,6 +14531,148 @@
    }
   },
   {
+   "id": "inrae-ot-31185",
+   "source": "INRAE",
+   "url": "https://jobs.inrae.fr/ot-31185",
+   "titre": "Technicien-ne de recherche en Agrotransformation",
+   "employeur": "INRAE",
+   "lieu": "Petit-Bourg (97)",
+   "region": "france",
+   "contrat": "Mission temporaire 3 mois",
+   "type": "emploi",
+   "date_publication": "2026-12-10",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Ce contrat de 3 mois consiste en des opérations techniques et manuelles de transformation agroalimentaire végétale pour l'alimentation animale en Guadeloupe. Le poste est très en deçà du niveau de qualification du candidat et n'offre aucun volet d'analyse scientifique ni de perspective de thèse.",
+    "missions": [
+     "Collecter les matières premières végétales sur le terrain et fabriquer les produits (granulés, briques)",
+     "Gérer les stocks de produits finis, l'étiquetage et le nettoyage des équipements",
+     "Assurer la maintenance de premier niveau du matériel de production",
+     "Apporter un appui zootechnique pour le suivi de l'alimentation animale"
+    ],
+    "prerequis": [
+     "Niveau BAC à BAC+2 (formation agricole de niveau 4 ou 5 recommandée)",
+     "Permis B recommandé",
+     "Connaissances en production agricole ou conduite d'équipements",
+     "Aisance avec les animaux (petits ruminants)"
+    ],
+    "competences": [
+     {
+      "nom": "Aisance avec les animaux",
+      "ok": true
+     },
+     {
+      "nom": "Rigueur et respect des protocoles",
+      "ok": true
+     },
+     {
+      "nom": "Maîtrise d'Excel",
+      "ok": true
+     },
+     {
+      "nom": "Conduite et maintenance de machines agroalimentaires",
+      "ok": false
+     },
+     {
+      "nom": "Permis B",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Sensibilisation au domaine animalier et à la rigueur de suivi de protocole",
+     "Habitude de la saisie rigoureuse de données"
+    ],
+    "manques": [
+     "Permis B",
+     "Expérience technique en conduite de machines agricoles ou industrielles"
+    ],
+    "bloquants": [],
+    "conseil": "Offre non recommandée : le contrat est très court (3 mois), situé en Guadeloupe, et relève de l'exécution technique ouvrière/agricole sans lien avec votre projet de recherche.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": 3,
+    "date_limite": "2026-12-18",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Technicien-ne de recherche en Agrotransformation\n\n 97170 PETIT-BOURG \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 c",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "recoupement": {
+    "statut": "employeur"
+   }
+  },
+  {
+   "id": "csp-O031261208001532",
+   "source": "Choisir le service public",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/valideureuse-signataire-des-analyses-en-biologie-sante-animale-et-vegetale-au-laboratoire-reference-O031261208001532/",
+   "titre": "Valideur.euse signataire des analyses en biologie-santé animale et végétale au Laboratoire[...]",
+   "employeur": "Conseils départementaux",
+   "lieu": "Haute Garonne (31)",
+   "region": "france",
+   "contrat": "CDD",
+   "type": "emploi",
+   "date_publication": "2026-12-14",
+   "lien_employeur": "https://recrutement.altays-progiciels.com/conseil-departemental-de-la-haute-garonne/fr/acces?EspaceCand=1&NoOffre=2910898",
+   "employeur_verifie": "introuvable",
+   "verifiee_le": "2026-12-14",
+   "disponibilite": "disponible",
+   "analyse": {
+    "score": 10,
+    "niveau": "hors",
+    "mode": "ia",
+    "resume": "Poste territorial de validation et sécurisation d'analyses de biologie en laboratoire départemental de santé animale et végétale. L'offre ne correspond pas au projet académique ou de recherche, exige de l'expérience et relève d'une activité de laboratoire de routine.",
+    "missions": [
+     "Valider et sécuriser les résultats analytiques en santé animale et végétale",
+     "Garantir la conformité réglementaire et la qualité scientifique des données produites",
+     "Assurer la liaison technique avec les vétérinaires, l'État et les partenaires"
+    ],
+    "prerequis": [
+     "Profil confirmé avec expérience professionnelle préalable exigée",
+     "Formation supérieure en biologie / santé animale / analyses de laboratoire"
+    ],
+    "competences": [
+     {
+      "nom": "Notions de santé animale et biologie",
+      "ok": true
+     },
+     {
+      "nom": "Réglementation et validation d'analyses de routine",
+      "ok": false
+     },
+     {
+      "nom": "Expérience en laboratoire d'analyses vétérinaires",
+      "ok": false
+     }
+    ],
+    "atouts": [
+     "Bases scientifiques en biologie animale issues du Master PRIAM"
+    ],
+    "manques": [
+     "Expérience professionnelle en validation d'analyses de routine",
+     "Connaissances réglementaires et techniques de laboratoire vétérinaire"
+    ],
+    "bloquants": [
+     {
+      "type": "experience",
+      "texte": "Profil confirmé exigé"
+     }
+    ],
+    "conseil": "Poste à éviter : il s'agit d'un travail de validation d'analyses de routine éloigné de la recherche, sans tremplin vers une thèse, situé hors Île-de-France et exigeant une solide expérience professionnelle.",
+    "salaire_min": null,
+    "salaire_max": null,
+    "duree_mois": null,
+    "date_limite": "2027-01-08",
+    "contact": null,
+    "lien_these": false
+   },
+   "vu_le": "2026-12-14",
+   "extrait": "Valideur.euse signataire des analyses en biologie-santé animale et végétale au Laboratoire[...]\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette "
+  },
+  {
    "id": "csp-2026-2488289",
    "source": "MNHN",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/agent-de-securite-nuit-fh-reference-2026-2488289/",
@@ -13107,41 +14932,6 @@
    "disponibilite": "disponible"
   },
   {
-   "id": "csp-2026-2466651",
-   "source": "MNHN",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-projet-scientifique-fh-reference-2026-2466651/",
-   "titre": "Chef de projet scientifique",
-   "employeur": "MNHN",
-   "lieu": "Paris (75)",
-   "region": "idf",
-   "contrat": "",
-   "type": "emploi",
-   "date_publication": "2026-11-15",
-   "analyse": {
-    "score": 8,
-    "niveau": "hors",
-    "mode": "mots-cles",
-    "resume": "Offre éloignée de ton profil d'après les mots-clés : pas d'analyse détaillée. Ouvre l'offre d'origine si le titre t'intrigue.",
-    "missions": [],
-    "prerequis": [],
-    "competences": [],
-    "atouts": [],
-    "manques": [],
-    "bloquants": [],
-    "conseil": "",
-    "salaire_min": null,
-    "salaire_max": null,
-    "duree_mois": null,
-    "date_limite": "2026-12-10",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-11-15",
-   "extrait": "",
-   "verifiee_le": "2026-12-14",
-   "disponibilite": "disponible"
-  },
-  {
    "id": "csp-2026-2481727",
    "source": "MNHN",
    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/editeur-de-periodiques-scientifiques-fh-reference-2026-2481727/",
@@ -13216,16 +15006,16 @@
    "disponibilite": "disponible"
   },
   {
-   "id": "csp-2026-2466759",
+   "id": "csp-2026-2496877",
    "source": "MNHN",
-   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/gestionnaire-financier-recette-hf-reference-2026-2466759/",
-   "titre": "Gestionnaire financier recette",
+   "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/jardinier---jardins-ethnobotaniques-fh-reference-2026-2496877/",
+   "titre": "Jardinier - jardins ethnobotaniques",
    "employeur": "MNHN",
    "lieu": "Paris (75)",
    "region": "idf",
    "contrat": "",
    "type": "emploi",
-   "date_publication": "2026-11-15",
+   "date_publication": "2026-12-14",
    "analyse": {
     "score": 8,
     "niveau": "hors",
@@ -13241,12 +15031,14 @@
     "salaire_min": null,
     "salaire_max": null,
     "duree_mois": null,
-    "date_limite": "2026-12-10",
+    "date_limite": "2027-01-10",
     "contact": null,
     "lien_these": false
    },
-   "vu_le": "2026-11-15",
+   "vu_le": "2026-12-14",
    "extrait": "",
+   "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1688&id_origin=0",
+   "employeur_verifie": "non_verifiable",
    "verifiee_le": "2026-12-14",
    "disponibilite": "disponible"
   },
