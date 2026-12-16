@@ -1,10 +1,2 @@
-10:01:03   plus en ligne : Ingénieur de recherche pour l'analyse, le traitement et l’interprétati (https://emploi.cnrs.fr/Offres/CDD/UMR7041-CATLAR-001/Default.aspx)
-10:05:49   plus en ligne : Ingénieur d'étude  en biologie cellulaire et moléculaire (https://emploi.cnrs.fr/Offres/CDD/UMR9002-CELVER-008/Default.aspx)
-10:07:33   plus en ligne : IE en microbiologie et génétique (https://emploi.cnrs.fr/Offres/CDD/UMR5100-OLAREN-008/Default.aspx)
-10:07:43   plus en ligne : Ingénieur d'études en en biologie cellulaire (https://emploi.cnrs.fr/Offres/CDD/UMR7258-EDDPAS-018/Default.aspx)
-10:09:07 Recoupement : 243 pages revérifiées (4 plus en ligne), 0 recherches sur le web
-10:09:07   retirée : Ingénieur de recherche pour l'analyse, le traitement et l’interprétati (https://emploi.cnrs.fr/Offres/CDD/UMR7041-CATLAR-001/Default.aspx)
-10:09:07   retirée : Ingénieur d'étude  en biologie cellulaire et moléculaire (https://emploi.cnrs.fr/Offres/CDD/UMR9002-CELVER-008/Default.aspx)
-10:09:07   retirée : IE en microbiologie et génétique (https://emploi.cnrs.fr/Offres/CDD/UMR5100-OLAREN-008/Default.aspx)
-10:09:07   retirée : Ingénieur d'études en en biologie cellulaire (https://emploi.cnrs.fr/Offres/CDD/UMR7258-EDDPAS-018/Default.aspx)
-10:09:07 Revérification : 4 offres retirées du site, 239 restantes
+06:04:22 Recoupement : 239 pages revérifiées (0 plus en ligne), 0 recherches sur le web
+06:04:23 Revérification : 0 offres retirées du site, 239 restantes
