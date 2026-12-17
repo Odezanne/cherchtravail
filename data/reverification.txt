@@ -1,2 +1,14 @@
-20:58:50 Recoupement : 0 pages revérifiées (0 plus en ligne), 0 recherches sur le web
-20:58:50 Revérification : 0 offres retirées du site, 239 restantes
+17:52:49   plus en ligne : Ingénieur d'études  Biologiste en traitement de données (Utilisation d (https://emploi.cnrs.fr/Offres/CDD/UMR5558-NATARB-119/Default.aspx)
+17:57:14   plus en ligne : Chargé de communication et médiation scientifique (https://emploi.cnrs.fr/Offres/CDD/UMR8520-NORBEN-023/Default.aspx)
+17:57:31   plus en ligne : Ingénieur d’études en simulation moléculaire et calcul scientifique (https://emploi.cnrs.fr/Offres/CDD/UMR8023-ANTSAI-005/Default.aspx)
+18:01:36   plus en ligne : Assistant Ingénieur en biologie cellulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5095-KILAUD-081/Default.aspx)
+18:02:51   plus en ligne : Ingénieur·e de recherche en imagerie computationnelle et modélisation  (https://emploi.cnrs.fr/Offres/CDD/UMR5070-ELZBAS-019/Default.aspx)
+18:03:02   plus en ligne : Post-doctorat — Modélisation et traitement du signal pour la stimulati (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-270/Default.aspx)
+18:04:06 Recoupement : 239 pages revérifiées (6 plus en ligne), 0 recherches sur le web
+18:04:06   retirée : Ingénieur d'études  Biologiste en traitement de données (Utilisation d (https://emploi.cnrs.fr/Offres/CDD/UMR5558-NATARB-119/Default.aspx)
+18:04:06   retirée : Chargé de communication et médiation scientifique (https://emploi.cnrs.fr/Offres/CDD/UMR8520-NORBEN-023/Default.aspx)
+18:04:06   retirée : Ingénieur d’études en simulation moléculaire et calcul scientifique (https://emploi.cnrs.fr/Offres/CDD/UMR8023-ANTSAI-005/Default.aspx)
+18:04:06   retirée : Assistant Ingénieur en biologie cellulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5095-KILAUD-081/Default.aspx)
+18:04:06   retirée : Ingénieur·e de recherche en imagerie computationnelle et modélisation  (https://emploi.cnrs.fr/Offres/CDD/UMR5070-ELZBAS-019/Default.aspx)
+18:04:06   retirée : Post-doctorat — Modélisation et traitement du signal pour la stimulati (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-270/Default.aspx)
+18:04:06 Revérification : 6 offres retirées du site, 233 restantes
