@@ -1,25 +1,31 @@
-08:14:34 Données privées lues : 1 offres suivies ou écartées
-08:14:34 Profil personnalisé du site appliqué
-08:14:35 CV de référence lu : CV Eliott Mestrallet.pdf (4677 caractères)
-08:14:35 Secrets présents : OPENROUTER_API_KEY=oui, GEMINI_API_KEY=oui, GMAIL_ADRESSE=oui, GMAIL_MOT_DE_PASSE_APPLI=oui, NTFY_SUJET=oui, FT_CLIENT_ID=non
-08:14:38 CNRS : 373 offres dans le flux
-08:15:40 Choisir le service public : 335 offres (0 du MNHN)
-08:15:40 Enseignement (rectorats d'Île-de-France) : 6 offres de professeur contractuel
-08:16:36 Choisir le service public : 245 offres (27 du MNHN)
-08:17:03 INRAE : 143 offres récentes dans le plan du site, 20 nouvelles lues, 20 gardées
-08:17:27 ABG : 0 offres de thèse
-08:17:28 Jooble : 38 offres
-08:17:28 Lecture Gmail impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
-08:17:28 Alertes mail : 0 offres extraites
-08:17:29 Ménage des mails impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
-08:17:29 682 offres collectées, 236 nouvelles, 60 retenues pour l'analyse (dont 10 anciennes à réanalyser), 25 gardées sans IA
-08:17:43 Retirée chez l'employeur : Ingénieur d'étude en Biologie cellulaire (https://inserm.softy.pro/offre/202814?idt=164)
-08:18:04 Retirée chez l'employeur : Data manager recherche clinique (3 ans d'expérience minimum) (https://chu-angers.mstaff.co/offer/73483?referer=pep)
-08:18:56 2 offres déjà retirées par l'employeur, écartées : Ingénieur d'étude en Biologie cellulaire | Data manager recherche clinique (3 ans d'expérienc
-08:22:10 IA gemini-flash-latest : The read operation timed out
-08:41:30 IA gemini-flash-latest : HTTP 429 [{   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d
-08:42:16 Appels IA : 27, offres analysées par IA : 58 / 58
-08:43:51 Recoupement : 52 pages revérifiées (0 plus en ligne), 1 recherches sur le web
-08:43:51 Site mis à jour : 243 offres (40 hors profil écartées)
-08:43:51 Envoi e-mail impossible : Connection unexpectedly closed
-08:43:51 Notification envoyée
+08:31:43 Données privées lues : 1 offres suivies ou écartées
+08:31:43 Profil personnalisé du site appliqué
+08:31:44 CV de référence lu : CV Eliott Mestrallet.pdf (4677 caractères)
+08:31:44 Secrets présents : OPENROUTER_API_KEY=oui, GEMINI_API_KEY=oui, GMAIL_ADRESSE=oui, GMAIL_MOT_DE_PASSE_APPLI=oui, NTFY_SUJET=oui, FT_CLIENT_ID=non
+08:31:48 CNRS : 403 offres dans le flux
+08:32:59 Choisir le service public : 338 offres (0 du MNHN)
+08:32:59 Enseignement (rectorats d'Île-de-France) : 8 offres de professeur contractuel
+08:33:58 Choisir le service public : 247 offres (30 du MNHN)
+08:34:43 INRAE : 140 offres récentes dans le plan du site, 40 nouvelles lues, 40 gardées
+08:35:10 ABG : 0 offres de thèse
+08:35:12 Jooble : 42 offres
+08:35:12 Lecture Gmail impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+08:35:12 Alertes mail : 0 offres extraites
+08:35:13 Ménage des mails impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+08:35:13 740 offres collectées, 295 nouvelles, 60 retenues pour l'analyse (dont 0 anciennes à réanalyser), 57 gardées sans IA
+08:35:21 Retirée chez l'employeur : Ingénieur d'étude en Biologie cellulaire (https://inserm.softy.pro/offre/202814?idt=164)
+08:35:44 Retirée chez l'employeur : Assistant-Ingénieur en expérimentation animale et immunologi (https://inserm.softy.pro/offre/205628?idt=164)
+08:35:47 Retirée chez l'employeur : Data manager recherche clinique (3 ans d'expérience minimum) (https://chu-angers.mstaff.co/offer/73483?referer=pep)
+08:36:07 3 offres déjà retirées par l'employeur, écartées : Ingénieur d'étude en Biologie cellulaire | Assistant-Ingénieur en expérimentation animale et  | Data manager recherche clinique (3 ans d'expérienc
+08:37:04 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+08:44:14 IA gemini-flash-latest : The read operation timed out
+08:44:27 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+08:46:31 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+08:46:50 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+08:58:05 IA gemini-flash-latest : HTTP 429 [{   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d
+08:58:55 Appels IA : 33, offres analysées par IA : 57 / 57
+09:06:54   plus en ligne : Chercheur en reconstitutions glaciaires en Antarctique de l’Est à l’ai (https://emploi.cnrs.fr/Offres/CDD/UMR7330-CELPIN-023/Default.aspx)
+09:07:34 Recoupement : 220 pages revérifiées (1 plus en ligne), 0 recherches sur le web
+09:07:34 Site mis à jour : 263 offres (54 hors profil écartées)
+09:07:34 Envoi e-mail impossible : Connection unexpectedly closed
+09:07:34 Notification envoyée
