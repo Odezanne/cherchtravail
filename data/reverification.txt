@@ -1,2 +1,4 @@
-16:59:49 Recoupement : 98 pages revérifiées (0 plus en ligne), 0 recherches sur le web
-16:59:49 Revérification : 0 offres retirées du site, 263 restantes
+17:23:01   plus en ligne : Ingénieur de recherche en biologie cellulaire et tissulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5305-PATROU-013/Default.aspx)
+17:25:31 Recoupement : 263 pages revérifiées (1 plus en ligne), 0 recherches sur le web
+17:25:31   retirée : Ingénieur de recherche en biologie cellulaire et tissulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5305-PATROU-013/Default.aspx)
+17:25:31 Revérification : 1 offres retirées du site, 262 restantes
