@@ -1,4 +1,7 @@
-17:23:01   plus en ligne : Ingénieur de recherche en biologie cellulaire et tissulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5305-PATROU-013/Default.aspx)
-17:25:31 Recoupement : 263 pages revérifiées (1 plus en ligne), 0 recherches sur le web
-17:25:31   retirée : Ingénieur de recherche en biologie cellulaire et tissulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5305-PATROU-013/Default.aspx)
-17:25:31 Revérification : 1 offres retirées du site, 262 restantes
+21:05:13   plus en ligne : Ingénieur biologie computationnelle  analyse de données omiques (https://emploi.cnrs.fr/Offres/CDD/UMR7275-PASBAR-020/Default.aspx)
+21:05:17 Retirée chez l'employeur : Ingénieur biologie computationnelle H/F analyse de données o (https://emploi.cnrs.fr/Offres/CDD/UMR7275-PASBAR-020/Default.aspx)
+21:05:17   plus en ligne : Ingénieur biologie computationnelle H/F analyse de données omiques (https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-biologie-computationnelle-hf-analyse-de-donnees-omiques-reference-UMR7275-PASBAR-020/)
+21:11:33 Recoupement : 262 pages revérifiées (2 plus en ligne), 0 recherches sur le web
+21:11:33   retirée : Ingénieur biologie computationnelle  analyse de données omiques (https://emploi.cnrs.fr/Offres/CDD/UMR7275-PASBAR-020/Default.aspx)
+21:11:33   retirée : Ingénieur biologie computationnelle H/F analyse de données omiques (https://emploi.cnrs.fr/Offres/CDD/UMR7275-PASBAR-020/Default.aspx)
+21:11:33 Revérification : 2 offres retirées du site, 260 restantes
