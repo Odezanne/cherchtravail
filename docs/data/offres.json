@@ -1,75 +1,6 @@
 {
- "maj": "2026-12-22T20:22+01:00",
+ "maj": "2026-12-23T20:08+01:00",
  "offres": [
-  {
-   "id": "cnrs-UMR7179-YAMSEK-001",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR7179-YAMSEK-001/Default.aspx",
-   "titre": "Doctorant.e  morphologie fonctionnelle et évolution",
-   "employeur": "CNRS",
-   "lieu": "Paris 05",
-   "region": "idf",
-   "contrat": "CDD Doctorant",
-   "type": "these",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 85,
-    "niveau": "coeur",
-    "mode": "ia",
-    "resume": "Ce poste de doctorat en morphologie fonctionnelle et évolution au Muséum National d'Histoire Naturelle (UMR MECADEV, Paris) correspond parfaitement au projet professionnel du candidat, qui vise une thèse en écologie évolutive et comportementale en Île-de-France. L'offre offre un cadre académique prestigieux mais nécessite l'obtention d'un contrat doctoral, bien que le profil académique du candidat (Master AgroParisTech, publication) soit très bien aligné.",
-    "missions": [
-     "Étudier les mécanismes de l'évolution morphologique et fonctionnelle de systèmes complexes",
-     "Analyser les liens entre forme, fonction et contraintes mécaniques écologiques chez les serpents",
-     "Manipuler et analyser des spécimens de collection en fluide",
-     "Valoriser les résultats de recherche sous forme de publications scientifiques"
-    ],
-    "prerequis": [
-     "Doctorat"
-    ],
-    "competences": [
-     {
-      "nom": "Biologie",
-      "ok": true
-     },
-     {
-      "nom": "Écologie",
-      "ok": true
-     },
-     {
-      "nom": "Doctorat",
-      "ok": false
-     }
-    ],
-    "atouts": [
-     "Master en biologie intégrative (AgroParisTech / Paris-Saclay)",
-     "Expérience de recherche en écologie/comportement et publication dans Scientific Reports",
-     "Localisation en Île-de-France (Paris 05)"
-    ],
-    "manques": [
-     "Diplôme de doctorat non possédé (candidature pour le débuter)"
-    ],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Doctorat exigé"
-     }
-    ],
-    "conseil": "Le prérequis 'Doctorat' est en réalité le diplôme visé par le contrat de thèse lui-même. Le candidat doit impérativement postuler, en mettant en avant son Master obtenu avec mention, son stage à Cambridge et sa publication récente dans Scientific Reports.",
-    "salaire_min": 2300,
-    "salaire_max": null,
-    "duree_mois": 36,
-    "date_limite": "2026-12-22",
-    "contact": null,
-    "lien_these": true
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
   {
    "id": "csp-2026-2498034",
    "source": "MNHN",
@@ -83,7 +14,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1697&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 78,
@@ -203,7 +134,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "...systèmes d’allocation des greffons. Le pôle est composé de quatre biostatisticien( ne)s et d’un(e) médecin épidémiologiste, responsable du pôle....",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable",
    "recoupement": {
     "sites": [
@@ -233,7 +164,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://emploi.u-paris.fr/gerer-les-offres?simplesearch=17868&refresh=1#bottomSearch",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 75,
@@ -306,7 +237,7 @@
    "date_publication": "2026-12-04",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1693&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 75,
@@ -418,7 +349,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur-e chargé de l’étude de la génétique des populations pour la conservation\n\n 33610 CESTAS GAZINET \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -494,7 +425,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e d'étude en statistique – Optimisation des stratégies de surveillance en santé végétale\n\n 84000 \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service e",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -568,7 +499,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Thèse sur les effets de la sylviculture, les sécheresses et les ongulés sur la durabilité de la forêt\n\n 38402 Saint Martin d' Hères \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités d",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -587,7 +518,7 @@
    "date_publication": "2026-12-04",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1694&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 68,
@@ -727,7 +658,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur d’étude en Agroécologie, entomologie, écologie moléculaire (H/F)\n\n Nouveau\r\n\n Institut de recherche sur la biologie de l'insecte\r\n\nTOURS • Indre-et-Loire\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 24 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -800,7 +731,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur·e en écologie aquatique – isotopes stables et analyse de données écologiques \n\n 33610 CESTAS GAZINET \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de servi",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -817,7 +748,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 65,
@@ -945,7 +876,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chargé-e d'études et de projets statistiques\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "sites": [],
@@ -1006,7 +937,7 @@
    },
    "vu_le": "2026-12-08",
    "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -1023,7 +954,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 65,
@@ -1156,7 +1087,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e d’étude en écologie des arthropodes (H/F)\n\n Nouveau\r\n\n Station d'Ecologie Théorique et Expérimentale\r\n\nMOULIS • Ariège\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 8 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nStation d'Ecologie Théorique e",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -1172,7 +1103,7 @@
    "date_publication": "2026-12-19",
    "lien_employeur": "http://jobs.inrae.fr/ot-31227",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 65,
@@ -1248,7 +1179,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 62,
@@ -1376,7 +1307,7 @@
    "extrait": "Chargé de mission Biodiversité - SYNDICAT MIXTE GESTION PARC NATUREL REGIONAL DU PILAT\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indi",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o042261203001473-charge-mission-biodiversite?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "sites": [
@@ -1404,7 +1335,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-08",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 60,
@@ -1467,7 +1398,7 @@
    "date_publication": "2026-12-07",
    "lien_employeur": "http://jobs.inrae.fr/ot-30644",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 60,
@@ -1584,7 +1515,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Responsable de médiation scientifique et coordinateur du projet Écouter-Parler, le Laboratoire mobile des langues (H/F)\n\n Nouveau\r\n\n Unité d'appui et de recherche de Condorcet\r\n\nAUBERVILLIERS • Seine-Saint-Denis\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 11 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse ha",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -1651,7 +1582,7 @@
    "extrait": "Chargé de la biodiversité (F/H) - CTE COMM VALLEE DE L'HERAULT\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaire",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o034261130002080-charge-biodiversite-h?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "sites": [
@@ -1734,7 +1665,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chercheur en sciences des données et écologie computationnelle F/H\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD d'1 an\n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchett",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "sites": [
@@ -1759,7 +1690,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-22",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 55,
@@ -1903,7 +1834,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur de recherche en éléctrophysiologie et comportement (H/F)\n\n Nouveau\r\n\n Plasticité du cerveau\r\n\nPARIS 05 • Paris\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 5 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'u",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -1955,7 +1886,7 @@
    },
    "vu_le": "2026-11-16",
    "extrait": "La CPAM des Yvelines recrute 1 Chargé d'études statistiques et Data Analyst - Mission Nationale Aller Vers Prévention(H/F) en CDI qui sera affecté(e...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -1969,7 +1900,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 50,
@@ -2028,7 +1959,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://emploi.u-paris.fr/chercher-une-offre?posteReference=BAG0002972-17860",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 50,
@@ -2090,7 +2021,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 50,
@@ -2147,7 +2078,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-08",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 50,
@@ -2204,7 +2135,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 50,
@@ -2259,7 +2190,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://inserm.softy.pro/offre/196140?idt=164",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 50,
@@ -2363,7 +2294,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur-e en études d'environnements géo-naturels et anthropisés\n\n 74200 THONON LES BAINS \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentale",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -2383,7 +2314,7 @@
    "categorie": "enseignement",
    "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DyXRR",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 50,
@@ -2483,7 +2414,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "chargé(e) de projet en écologie des eaux continentales et littorales - OFFICE DE L'EAU DE LA REUNION\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourch",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -2555,7 +2486,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur-e Deep Learning – Modélisation prédictive de la parenté génétique à partir de spectres proche infrarouge (NIRS)\n\n 45160 ARDON \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unit",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -2574,7 +2505,7 @@
    "date_publication": "2026-11-07",
    "lien_employeur": "https://recrutement.aphp.fr/jobs/job-redirect?extId=2026-24796&source=exchange&action=jobapplication",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -2647,7 +2578,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://recrutement.aphp.fr/jobs/job-redirect?extId=2026-25121&source=exchange&action=jobapplication",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -2743,7 +2674,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "Description de la mission Description du poste : Au sein du pôle Statistiques composé de 5 experts métiers, nous recherchons un Chargé d’études ...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -2759,7 +2690,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1696&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -2834,7 +2765,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://emploi.u-paris.fr/chercher-une-offre?posteReference=BAG0001073-17868",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -2890,7 +2821,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-04",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -2981,7 +2912,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chargé-e de mission biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée \n- \n Ca",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -2995,7 +2926,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-04",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -3068,7 +2999,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -3134,7 +3065,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://chu-rouen-recrute.talent-soft.com/offre-de-emploi/emploi-data-manager-comite-de-coordination-regionale-en-sante-sexuelle-coress-de-normandie-_11091.aspx",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -3249,7 +3180,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3311,7 +3242,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur biologiste en analyse de données H/F\n\n Nouveau\r\n\n Laboratoire des sciences de l'environnement marin\r\n\nPLOUZANE • Finistère\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nLaboratoire des sciences de l'",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3371,7 +3302,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3440,7 +3371,7 @@
    },
    "vu_le": "2026-11-16",
    "extrait": "Ingénieur d’Etude en Parasitologie – Entomologie médicale et vétérinaire\n\n 31300 \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implanté",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3498,7 +3429,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d’Etudes \"Interface recherche - décision sanitaire\" (H/F)\n\n Nouveau\r\n\n Observatoire des Sciences de l'Univers - REUNION\r\n\nST DENIS • Réunion\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 22 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nObservato",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3554,7 +3485,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "...et théoriciens, des biologistes et des biochimistes.... ...modèle C. elegans. L' ingénieur( e) aidera à... ...tant que d'ingénieur d' étude ou de recherche, soit...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -3568,7 +3499,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-14",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -3698,7 +3629,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e de recherche sur l’épigénétique spermatique\n\n 37380 NOUZILLY \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3757,7 +3688,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Ingénieur-e d’étude et d'essais\n\n 03150 Montoldre \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur toute la",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3813,7 +3744,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e pour le développement d’une plateforme d’exploration des données du projet Le French Gut \n\n 78350 Jouy-en-Josas \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recher",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -3890,7 +3821,7 @@
    "extrait": "Ingénieur.e d'études en expérimentation animale\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\nCDD de 2 ans\n- \n Expérience souhaitée\n Débutant \n- \n Rémunération\n Fourchette indicative pour les contractuels\nA partir de 2445,87 euros brut\n € brut/an \n Fourc",
    "lien_employeur": "https://inserm.softy.pro/offers/227053",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "recoupement": {
     "url_employeur": "https://inserm.softy.pro/offers/227053",
     "statut": "employeur"
@@ -3956,7 +3887,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Post-doc en écologie chimique des interactions plantes-insectes (H/F)\n\n Nouveau\r\n\n Centre d'écologie fonctionnelle et évolutive\r\n\nMONTPELLIER • Hérault\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handica",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -4034,7 +3965,7 @@
    "extrait": "Technicien biodiversité (H/F) - LE HAVRE\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée",
    "lien_employeur": "https://www.sweeeft.app/offers/ville-du-havre/45543/apply?platformId=emploi-territorial",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -4091,7 +4022,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Thèse FROMARKER : Identification et détection de biomarqueurs associés aux fonctionnalités des communautés microbiennes impliquées dans la production de fromage\n\n 39800 POLIGNY \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de t",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -4110,7 +4041,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://recrutement.aphp.fr/jobs/job-redirect?extId=2026-25105&source=exchange&action=jobapplication",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 45,
@@ -4225,7 +4156,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d’étude en production et analyse de données climatiques\n\n 38402 St Martin d'Hères \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentale",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -4295,7 +4226,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur-e en Analyses statistiques des circulations\n\n 2100 Dijon \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 cen",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -4349,7 +4280,7 @@
    "extrait": "CHARGÉ·E DE MISSION BIODIVERSITÉ MÉTROPOLITAINE (PLAN CANOPÉE) - Rennes Métropole\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicativ",
    "lien_employeur": "https://recrutement.rennesmetropole.fr/5074/61/charge-e-de-mission-biodiversite-metropolitaine-plan-canopee",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "recoupement": {
     "url_employeur": "https://recrutement.rennesmetropole.fr/5074/61/charge-e-de-mission-biodiversite-metropolitaine-plan-canopee",
     "statut": "employeur"
@@ -4369,7 +4300,7 @@
    "date_publication": "2026-12-08",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o971261203001772-charge-e-mission-territoire-engage-pour-nature-biodiversite?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 40,
@@ -4471,7 +4402,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Chargé(e) de projets Citoyenneté, Inclusion, Ecologie & Parentalité - MAIRIE DE PONT SAINT MARTIN\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Confirmé \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchett",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -4485,7 +4416,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-22",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 40,
@@ -4599,7 +4530,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "...Date : 30/11/2026 Poste à pourvoir Chef de projet biostatisticien (h/f) à la MiMED Emploi Conduite de projet – Evaluations...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -4613,7 +4544,7 @@
    "contrat": "Contrat de projet",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 40,
@@ -4731,7 +4662,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -4748,7 +4679,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 40,
@@ -4805,7 +4736,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-14",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 40,
@@ -4936,7 +4867,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur de Recherche en modélisation climat-éco-épidémiologique et prévision probabiliste du risque vectoriel (H/F)\n\n Nouveau\r\n\n Observatoire des Sciences de l'Univers - REUNION\r\n\nST DENIS • Réunion\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 24 mois\r\n\n- \r\n Doctorat\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -4984,7 +4915,7 @@
    },
    "vu_le": "2026-11-07",
    "extrait": "...dédié à la recherche biologique, médicale et en... ...15 000 chercheurs, ingénieurs, techniciens et personnels... ...Contribution aux études de pharmacocinétique...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -5040,7 +4971,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e de recherche en microbiologie \n\n 15000 Aurillac \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres su",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -5102,7 +5033,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Ingénieur-e méthodes et essais en robotique agricole\n\n 03150 Montoldre \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -5160,7 +5091,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Ingénieur.e de recherche – intégration d’outils de modélisation sur l’eau et de traitement des données sur l’eau dans des VRE (Virtual Resarch Environment)\n\n 69100 Villeurbanne \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de t",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -5216,7 +5147,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Recherche un·e Agronome spécialisé·e dans le numérique\n\n 34060 \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -5282,7 +5213,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Responsable gestionnaire d’espaces paysagers et référent biodiversité (F/H)\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -5298,7 +5229,7 @@
    "date_publication": "2026-12-19",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1704&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -5414,7 +5345,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Adjoint·e au Chef·fe du bureau de la Biodiversité, de la Nature et du Paysage\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative po",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -5478,7 +5409,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Assistant-e ingénieur-e en expérimentation et instrumentation biologiques\n\n 06600 Antibes \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales,",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -5495,7 +5426,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -5555,7 +5486,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o972261117001554-charge-mission-atlas-biodiversite-communale-nord-centre-martinique?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -5635,7 +5566,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://ministereinterieur-career.talent-soft.com/Pages/Offre/DetailOffre.aspx?idOffre=126112&idOrigine=&LCID=1036",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -5726,7 +5657,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "CHARGÉ.E DE MISSION PLAN BIODIVERSITÉ\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée \n-",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -5740,7 +5671,7 @@
    "contrat": "CDD / Titulaire",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -5790,7 +5721,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -5875,7 +5806,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chargé(e) d'études Pêche, Natura 2000 et Biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n N",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -5924,7 +5855,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chargé(e) de mission coordination et accompagnement - eau et biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\nselon profil\n € brut/an \n Fourchette indicativ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -5938,7 +5869,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-19",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -6043,7 +5974,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "...développement précoce à très haut niveau de complexité), en tant que Biostatisticien Early Phase Senior (H/F) pour : Réaliser les calculs et...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -6057,7 +5988,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -6167,7 +6098,7 @@
    },
    "vu_le": "2026-11-07",
    "extrait": "Au sein de la Direction Déléguée au Réseau et aux Opérations (DDRO), la Direction du Contrôle et des Activités Médicalisées (DIRCAM) pilote les activités...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -6181,7 +6112,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -6288,7 +6219,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d’études en partenariat, valorisation de la recherche (H/F)\n\n Nouveau\r\n\n CNRS Sciences humaines & sociales\r\n\nPARIS 16 • Paris\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nCNRS Sciences humaines & ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -6362,7 +6293,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d’études en traitement et analyse de données spatiales pour la caractérisation de la végétation urbaine\n\n Nouveau\r\n\n Littoral, environnement, télédétection, géomatique\r\n\nRENNES • Ille-et-Vilaine\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapé",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -6422,7 +6353,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Ingénieur-e de recherche en modélisation robotique\n\n 63170 Aubière \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 cen",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -6493,7 +6424,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Ingénieur-e d’étude en microbiologie et écologie microbienne\n\n 35000 Rennes \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées da",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -6512,7 +6443,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D0800008-58392",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -6571,7 +6502,7 @@
    "date_publication": "2026-12-19",
    "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D7800008-58376",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -6653,7 +6584,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-19",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 35,
@@ -6769,7 +6700,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Technicien-ne en expérimentation maraîchère en conditions de production\n\n 84 000 AVIGNON \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -6831,7 +6762,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -6896,7 +6827,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Assistant-e ingénieur-e en expérimentation scientifique\n\n 78350 Jouy-en-Josas \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -6915,7 +6846,7 @@
    "date_publication": "2026-12-04",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1691&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 30,
@@ -7078,7 +7009,7 @@
    "extrait": "Chargé(e) de mission biodiversité - COMMUNAUTE DE COMMUNES DE PUISAYE-FORTERRE\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non rense",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o089261201000622-charge-e-mission-biodiversite?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -7146,7 +7077,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Chargé-e de projet gestion des migrateurs amphihalins dans leur environnement\n\n 35000 Rennes \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimental",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -7165,7 +7096,7 @@
    "date_publication": "2026-12-19",
    "lien_employeur": "https://ministereinterieur-career.talent-soft.com/Pages/Offre/DetailOffre.aspx?idOffre=129865&idOrigine=&LCID=1036",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 30,
@@ -7228,7 +7159,7 @@
    "contrat": "CDD / Titulaire",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 30,
@@ -7303,7 +7234,7 @@
    "date_publication": "2026-12-04",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o078261124001522-ecologue-faune-flore-charge-mission-biodiversite-zone-humide-h?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 30,
@@ -7387,7 +7318,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-272/Default.aspx",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 30,
@@ -7470,7 +7401,7 @@
    "date_publication": "2026-12-19",
    "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR6539-ANNPOD-096/Default.aspx",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 30,
@@ -7527,83 +7458,6 @@
    }
   },
   {
-   "id": "cnrs-UMR5239-PASBER-004",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5239-PASBER-004/Default.aspx",
-   "titre": "Ingénieur d'étude biologie des chromosomes",
-   "employeur": "CNRS",
-   "lieu": "Lyon 07",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-01",
-   "recoupement": {
-    "sites": [
-     {
-      "nom": "Choisir le service public",
-      "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieur-d-etude-biologie-des-chromosomes-hf-reference-UMR5239-PASBER-004/"
-     }
-    ],
-    "statut": "employeur"
-   },
-   "analyse": {
-    "score": 30,
-    "niveau": "eloigne",
-    "mode": "ia",
-    "resume": "Poste d'ingénieur d'études en biologie des chromosomes à Lyon pour une durée de 4 mois. L'offre exige de la biologie moléculaire de paillasse sur levవు (culture cellulaire, génétique moléculaire, séquençage), ce qui ne correspond pas aux aspirations du candidat (écologie, éthologie, biostatistiques, refus de la paillasse).",
-    "missions": [
-     "Culture de cellules de levure S. pombe et synchronisation",
-     "Réalisation d'expériences de Hi-C et ChIP-seq",
-     "Analyse bio-informatique des données de séquençage",
-     "Construction de souches de levure par génétique moléculaire"
-    ],
-    "prerequis": [
-     "Compétences en génomique (Hi-C, ChIP-seq)",
-     "Compétence en bio-informatique",
-     "Compétences en culture de cellules de levure"
-    ],
-    "competences": [
-     {
-      "nom": "bio-informatique",
-      "ok": false
-     },
-     {
-      "nom": "génomique",
-      "ok": false
-     },
-     {
-      "nom": "biologie moléculaire",
-      "ok": false
-     }
-    ],
-    "atouts": [
-     "Formation générale en biologie (Master)"
-    ],
-    "manques": [
-     "Compétences en bio-informatique et pipelines de séquençage",
-     "Expérience en génomique (Hi-C / ChIP-seq)",
-     "Culture de levures"
-    ],
-    "bloquants": [
-     {
-      "type": "experience",
-      "texte": "Compétence en bio-informatique et génomique autonome exigée"
-     }
-    ],
-    "conseil": "Le poste relève de la biologie moléculaire pure et de la bio-informatique génomique, ce qui est explicitement exclu par le candidat (pas de travail de labo/paillasse).",
-    "salaire_min": 2521,
-    "salaire_max": null,
-    "duree_mois": 4,
-    "date_limite": "2026-12-22",
-    "contact": "Pascal Bernard",
-    "lien_these": true
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Ingénieur d'étude biologie des chromosomes (H/F)\n\n Laboratoire de Biologie et Modélisation de la Cellule\r\n\nLYON 07 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 4 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nLaboratoire de Biologie et Modélisatio",
-   "verifiee_le": "2026-12-22",
-   "disponibilite": "disponible"
-  },
-  {
    "id": "cnrs-UMR8190-CATCLE-008",
    "source": "CNRS",
    "url": "https://emploi.cnrs.fr/Offres/CDD/UMR8190-CATCLE-008/Default.aspx",
@@ -7657,7 +7511,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d'études en calcul scientifique et traitement de données satellitaires – H/F\n\n Nouveau\r\n\n Laboratoire \"Atmosphères et Observations Spatiales\"\r\n\nPARIS 05 • Paris\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -7743,7 +7597,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur de recherche en économie appliquée (H/F)\n\n Nouveau\r\n\n Centre d'économie de la Sorbonne\r\n\nPARIS 13 • Paris\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nCe",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -7793,7 +7647,7 @@
    },
    "vu_le": "2026-11-15",
    "extrait": "...du département Génétique et biologie du développement (UMR 3215 /... ...progénitrices. Nous recherchons un(e) ingénieur(e) d'études pour participer aux...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -7871,7 +7725,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e de recherche en informatique et intelligence artificielle\n\n 63170 Aubière \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, imp",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -7930,7 +7784,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Le poste La mission : La Croix-Rouge française conduit depuis plusieurs années une transformation profonde pour renforcer l'impact de ses actions...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -7944,7 +7798,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -8045,7 +7899,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Assistant-e ingénieur-e en analyse protéomique — Biochimie et spectrométrie de masse\n\n 91190 Gif-sur-Yvette \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8109,7 +7963,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Bioinformaticien-ne en génomique végétale\n\n 31320 Castanet Tolosan \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 cen",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8128,7 +7982,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://plainecommune.fr/index.php?id=1290&idDiffusion=595733832",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -8192,7 +8046,7 @@
    "date_publication": "2026-12-19",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o013261218000186-charge-projets-biodiversite?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -8257,7 +8111,7 @@
    "date_publication": "2026-12-07",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o051261203000181-charge-chargee-etude-environnement?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -8360,7 +8214,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Poste Vos missions au sein de l'Université Paris Dauphine – PSL Sous la responsabilité directe du Directeur de l'Aide au Pilotage, le/la Chargé(...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -8433,7 +8287,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Chargé-e d'études en économie de l'alimentation\n\n 97170 PETIT-BOURG \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 ce",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8488,7 +8342,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chargé-e de recherche Architectures comparatives pour l'ethnographie\n\n 21079 Dijon Cedex \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8568,7 +8422,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Chargé-e de recherche en informatique et intelligence artificielle\n\n 63122 Saint-Genès-Champanelle \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expéri",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8632,7 +8486,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Chef-fe de projet coordinateur de Living Lab\n\n 34060 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centr",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8693,7 +8547,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chercheur post-doctoral synthèse de données stocks de carbone dans les sols urbains (H/F)\n\n Nouveau\r\n\n Laboratoire de géologie de l'Ecole Normale Supérieure\r\n\nPARIS 05 • Paris\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8771,7 +8625,7 @@
    },
    "vu_le": "2026-12-08",
    "extrait": "Ingénieur (e) de recherche (IR) en chimie des produits naturels\n\n 31320 - CASTANET TOLOSAN \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -8788,7 +8642,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-16",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -8893,108 +8747,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur de Recherche DevOps infrastructure Cloud\n\n 34000 \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur",
-   "verifiee_le": "2026-12-22",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UMR7258-EDDPAS-016",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7258-EDDPAS-016/Default.aspx",
-   "titre": "Ingénieur de recherche  en bio-informatique et bio-statistiques",
-   "employeur": "CNRS",
-   "lieu": "Marseille 09",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 25,
-    "niveau": "eloigne",
-    "mode": "ia",
-    "resume": "Poste d'ingénieur de recherche en bio-informatique/bio-statistiques au CNRS Marseille pour analyser des données multi-omiques en cancérologie pédiatrique. Peu aligné avec le profil (comportement animal, écologie) et le candidat manque de compétences en bio-informatique, omique et Python.",
-    "missions": [
-     "Analyser des données multi-omiques (RNAseq bulk/single-cell, protéomique, métabolomique)",
-     "Intégrer des données de criblage pharmacologique sur modèles cellulaires",
-     "Développer et maintenir des pipelines d'analyse bio-informatique",
-     "Créer une interface d'interrogation des données pharmacologiques et protéomiques",
-     "Participer aux réunions d'équipe et aux labmeetings du programme SouthROCK"
-    ],
-    "prerequis": [
-     "Diplôme BAC+5 (Master ou équivalent)",
-     "Expérience en bio-informatique et bio-statistiques (niveau non précisé)",
-     "Anglais lu/écrit/parlé (offre disponible en anglais)"
-    ],
-    "competences": [
-     {
-      "nom": "Bio-informatique (pipelines, multi-omiques)",
-      "ok": false
-     },
-     {
-      "nom": "Bio-statistiques / analyse de données",
-      "ok": true
-     },
-     {
-      "nom": "Analyse RNAseq (bulk et single-cell)",
-      "ok": false
-     },
-     {
-      "nom": "Protéomique / métabolomique",
-      "ok": false
-     },
-     {
-      "nom": "Développement de pipelines bio-informatiques",
-      "ok": false
-     },
-     {
-      "nom": "Criblage pharmacologique / données pharmacologiques",
-      "ok": false
-     },
-     {
-      "nom": "Anglais scientifique",
-      "ok": true
-     },
-     {
-      "nom": "Travail en équipe / communication",
-      "ok": true
-     },
-     {
-      "nom": "R (modèles mixtes GLMM/LMM)",
-      "ok": true
-     },
-     {
-      "nom": "Python",
-      "ok": false
-     }
-    ],
-    "atouts": [
-     "Solide formation en biostatistiques (R, GLMM/LMM, lme4, glmmTMB, DHARMa)",
-     "Expérience d'analyse de données comportementales complexes (571 observations, modèles mixtes)",
-     "Publication scientifique (Scientific Reports) démontrant rigueur analytique",
-     "Anglais courant (IELTS 8.5), espagnol B1",
-     "Disponibilité immédiate pour CDD 12 mois"
-    ],
-    "manques": [
-     "Aucune compétence en bio-informatique (Python, pipelines, omique)",
-     "Pas d'expérience en analyse RNAseq, single-cell, protéomique, métabolomique",
-     "Pas de background en cancérologie / biologie moléculaire",
-     "Lieu : Marseille (hors Île-de-France souhaitée)",
-     "Domaine éloigné du comportement animal / écologie visé pour la thèse"
-    ],
-    "bloquants": [],
-    "conseil": "Candidature peu recommandée vu l'écart de domaine et de compétences. Si tout de même tenté, mettre en avant l'expertise en modélisation statistique (R) et la capacité à apprendre vite, mais être transparent sur l'absence de bagage bio-informatique.",
-    "salaire_min": 3238,
-    "salaire_max": 3506,
-    "duree_mois": 12,
-    "date_limite": "2026-12-22",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9070,7 +8823,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d’étude en bioinformatique microbienne (H/F)\n\n Nouveau\r\n\n Laboratoire microorganismes : génome et environnement\r\n\nAUBIERE • Puy-de-Dôme\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nLaboratoire mi",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9126,7 +8879,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9197,7 +8950,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e chargé-e de la coordination de la 2e campagne d’échantillonnage du Réseau de mesures de la qualité des sols (RMQS) en Martinique\n\n 97170 PETIT-BOURG \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9263,7 +9016,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Ingénieur-e coordonnateur-ice de projets \n\n 03150 Montoldre \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres su",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9282,7 +9035,7 @@
    "date_publication": "2026-12-04",
    "lien_employeur": "http://jobs.inrae.fr/ot-31124",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -9372,7 +9125,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UAR3444-ANAJAC-002/Default.aspx",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -9514,7 +9267,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Jeune chercheur en modélisation agro climatique et optimisation spatiale des zones viticoles non irriguée H/F)\n\n Climat, Modélisation, Agroécologie\r\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9531,7 +9284,7 @@
    "contrat": "CDD / Titulaire",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -9594,7 +9347,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-22",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 25,
@@ -9712,7 +9465,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Post-doc en écologie évolution du plancton eucaryote\n\n Nouveau\r\n\n Institut de biologie de l'Ecole Normale Supérieure\r\n\nPARIS 05 • Paris\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9788,7 +9541,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Technicien-ne en mesures laboratoire/forêt\n\n 54280 Champenoux \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9828,7 +9581,7 @@
    "extrait": "",
    "lien_employeur": "https://quimper.gestmax.fr/3015/1/charge-chargee-de-mediation-paysages-et-biodiversite?backlink=search%2Flist",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "recoupement": {
     "url_employeur": "https://quimper.gestmax.fr/3015/1/charge-chargee-de-mediation-paysages-et-biodiversite?backlink=search%2Flist",
     "statut": "employeur"
@@ -9867,7 +9620,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -9939,7 +9692,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "CDD Assistant ingénieur en microbiologie (H/F)\n\n Nouveau\r\n\n Centre d'écologie fonctionnelle et évolutive\r\n\nMONTPELLIER • Hérault\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 18 mois\r\n\n- \r\n BAC + 2\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nCentre d'écologie fonctionnelle",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -9956,7 +9709,7 @@
    "contrat": "CDD/CDI (non précisé)",
    "type": "emploi",
    "date_publication": "2026-12-04",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 20,
@@ -10057,7 +9810,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 20,
@@ -10168,7 +9921,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "...Modélisation pour la Biologie du Cancer » (UMR 9187... ...avancée du projet, des études en modélisation... ...organique de prodrogues. - Etude d'activation/...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -10240,7 +9993,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur d’études en biologie cellulaire H/F\n\n Nouveau\r\n\n Pathophysiologie et génétique du neurone et du muscle\r\n\nLYON 08 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10311,7 +10064,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur en techniques biologiques et microscopie - imagerie fonctionnelle du vivant H/F\n\n Nouveau\r\n\n Institut Interdisciplinaire de Neurosciences\r\n\nBORDEAUX • Gironde\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10399,7 +10152,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur-e d'étude en physiologie végétale\n\n 78000 VERSAILLES \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -10476,7 +10229,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur-e en biologie animale H/F\n\n Nouveau\r\n\n SFR Biosciences\r\n\nLYON 07 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 10 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nSFR Biosciences\n\nType de Contrat\n\nIT en contrat CDD\n\nTemps de Travail\n\nComple",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10514,7 +10267,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10557,7 +10310,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10600,7 +10353,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10687,7 +10440,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d’étude biologie cellulaire et ingénierie tissulaire (H/F\n\n Nouveau\r\n\n RESTORE, a geroscience and rejuvenation research center\r\n\nTOULOUSE • Haute-Garonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -10760,7 +10513,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur-e bioinformaticien-ne en génomique et pangénomique végétales\n\n 20230 SAN GIULIANO \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentale",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10831,7 +10584,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur.e de recherche pour concevoir et expérimenter des politiques d’habitabilité dans des territoires vulnérables\n\n 34060 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 u",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -10869,7 +10622,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -10913,7 +10666,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -10950,7 +10703,7 @@
    "extrait": "",
    "lien_employeur": "https://jobaffinity.fr/apply/on18dtvs18iwym6oq1?src=emploi-territorial",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -10966,7 +10719,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://ministereinterieur-career.talent-soft.com/Pages/Offre/DetailOffre.aspx?idOffre=129104&idOrigine=&LCID=1036",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 16,
@@ -11024,7 +10777,7 @@
    "extrait": "",
    "lien_employeur": "https://passerelles.economie.gouv.fr/Pages/Offre/DetailOffre.aspx?idOffre=33362&idOrigine=&LCID=1036",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -11060,7 +10813,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "...Nous recherchons actuellement un(e) ingénieur( e) façade basé(e) à Paris pour... ...façade approuvés lors de la phase d' étude. - Vérifier la conformité des...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -11115,7 +10868,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "\"Doctorant en modélisation de l’interaction plasma-paroi pour la propulsion électrique (H/F)\n\n Nouveau\r\n\n Laboratoire de Physique des Plasmas\r\n\nPALAISEAU • Essonne\n\n- \r\n CDD Doctorant\r\n\n- \r\n\n 36 mois\r\n\n- \r\n BAC+5\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapé",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -11177,7 +10930,7 @@
    "extrait": "Agent de fourrière animale (h/f) - COMMUNE DE BRIVE-LA-GAILLARDE\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les foncti",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o019261203000837-agent-fourriere-animale?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -11238,7 +10991,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "Assistant(e) d’édition\n\n 78026 Versailles \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur toute la France.",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -11255,7 +11008,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-26",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -11313,7 +11066,7 @@
    "date_publication": "2026-12-04",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1682&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -11360,7 +11113,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D8300049-58379",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -11486,7 +11239,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Chargé.e d’expérimentations végétales\n\n 69100 Villeurbanne \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -11552,7 +11305,7 @@
    },
    "vu_le": "2026-11-07",
    "extrait": "...interviendrez sur des projets à forte valeur ajoutée, en tant que Lead Biostatisticien Programmeur pour : Déterminer le calcul d’effectifs, la...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -11613,7 +11366,7 @@
    },
    "vu_le": "2026-11-07",
    "extrait": "...interviendrez sur des projets à forte valeur ajoutée, en tant que Lead Biostatisticien biomarqueurs pour : Rédiger et mettre à jour les plans d'...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -11627,7 +11380,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-19",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -11763,122 +11516,8 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d'études en biologie cellulaire - cancérologie (H/F)\n\n Nouveau\r\n\n Centre de recherche en cancérologie de Lyon\r\n\nLYON 08 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 7 mois\r\n\n- \r\n BAC+3/4\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un c",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
-  },
-  {
-   "id": "cnrs-UMR5203-JULPAN-010",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULPAN-010/Default.aspx",
-   "titre": "Ingénieur de recherche en Biologie",
-   "employeur": "CNRS",
-   "lieu": "Montpellier",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 15,
-    "niveau": "hors",
-    "mode": "ia",
-    "resume": "Poste d'ingénieur de recherche en biologie cellulaire et expérimentation animale sur souris à Montpellier. Ce poste implique un travail de laboratoire inadapté aux aspirations du candidat orienté vers l'écologie et l'éthologie, en plus d'être situé hors de l'Île-de-France.",
-    "missions": [
-     "Réaliser des expériences de biochimie et de biologie cellulaire et moléculaire",
-     "Réaliser des expériences sur le petit animal (souris) selon des protocoles préétablis",
-     "Adapter les protocoles et dispositifs expérimentaux",
-     "Collecter et mettre en forme les informations et résultats",
-     "Analyser les résultats et assurer une veille bibliographique"
-    ],
-    "prerequis": [
-     "BAC+5",
-     "Bonne culture scientifique et en oncologie",
-     "Habilitation pour l'expérimentation animale appréciée"
-    ],
-    "competences": [
-     {
-      "nom": "conception de protocoles",
-      "ok": true
-     }
-    ],
-    "atouts": [
-     "Formation bac+5 en biologie",
-     "Capacité d'analyse et rigueur"
-    ],
-    "manques": [
-     "Biologie moléculaire de paillasse",
-     "Habilitation à l'expérimentation animale",
-     "Expérience en oncologie"
-    ],
-    "bloquants": [
-     {
-      "type": "autre",
-      "texte": "Travail de laboratoire (paillasse et animalerie) exclu par le profil"
-     }
-    ],
-    "conseil": "Poste non recommandé au vu de l'orientation du candidat vers l'écologie comportementale et de son refus du travail de laboratoire de paillasse.",
-    "salaire_min": 3175,
-    "salaire_max": null,
-    "duree_mois": 6,
-    "date_limite": "2026-12-22",
-    "contact": "Julie Pannequin",
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Ingénieur de recherche en Biologie (H/F)\n\n Institut de génomique fonctionnelle\r\n\nMONTPELLIER • Hérault\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+5\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut de génomique fonctionnelle\n\nType de Contrat\n\nIT en ",
-   "verifiee_le": "2026-12-22",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UMR5203-JULBOU-002",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULBOU-002/Default.aspx",
-   "titre": "Ingénieur en biologie structurale des protéines membranaires",
-   "employeur": "CNRS",
-   "lieu": "Montpellier",
-   "region": "france",
-   "contrat": "Ingénieur/Technicien CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 15,
-    "niveau": "hors",
-    "mode": "ia",
-    "resume": "Ce poste d'ingénieur en biologie structurale se concentre sur la purification et la production de protéines membranaires en laboratoire. Cette offre de travail de paillasse ne correspond pas aux aspirations du candidat orienté vers l'écologie, le comportement animal et la biostatistique.",
-    "missions": [
-     "Réaliser des expériences de biologie moléculaire et de clonage",
-     "Assurer l'expression, la production et la purification de protéines membranaires",
-     "Caractériser la qualité et la stabilité des échantillons protéiques",
-     "Préparer des échantillons pour la cryo-microscopie électronique"
-    ],
-    "prerequis": [
-     "Licence ou master en biologie, biochimie, biotechnologies"
-    ],
-    "competences": [],
-    "atouts": [
-     "Formation en biologie (Master PRIAM)"
-    ],
-    "manques": [
-     "Biologie moléculaire de paillasse"
-    ],
-    "bloquants": [],
-    "conseil": "Le candidat souhaite éviter le travail de laboratoire de paillasse. Si vous candidatez malgré tout, mettez en avant votre rigueur expérimentale acquise lors de votre stage à l'INRAE.",
-    "salaire_min": 2522,
-    "salaire_max": null,
-    "duree_mois": 12,
-    "date_limite": "2026-12-22",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Ingénieur en biologie structurale des protéines membranaires (H/F)\n\n Institut de génomique fonctionnelle\r\n\nMONTPELLIER • Hérault\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInstitut de génomique fonctionn",
-   "verifiee_le": "2026-12-22",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
   },
   {
    "id": "csp-2026-2176494",
@@ -11891,7 +11530,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -11990,7 +11629,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur-e de recherche en isotopie et fluxomique\n\n 33140 VILLENAVE D'ORNON \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées d",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12054,7 +11693,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "Ingénieur-e d’étude en chimie hémi-synthétique et fonctionnalisation de produits biosourcés\n\n 34000 MONTPELLIER \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de serv",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12129,7 +11768,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Ingénieur-e en imagerie par résonance magnétique\n\n 35000 Rennes \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centre",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12148,7 +11787,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D6100035-58398",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -12207,7 +11846,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D7200062-58372",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -12266,7 +11905,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6O7600009-58350",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -12369,7 +12008,7 @@
    },
    "vu_le": "2026-12-08",
    "extrait": "Poste IT en contrat CDD (IE) [H/F] sur la caractérisation phénotypique par microscopie\n\n Nouveau\r\n\n Laboratoire d'analyse et d'architecture des systèmes\r\n\nTOULOUSE • Haute-Garonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 6 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12425,7 +12064,7 @@
    "extrait": "Préparateur-trice en biologie\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert uniquement aux contractuels \n- \n Nature du contrat\n Non renseigné \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionna",
    "lien_employeur": "http://jobs.inrae.fr/ot-31162",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "recoupement": {
     "url_employeur": "http://jobs.inrae.fr/ot-31162",
     "statut": "employeur"
@@ -12496,7 +12135,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Préparateur-trice en biologie\n\n 33612 CESTAS PIERROTON \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur tou",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12513,7 +12152,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-07",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -12615,7 +12254,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Soigneur-euse ovins\n\n 63122 Saint-Genès-Champanelle \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur toute ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12690,7 +12329,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Technicien-ne en agronomie – expérimentation à la ferme en productions végétales\n\n Auzeville-Tolosane \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et exp",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12707,7 +12346,7 @@
    "contrat": "Vacation",
    "type": "emploi",
    "date_publication": "2026-12-04",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 15,
@@ -12788,7 +12427,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000Dswdp",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -12824,7 +12463,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -12862,7 +12501,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV000000zkAS",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -12897,7 +12536,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -12938,7 +12577,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.education.gouv.fr/recrutement/offreemploi/a1DIV00000DxBCr",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -12974,7 +12613,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "...expertises spécialisées transverses : études environnementales, géotechniques,... ...serez associé(e) à l’équipe d’ ingénieurs qui travaillent sur les calculs...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -13009,7 +12648,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13048,7 +12687,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "NEXTON recrute un Product Manager / Entra ID Azure H/F, en CDI, à Paris ! Ton futur environnement de travail : Dans le cadre de son programme IAM Entra...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -13110,7 +12749,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Assistant Ingénieur en microbiologie et génétique moléculaire (H/F)\n\n Nouveau\r\n\n Institut de Biologie Intégrative de la Cellule\r\n\nGIF SUR YVETTE • Essonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 13 mois\r\n\n- \r\n BAC + 2\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'unité\n\nInsti",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13168,7 +12807,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Assistant ingénieur en biologie cellulaire et microscopie avancée- Lab manager (H/F)\n\n Nouveau\r\n\n Institut de Génétique Humaine\r\n\nMONTPELLIER • Hérault\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 13 mois\r\n\n- \r\n BAC + 2\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13185,7 +12824,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-11-22",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -13269,7 +12908,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Assistant-e en gestion administrative, financière et RH (F/H)\n\n 91120 PALAISEAU \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantée",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13343,7 +12982,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Assistant-e ingénieur-e en biochimie appliquée à l’analyse des protéines de blé dur\n\n 34000 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et e",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13400,7 +13039,7 @@
    "extrait": "CHARGÉ D'ETUDE ET D'ANALYSE EN GESTION DES RISQUES H/F\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n ",
    "lien_employeur": "https://ministereinterieur-career.talent-soft.com/Pages/Offre/DetailOffre.aspx?idOffre=117725&idOrigine=&LCID=1036",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -13416,7 +13055,7 @@
    "date_publication": "2026-11-26",
    "lien_employeur": "https://recrutement.cigversailles.fr/offers/228868",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -13501,7 +13140,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "À propos de nous Investisseur de long terme au service de l'intérêt général, la Caisse des Dépôts accompagne les transformations économiques et sociales...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -13559,7 +13198,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Chargé-e de recherche en Neurosciences\n\n 33076 BORDEAUX \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur to",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13614,7 +13253,7 @@
    },
    "vu_le": "2026-12-04",
    "extrait": "Chef(fe) du service eau et biodiversité\nVeuillez autoriser le dépôt de cookies pour partager sur Facebook, Twitter et LinkedIn.\n- \n- \n- \n- \n- \n- \n Nature de l’emploi\n Emploi ouvert aux titulaires et aux contractuels \n- \n Expérience souhaitée\n Non renseigné \n- \n Rémunération\n Fourchette indicative pour les contractuels\n Non renseignée \n Fourchette indicative pour les fonctionnaires\n Non renseignée ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -13630,7 +13269,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://www.emploi-territorial.fr/offre/o976261119000286-directeur-trice-environnement-spanc-biodiversite-gemapi?pk_campaign=ep",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -13761,7 +13400,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Doctorants Macroéconomie quantitative et modélisation structurelle H/F\n\n Nouveau\r\n\n Sciences économiques - Sciences Po\r\n\nPARIS 07 • Paris\n\n- \r\n CDD Doctorant\r\n\n- \r\n\n 36 mois\r\n\n- \r\n BAC+5\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13814,7 +13453,7 @@
    },
    "vu_le": "2026-12-07",
    "extrait": "Gestionnaire administratif-ve d’Unité Mixte de Recherche\n\n 34398 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées d",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -13833,7 +13472,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.agriculture.gouv.fr/nos-offres/2026-19-A6D8300050-58378",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -13892,7 +13531,7 @@
    "date_publication": "2026-12-08",
    "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -14002,7 +13641,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur d'étude en algorithmique probabiliste et quantique (H/F)\n\n Nouveau\r\n\n Institut de Recherche en Informatique Fondamentale\r\n\nPARIS 13 • Paris\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 10 mois\r\n\n- \r\n BAC+5\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'of",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -14021,7 +13660,7 @@
    "date_publication": "2026-12-07",
    "lien_employeur": "https://inserm.softy.pro/offre/208663?idt=164",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -14089,7 +13728,7 @@
    "contrat": "CDD",
    "type": "emploi",
    "date_publication": "2026-12-04",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -14220,7 +13859,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur de Recherche en biotechnologie végétale (H/F)\n\n Nouveau\r\n\n Écologie Société Evolution\r\n\nGIF SUR YVETTE • Essonne\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 8 mois\r\n\n- \r\n BAC+5\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'un",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -14239,7 +13878,7 @@
    "date_publication": "2026-12-07",
    "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR9002-YEALIN-005/Default.aspx",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -14353,7 +13992,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "...technologique, activités administratives transverses, etc. Votre profil Ingénieur de recherche en Optimisation et Machine Learning (H/F) Votre...",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "non_verifiable"
   },
   {
@@ -14434,7 +14073,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur de recherche en microfluidique (H/F)\n\n Nouveau\r\n\n Laboratoire ondes et matière d'Aquitaine\r\n\nTALENCE • Gironde\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 18 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre en un coup d'oeil\r\n\nL'",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -14453,7 +14092,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://emploi.cnrs.fr/Offres/CDD/UMR5261-GAEBON-006/Default.aspx",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -14581,7 +14220,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Ingénieur-e en mesures physiques\n\n 35000 Rennes \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur toute la F",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -14674,7 +14313,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Ingénieur-e en politiques publiques et transition agroécologique\n\n 97170 PETIT-BOURG \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, impl",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -14752,7 +14391,7 @@
    },
    "vu_le": "2026-12-14",
    "extrait": "Ingénieur-e en techniques biologiques\n\n 31300 Toulouse \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres sur tou",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -14816,60 +14455,7 @@
    },
    "vu_le": "2026-12-08",
    "extrait": "Ingénieur·e d'études en biologie cellulaire et préclinique – Physiologie musculaire et thérapie génique.\n\n Nouveau\r\n\n Pathophysiologie et génétique du neurone et du muscle\r\n\nLYON 08 • Rhône\n\n- \r\n IT en contrat CDD\r\n\n- \r\n\n 12 mois\r\n\n- \r\n BAC+3/4\r\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de travailleur handicapé ou travailleuse handicapée.\r\n\n L'offre",
-   "verifiee_le": "2026-12-22",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
-   }
-  },
-  {
-   "id": "cnrs-UMR5557-BEABIG-048",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx",
-   "titre": "Offre de Thèse  Écologie des Nocardia en France, de l’environnement à la clinique : persistance, virulence et phénotypes d’antibiorésistance",
-   "employeur": "CNRS",
-   "lieu": "Lyon 08",
-   "region": "france",
-   "contrat": "CDD Doctorant",
-   "type": "these",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 10,
-    "niveau": "hors",
-    "mode": "ia",
-    "resume": "Il s'agit d'un contrat doctoral en écologie microbienne portant sur la génomique et l'écologie des Nocardia. Bien que ce soit une thèse, le sujet est axé sur la microbiologie et la biologie moléculaire de paillasse, ce qui ne correspond pas au profil du candidat.",
-    "missions": [
-     "Analyse comparative des génomes complets d'isolats cliniques et environnementaux",
-     "Confrontation des phénotypes de résistance aux données génomiques",
-     "Comparaison des réponses aux antibiotiques en conditions planctoniques et en biofilm"
-    ],
-    "prerequis": [
-     "Doctorat"
-    ],
-    "competences": [],
-    "atouts": [],
-    "manques": [
-     "bioinformatique",
-     "biologie moléculaire de paillasse",
-     "Doctorat"
-    ],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Doctorat exigé"
-     }
-    ],
-    "conseil": "Le poste demande un profil en microbiologie et biologie moléculaire de paillasse, ce qui s'éloigne fortement de l'éthologie et de la biostatistique.",
-    "salaire_min": 2300,
-    "salaire_max": 2300,
-    "duree_mois": 36,
-    "date_limite": "2026-12-22",
-    "contact": null,
-    "lien_these": true
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Aller au contenu\r\n\n Le CNRS sur le Web\r\n\n- \r\n\n FR\r\n\n- \r\n\n EN\r\n\nLe CNRS sur le Web\n\n Fermer\r\n\n- \r\n Institutionnel\r\n\n- \r\n Cnrs.fr\r\n\n- \r\n Fondation CNRS \r\n\n- \r\n CNRS innovation\r\n\n- \r\n Linkedin\r\n\n- \r\n Recrutement\r\n\n- \r\n le site Carrières\r\n\n- \r\n Organisation administrative\r\n\n- \r\n Les délégations\r\n\n- \r\n Les instituts\r\n\n- \n\n- \n\n- \n\n Se connecter\r\n\n Fermer\r\n\nCréer un compte\n\n Fermer\r\n\nLa création d'un com",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -14886,9 +14472,7 @@
    "contrat": "CDD",
    "type": "these",
    "date_publication": "2026-12-04",
-   "lien_employeur": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx",
-   "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -14923,74 +14507,6 @@
    "recoupement": {
     "statut": "employeur",
     "url_employeur": "https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx"
-   }
-  },
-  {
-   "id": "cnrs-UMR7031-SANGUE-063",
-   "source": "CNRS",
-   "url": "https://emploi.cnrs.fr/Offres/CDD/UMR7031-SANGUE-063/Default.aspx",
-   "titre": "Offre de chercheur/chercheuse – Modélisation numérique de la propagation sismo-acoustique en environnement marin )",
-   "employeur": "CNRS",
-   "lieu": "Marseille 13",
-   "region": "france",
-   "contrat": "Chercheur CDD",
-   "type": "emploi",
-   "date_publication": "2026-12-01",
-   "analyse": {
-    "score": 10,
-    "niveau": "hors",
-    "mode": "ia",
-    "resume": "Poste de chercheur en modélisation numérique sismo-acoustique en environnement marin au CNRS à Marseille. L'offre est inadaptée car elle exige un doctorat et des compétences en programmation (C++, Python) non possédées par le candidat.",
-    "missions": [
-     "Mettre en œuvre le maillage 3D des deux environnements côtiers",
-     "Mettre en œuvre la modélisation numérique 3D de la propagation sismo-acoustique",
-     "Interpréter les résultats des simulations numériques",
-     "Participer à la rédaction des demandes de ressources de calcul"
-    ],
-    "prerequis": [
-     "Doctorat préférentiellement en acoustique, mécanique computationnelle, sismologie, ou mathématiques appliquées"
-    ],
-    "competences": [
-     {
-      "nom": "R",
-      "ok": false
-     },
-     {
-      "nom": "Python",
-      "ok": false
-     }
-    ],
-    "atouts": [],
-    "manques": [
-     "Doctorat",
-     "Python",
-     "C++",
-     "Compétences en modélisation physique/acoustique"
-    ],
-    "bloquants": [
-     {
-      "type": "diplome",
-      "texte": "Doctorat exigé"
-     },
-     {
-      "type": "experience",
-      "texte": "Expérience de recherche / postdoc implicite pour un poste de chercheur CDD"
-     }
-    ],
-    "conseil": "Passez votre chemin, ce poste s'adresse à des chercheurs expérimentés titulaires d'un doctorat en physique/mécanique.",
-    "salaire_min": 3131,
-    "salaire_max": 4526,
-    "duree_mois": 20,
-    "date_limite": "2026-12-22",
-    "contact": null,
-    "lien_these": false
-   },
-   "vu_le": "2026-12-04",
-   "extrait": "Offre de chercheur/chercheuse – Modélisation numérique de la propagation sismo-acoustique en environnement marin (H/F))\n\n Laboratoire de Mécanique et d'Acoustique\r\n\nMARSEILLE 13 • Bouches-du-Rhône\n\n- \r\n Chercheur en contrat CDD\r\n\n- \r\n\n 20 mois\r\n\n- \r\n Doctorat\r\n\n This offer is available in English version\n\n Cette offre est ouverte aux personnes disposant d’un titre leur reconnaissant la qualité de ",
-   "verifiee_le": "2026-12-22",
-   "disponibilite": "disponible",
-   "recoupement": {
-    "statut": "employeur"
    }
   },
   {
@@ -15046,7 +14562,7 @@
    },
    "vu_le": "2026-11-26",
    "extrait": "Soigneur-euse bovins laitiers\n\n 63122 Saint-Genès-Champanelle \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de recherche, de service et expérimentales, implantées dans 18 centres ",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -15065,7 +14581,7 @@
    "date_publication": "2026-12-07",
    "lien_employeur": "https://recrutement.aphp.fr/jobs/job-redirect?extId=2026-22822&source=exchange&action=jobapplication",
    "employeur_verifie": "disponible",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -15150,7 +14666,7 @@
    },
    "vu_le": "2026-12-19",
    "extrait": "Technicien-ne en biologie : Étude du microbiote de la vigne et de la résistance de la vigne au Botrytis \n\n 34398 Montpellier \n\n Retour à la liste des résultats\n\nPrésentation INRAE\n\nL’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE) est un établissement public de recherche rassemblant une communauté de travail de 12 000 personnes, avec 272 unités de reche",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "recoupement": {
     "statut": "employeur"
@@ -15169,7 +14685,7 @@
    "date_publication": "2026-12-14",
    "lien_employeur": "https://recrutement.altays-progiciels.com/conseil-departemental-de-la-haute-garonne/fr/acces?EspaceCand=1&NoOffre=2910898",
    "employeur_verifie": "introuvable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible",
    "analyse": {
     "score": 10,
@@ -15257,7 +14773,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1687&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15292,7 +14808,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15327,7 +14843,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15364,7 +14880,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1692&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15399,7 +14915,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15436,7 +14952,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1674&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15473,7 +14989,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1680&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15510,7 +15026,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1683&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15547,7 +15063,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1690&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15584,7 +15100,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1651&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15621,7 +15137,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1688&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15658,7 +15174,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1705&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15693,7 +15209,7 @@
    },
    "vu_le": "2026-11-22",
    "extrait": "",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15730,7 +15246,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1699&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15767,7 +15283,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1698&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15804,7 +15320,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/intranet/front-jobs-detail.html?id_job=1677&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15841,7 +15357,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1689&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15878,7 +15394,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1685&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15915,7 +15431,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1684&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   },
   {
@@ -15952,7 +15468,7 @@
    "extrait": "",
    "lien_employeur": "https://recrutement.mnhn.fr/front-jobs-detail.html?id_job=1679&id_origin=0",
    "employeur_verifie": "non_verifiable",
-   "verifiee_le": "2026-12-22",
+   "verifiee_le": "2026-12-23",
    "disponibilite": "disponible"
   }
  ]
