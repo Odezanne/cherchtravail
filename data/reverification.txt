@@ -1,16 +1,2 @@
-18:56:01   plus en ligne : Doctorant.e  morphologie fonctionnelle et évolution (https://emploi.cnrs.fr/Offres/Doctorant/UMR7179-YAMSEK-001/Default.aspx)
-19:01:36   plus en ligne : Ingénieur d'étude biologie des chromosomes (https://emploi.cnrs.fr/Offres/CDD/UMR5239-PASBER-004/Default.aspx)
-19:02:19   plus en ligne : Ingénieur de recherche  en bio-informatique et bio-statistiques (https://emploi.cnrs.fr/Offres/CDD/UMR7258-EDDPAS-016/Default.aspx)
-19:04:15   plus en ligne : Ingénieur de recherche en Biologie (https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULPAN-010/Default.aspx)
-19:04:18   plus en ligne : Ingénieur en biologie structurale des protéines membranaires (https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULBOU-002/Default.aspx)
-19:06:41   plus en ligne : Offre de Thèse  Écologie des Nocardia en France, de l’environnement à  (https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx)
-19:06:46   plus en ligne : Offre de chercheur/chercheuse – Modélisation numérique de la propagati (https://emploi.cnrs.fr/Offres/CDD/UMR7031-SANGUE-063/Default.aspx)
-19:08:00 Recoupement : 258 pages revérifiées (7 plus en ligne), 0 recherches sur le web
-19:08:01   retirée : Doctorant.e  morphologie fonctionnelle et évolution (https://emploi.cnrs.fr/Offres/Doctorant/UMR7179-YAMSEK-001/Default.aspx)
-19:08:01   retirée : Ingénieur d'étude biologie des chromosomes (https://emploi.cnrs.fr/Offres/CDD/UMR5239-PASBER-004/Default.aspx)
-19:08:01   retirée : Ingénieur de recherche  en bio-informatique et bio-statistiques (https://emploi.cnrs.fr/Offres/CDD/UMR7258-EDDPAS-016/Default.aspx)
-19:08:01   retirée : Ingénieur de recherche en Biologie (https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULPAN-010/Default.aspx)
-19:08:01   retirée : Ingénieur en biologie structurale des protéines membranaires (https://emploi.cnrs.fr/Offres/CDD/UMR5203-JULBOU-002/Default.aspx)
-19:08:01   retirée : Offre de Thèse  Écologie des Nocardia en France, de l’environnement à  (https://emploi.cnrs.fr/Offres/Doctorant/UMR5557-BEABIG-048/Default.aspx)
-19:08:01   retirée : Offre de chercheur/chercheuse – Modélisation numérique de la propagati (https://emploi.cnrs.fr/Offres/CDD/UMR7031-SANGUE-063/Default.aspx)
-19:08:01 Revérification : 7 offres retirées du site, 251 restantes
+18:51:29 Recoupement : 251 pages revérifiées (0 plus en ligne), 0 recherches sur le web
+18:51:29 Revérification : 0 offres retirées du site, 251 restantes
