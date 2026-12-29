@@ -1,2 +1,10 @@
-22:28:26 Recoupement : 245 pages revérifiées (0 plus en ligne), 0 recherches sur le web
-22:28:26 Revérification : 0 offres retirées du site, 245 restantes
+19:52:04   plus en ligne : Doctorant  Rôle des différents types de mutations dans la divergence d (https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx)
+19:55:39   plus en ligne : A2A41- Ingénieur  biologiste en traitement de données (https://emploi.cnrs.fr/Offres/CDD/UMR9019-SAIAOU-013/Default.aspx)
+19:57:54   plus en ligne : "Doctorant en modélisation de l’interaction plasma-paroi pour la propu (https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx)
+19:59:54   plus en ligne : Ingénieur·e d'études en biologie cellulaire et préclinique – Physiolog (https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx)
+20:00:59 Recoupement : 245 pages revérifiées (4 plus en ligne), 0 recherches sur le web
+20:00:59   retirée : Doctorant  Rôle des différents types de mutations dans la divergence d (https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx)
+20:00:59   retirée : A2A41- Ingénieur  biologiste en traitement de données (https://emploi.cnrs.fr/Offres/CDD/UMR9019-SAIAOU-013/Default.aspx)
+20:00:59   retirée : "Doctorant en modélisation de l’interaction plasma-paroi pour la propu (https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx)
+20:00:59   retirée : Ingénieur·e d'études en biologie cellulaire et préclinique – Physiolog (https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx)
+20:00:59 Revérification : 4 offres retirées du site, 241 restantes
