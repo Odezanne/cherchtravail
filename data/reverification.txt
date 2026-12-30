@@ -1,10 +1,6 @@
-19:52:04   plus en ligne : Doctorant  Rôle des différents types de mutations dans la divergence d (https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx)
-19:55:39   plus en ligne : A2A41- Ingénieur  biologiste en traitement de données (https://emploi.cnrs.fr/Offres/CDD/UMR9019-SAIAOU-013/Default.aspx)
-19:57:54   plus en ligne : "Doctorant en modélisation de l’interaction plasma-paroi pour la propu (https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx)
-19:59:54   plus en ligne : Ingénieur·e d'études en biologie cellulaire et préclinique – Physiolog (https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx)
-20:00:59 Recoupement : 245 pages revérifiées (4 plus en ligne), 0 recherches sur le web
-20:00:59   retirée : Doctorant  Rôle des différents types de mutations dans la divergence d (https://emploi.cnrs.fr/Offres/Doctorant/UMR5558-NATARB-120/Default.aspx)
-20:00:59   retirée : A2A41- Ingénieur  biologiste en traitement de données (https://emploi.cnrs.fr/Offres/CDD/UMR9019-SAIAOU-013/Default.aspx)
-20:00:59   retirée : "Doctorant en modélisation de l’interaction plasma-paroi pour la propu (https://emploi.cnrs.fr/Offres/Doctorant/UMR7648-ALEALV-006/Default.aspx)
-20:00:59   retirée : Ingénieur·e d'études en biologie cellulaire et préclinique – Physiolog (https://emploi.cnrs.fr/Offres/CDD/UMR5261-ARNJAC-002/Default.aspx)
-20:00:59 Revérification : 4 offres retirées du site, 241 restantes
+19:25:27   plus en ligne : Responsable de médiation scientifique et coordinateur du projet Écoute (https://emploi.cnrs.fr/Offres/CDD/UAR2028-CAMOLO-017/Default.aspx)
+19:32:54   plus en ligne : Poste IT en contrat CDD (IE) [] sur la caractérisation phénotypique pa (https://emploi.cnrs.fr/Offres/CDD/UPR8001-MORDEL-024/Default.aspx)
+19:35:53 Recoupement : 241 pages revérifiées (2 plus en ligne), 0 recherches sur le web
+19:35:53   retirée : Responsable de médiation scientifique et coordinateur du projet Écoute (https://emploi.cnrs.fr/Offres/CDD/UAR2028-CAMOLO-017/Default.aspx)
+19:35:53   retirée : Poste IT en contrat CDD (IE) [] sur la caractérisation phénotypique pa (https://emploi.cnrs.fr/Offres/CDD/UPR8001-MORDEL-024/Default.aspx)
+19:35:53 Revérification : 2 offres retirées du site, 239 restantes
