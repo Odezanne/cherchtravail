@@ -1,6 +1,8 @@
-19:47:28   plus en ligne : Ingénieur de recherche en économie appliquée (https://emploi.cnrs.fr/Offres/CDD/UMR8174-CLEBOS-005/Default.aspx)
-19:47:52   plus en ligne : Jeune chercheur en modélisation agro climatique et optimisation spatia (https://emploi.cnrs.fr/Offres/CDD/IRL2046-HERQUE0-001/Default.aspx)
-19:49:34 Recoupement : 239 pages revérifiées (2 plus en ligne), 0 recherches sur le web
-19:49:34   retirée : Ingénieur de recherche en économie appliquée (https://emploi.cnrs.fr/Offres/CDD/UMR8174-CLEBOS-005/Default.aspx)
-19:49:34   retirée : Jeune chercheur en modélisation agro climatique et optimisation spatia (https://emploi.cnrs.fr/Offres/CDD/IRL2046-HERQUE0-001/Default.aspx)
-19:49:34 Revérification : 2 offres retirées du site, 237 restantes
+19:46:20   plus en ligne : Ingénieur d’études en biologie cellulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5261-GAEBON-006/Default.aspx)
+19:46:22   plus en ligne : Ingénieur en techniques biologiques et microscopie - imagerie fonction (https://emploi.cnrs.fr/Offres/CDD/UMR5297-MELDES0-348/Default.aspx)
+19:46:26   plus en ligne : Ingénieur-e en biologie animale (https://emploi.cnrs.fr/Offres/CDD/UAR3444-ANAJAC-002/Default.aspx)
+19:47:49 Recoupement : 237 pages revérifiées (3 plus en ligne), 0 recherches sur le web
+19:47:49   retirée : Ingénieur d’études en biologie cellulaire (https://emploi.cnrs.fr/Offres/CDD/UMR5261-GAEBON-006/Default.aspx)
+19:47:49   retirée : Ingénieur en techniques biologiques et microscopie - imagerie fonction (https://emploi.cnrs.fr/Offres/CDD/UMR5297-MELDES0-348/Default.aspx)
+19:47:49   retirée : Ingénieur-e en biologie animale (https://emploi.cnrs.fr/Offres/CDD/UAR3444-ANAJAC-002/Default.aspx)
+19:47:49 Revérification : 3 offres retirées du site, 234 restantes
