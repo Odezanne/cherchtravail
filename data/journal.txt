@@ -1,31 +1,57 @@
-08:31:43 Données privées lues : 1 offres suivies ou écartées
-08:31:43 Profil personnalisé du site appliqué
-08:31:44 CV de référence lu : CV Eliott Mestrallet.pdf (4677 caractères)
-08:31:44 Secrets présents : OPENROUTER_API_KEY=oui, GEMINI_API_KEY=oui, GMAIL_ADRESSE=oui, GMAIL_MOT_DE_PASSE_APPLI=oui, NTFY_SUJET=oui, FT_CLIENT_ID=non
-08:31:48 CNRS : 403 offres dans le flux
-08:32:59 Choisir le service public : 338 offres (0 du MNHN)
-08:32:59 Enseignement (rectorats d'Île-de-France) : 8 offres de professeur contractuel
-08:33:58 Choisir le service public : 247 offres (30 du MNHN)
-08:34:43 INRAE : 140 offres récentes dans le plan du site, 40 nouvelles lues, 40 gardées
-08:35:10 ABG : 0 offres de thèse
-08:35:12 Jooble : 42 offres
-08:35:12 Lecture Gmail impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
-08:35:12 Alertes mail : 0 offres extraites
-08:35:13 Ménage des mails impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
-08:35:13 740 offres collectées, 295 nouvelles, 60 retenues pour l'analyse (dont 0 anciennes à réanalyser), 57 gardées sans IA
-08:35:21 Retirée chez l'employeur : Ingénieur d'étude en Biologie cellulaire (https://inserm.softy.pro/offre/202814?idt=164)
-08:35:44 Retirée chez l'employeur : Assistant-Ingénieur en expérimentation animale et immunologi (https://inserm.softy.pro/offre/205628?idt=164)
-08:35:47 Retirée chez l'employeur : Data manager recherche clinique (3 ans d'expérience minimum) (https://chu-angers.mstaff.co/offer/73483?referer=pep)
-08:36:07 3 offres déjà retirées par l'employeur, écartées : Ingénieur d'étude en Biologie cellulaire | Assistant-Ingénieur en expérimentation animale et  | Data manager recherche clinique (3 ans d'expérienc
-08:37:04 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:44:14 IA gemini-flash-latest : The read operation timed out
-08:44:27 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:46:31 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:46:50 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
-08:58:05 IA gemini-flash-latest : HTTP 429 [{   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/d
-08:58:55 Appels IA : 33, offres analysées par IA : 57 / 57
-09:06:54   plus en ligne : Chercheur en reconstitutions glaciaires en Antarctique de l’Est à l’ai (https://emploi.cnrs.fr/Offres/CDD/UMR7330-CELPIN-023/Default.aspx)
-09:07:34 Recoupement : 220 pages revérifiées (1 plus en ligne), 0 recherches sur le web
-09:07:34 Site mis à jour : 263 offres (54 hors profil écartées)
-09:07:34 Envoi e-mail impossible : Connection unexpectedly closed
-09:07:34 Notification envoyée
+08:27:19 Données privées lues : 1 offres suivies ou écartées
+08:27:19 Profil personnalisé du site appliqué
+08:27:20 CV de référence lu : CV Eliott Mestrallet.pdf (4677 caractères)
+08:27:20 Secrets présents : OPENROUTER_API_KEY=oui, GEMINI_API_KEY=oui, GMAIL_ADRESSE=oui, GMAIL_MOT_DE_PASSE_APPLI=oui, NTFY_SUJET=oui, FT_CLIENT_ID=non
+08:27:25 CNRS : 256 offres dans le flux
+08:27:26 Choisir le service public « sciences de la vie et de la terre » page 1 : HTTP Error 503: Service Unavailable
+08:27:26 Choisir le service public « SVT » page 1 : HTTP Error 503: Service Unavailable
+08:27:27 Choisir le service public « biologie » page 1 : HTTP Error 503: Service Unavailable
+08:27:28 Choisir le service public « biotechnologies » page 1 : HTTP Error 503: Service Unavailable
+08:27:28 Choisir le service public « professeur contractuel » page 1 : HTTP Error 503: Service Unavailable
+08:27:29 Choisir le service public « enseignant contractuel » page 1 : HTTP Error 503: Service Unavailable
+08:27:29 Choisir le service public : 0 offres (0 du MNHN)
+08:27:29 Enseignement (rectorats d'Île-de-France) : 0 offres de professeur contractuel
+08:27:30 Choisir le service public « mnhn » page 1 : HTTP Error 503: Service Unavailable
+08:27:30 Choisir le service public « biostatisticien » page 1 : HTTP Error 503: Service Unavailable
+08:27:31 Choisir le service public « ingénieur d'études biologie » page 1 : HTTP Error 503: Service Unavailable
+08:27:31 Choisir le service public « comportement animal » page 1 : HTTP Error 503: Service Unavailable
+08:27:32 Choisir le service public « écologie » page 1 : HTTP Error 503: Service Unavailable
+08:27:33 Choisir le service public « biodiversité » page 1 : HTTP Error 503: Service Unavailable
+08:27:34 Choisir le service public « analyse de données biologie » page 1 : HTTP Error 503: Service Unavailable
+08:27:34 Choisir le service public « chargé d'études biodiversité » page 1 : HTTP Error 503: Service Unavailable
+08:27:35 Choisir le service public « chargé d'études faune » page 1 : HTTP Error 503: Service Unavailable
+08:27:35 Choisir le service public « data manager » page 1 : HTTP Error 503: Service Unavailable
+08:27:36 Choisir le service public « chargé d'études statistiques » page 1 : HTTP Error 503: Service Unavailable
+08:27:37 Choisir le service public « médiateur scientifique » page 1 : HTTP Error 503: Service Unavailable
+08:27:37 Choisir le service public « animateur scientifique » page 1 : HTTP Error 503: Service Unavailable
+08:27:38 Choisir le service public « professeur contractuel SVT » page 1 : HTTP Error 503: Service Unavailable
+08:27:39 Choisir le service public « bien-être animal » page 1 : HTTP Error 503: Service Unavailable
+08:27:39 Choisir le service public : 0 offres (0 du MNHN)
+08:28:03 INRAE : 104 offres récentes dans le plan du site, 15 nouvelles lues, 15 gardées
+08:28:26 ABG : 0 offres de thèse
+08:28:28 Jooble : 42 offres
+08:28:28 Lecture Gmail impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+08:28:28 Alertes mail : 0 offres extraites
+08:28:28 Ménage des mails impossible : b'[AUTHENTICATIONFAILED] Invalid credentials (Failure)'
+08:28:28 313 offres collectées, 141 nouvelles, 45 retenues pour l'analyse (dont 17 anciennes à réanalyser), 23 gardées sans IA
+08:29:08 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/charge---chargee-de-mediation-paysages-et-biodiversite---ville-de-quimper-reference-O029261215000454/) : HTTP Error 503: Service Unavailable
+08:29:08 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/une-chargee-d-etudes-statistiques-reference-2026-2477811/) : HTTP Error 503: Service Unavailable
+08:29:15 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/technicien-en-experimentation-animale-hf--reference-2026-2238332/) : HTTP Error 503: Service Unavailable
+08:29:17 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/une-ou-un-professeur-d-enseignement-artistique-de-guitare---communaute-d-agglomeration-du-beauvaisis-reference-O060260828000145/) : HTTP Error 503: Service Unavailable
+08:29:18 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/dlpaj---charge-d-etude-cellule--protection-juridique-des-fonctionnaires--reparation-amiab-reference-MINT_BA075ACA-129104/) : HTTP Error 503: Service Unavailable
+08:29:19 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/ifipatt---charge-d-etudesdata-scientist-sur-les-donnees-de-fraude-fiscale--hf-reference-MEF_2026-33362/) : HTTP Error 503: Service Unavailable
+08:29:19 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/enseignant-du-second-degre-en-biotechnologie-sante-environnement-fh-reference-MENJ-01-2026-52119/) : HTTP Error 503: Service Unavailable
+08:29:20 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/enseignante-biotechnologies-sante-et-environnement-voie-technologique-reference-MENJ-25-2024-09708/) : HTTP Error 503: Service Unavailable
+08:29:21 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/enseignante-biotechnologies-sante-et-environnement-voie-professionnelle-reference-MENJ-25-2023-00302/) : HTTP Error 503: Service Unavailable
+08:29:21 Détail indisponible (https://choisirleservicepublic.gouv.fr/offre-emploi/professeurprofesseure-de-biotechnologie-prevention-sante-environnement-94-reference-MENJ-24-2026-52574/) : HTTP Error 503: Service Unavailable
+08:33:52 IA gemini-flash-latest : The read operation timed out
+08:34:04 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+08:47:52 IA gemini-flash-latest : The read operation timed out
+08:48:04 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+08:49:06 IA gemini-flash-latest : HTTP 503 [{   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",     "status": "UNAVAILABLE"   } } ]
+08:49:12 Appels IA : 22, offres analysées par IA : 45 / 45
+08:52:50   plus en ligne : Post-doc en écologie évolution du plancton eucaryote (https://emploi.cnrs.fr/Offres/CDD/UMR8197-VALHER-272/Default.aspx)
+08:53:17 Recoupement : 220 pages revérifiées (1 plus en ligne), 0 recherches sur le web
+08:53:17 Site mis à jour : 178 offres (36 hors profil écartées)
+08:53:17 Envoi e-mail impossible : Connection unexpectedly closed
+08:53:18 Notification envoyée
